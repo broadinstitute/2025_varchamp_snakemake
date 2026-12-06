@@ -1,0 +1,685 @@
+{
+  "applied": false,
+  "deferred_batches": [
+    18,
+    19
+  ],
+  "files": [
+    {
+      "after": {
+        "bytes": 35067,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+        "sha256": "60d8591317bc29522512ac21e41f8f498399ac5322c54f8b2a8de14e1ca76d92"
+      },
+      "before": {
+        "bytes": 43154,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+        "sha256": "66bfeef164b36cf31cc50d2a3e96656ed46a54237eacc45c125ce10c6fde2337"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35488,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+        "sha256": "23b6ec2c743b7dfcf6b016a87721346c73179063b743773e312f2869cc1d8f8b"
+      },
+      "before": {
+        "bytes": 44293,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+        "sha256": "cdbf2a46eebf80a4d941908b33659f359a4576acebbc363514f93deb345874e9"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35307,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+        "sha256": "cd71a6b45def8630bbd9a28cfbe28b1286d7ea29c270c78a9676c626791d9046"
+      },
+      "before": {
+        "bytes": 43466,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+        "sha256": "634ecda1bd9cd076b0f53ccd9fec0029e1992df6ed43f97c6e2383950bcfd0ac"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 29993,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+        "sha256": "fd603baefd4636bc8984849b5b0d88633f8a68f1a233434e4bc523935e5cc910"
+      },
+      "before": {
+        "bytes": 36058,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+        "sha256": "680214d5fd726cecf9b590e8a17263b9da6c6833bbcb533b0be6c7aaa3a0e4f5"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35067,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+        "sha256": "79b62d52a7216bb953a8690b96652d365744ca21d22d2aac8db96957ea82df50"
+      },
+      "before": {
+        "bytes": 43154,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+        "sha256": "99ea2463fee6b1d20ff0b666fe73eb0990dcbcea65853aec707d8487771f23ff"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35488,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+        "sha256": "ddec4cad42d0235b841ca86539de601238835b4b53b814f49b4fa50b0e5cca1f"
+      },
+      "before": {
+        "bytes": 44293,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+        "sha256": "736680207f717e6bb6fc1fa157897f38d57d38ad5d13eca261cca4fb6407b44c"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35307,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+        "sha256": "a957a805fd542827b6e2d0637d1a275c3069b2ab11d0f00c000fa3da65802a36"
+      },
+      "before": {
+        "bytes": 43466,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+        "sha256": "857d827be70c9859014d52031347f1bbb0e12acb64ea75216b39d6440ba5644c"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 29993,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+        "sha256": "377eaa4e1f3f138c4b78d82a93ced21783db3ed44f1cbc25c0f739c4c0eaa9fc"
+      },
+      "before": {
+        "bytes": 36058,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+        "sha256": "5a8ad548def8338eda937955e2f9d4d7aee4d8478d932974c7b5733bb7ab2b35"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 48492,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+        "sha256": "d9223b01d93a19ae05c1bf55cbc6f4be7db8c8c5afd85593e011517f30a83a46"
+      },
+      "before": {
+        "bytes": 57945,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+        "sha256": "710febe11e5452a5369bc4d15b8f5a15dd1a28f9bf265068eb2404ecda6abb57"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt",
+        "symbol_original"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 48492,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+        "sha256": "132471cfa4e962fd4c39153d5f6fd2069cab26c46273b8dd658c213de7e694d4"
+      },
+      "before": {
+        "bytes": 57945,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+        "sha256": "019ac5276b41ce22d92a1fc79ed2822fdde184b322cc2bb7d34b5bf7f1a040ea"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt",
+        "symbol_original"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 43033,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+        "sha256": "f1edb86ab5502f799bd19cba248dc2de99292d7629f57ef99850ba4862644c27"
+      },
+      "before": {
+        "bytes": 56407,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+        "sha256": "fef9b8e99ee85acc6293d4cd738f0e1815c895fb4cfd2847f31120ea3111745b"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35093,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+        "sha256": "166b22a923e0df613ea240456c5b419acf62d89d7d3abc922c5e27cf21254005"
+      },
+      "before": {
+        "bytes": 46472,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+        "sha256": "4cd6de4edb333364295942ca2462016c6eea4136d5103da3485567304ec28ba2"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 43033,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+        "sha256": "b999eb8cdd7ed94ea1208be50695a2807d1a9668f138a81e02f2ce89c59d5fb4"
+      },
+      "before": {
+        "bytes": 56407,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+        "sha256": "a1223d9c407f404ec836ea439abeeb16a506b88e5b49f18563b46db5733b5289"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35093,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+        "sha256": "e41f5e5c2ce87abb634ba1f761986cc77b433a8c870a606125296172597627ad"
+      },
+      "before": {
+        "bytes": 46472,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+        "sha256": "19948ae557e6d4e88f878196a618b14fdec19c087aa143bf97cffe1a274a90c1"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 36817,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+        "sha256": "9a8cdf45dd800e64d9c34c8b756c4314727deaffdd6bffd27b355b64dd7d837a"
+      },
+      "before": {
+        "bytes": 44489,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+        "sha256": "d6d145cd3b1610d95264acd67dfa27b0c400a048c79617b9170a8f07d1936ea6"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 36817,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+        "sha256": "f29b2c34d126f76a125cf1820834abea2970563adde55ec74742955ec09093e9"
+      },
+      "before": {
+        "bytes": 44489,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+        "sha256": "1bf375283c9cf667b45c48718cd25c73a21f2025e7038020a9c68bf5be5c0aa0"
+      },
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35067,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+        "sha256": "60d8591317bc29522512ac21e41f8f498399ac5322c54f8b2a8de14e1ca76d92"
+      },
+      "before": {
+        "bytes": 43154,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+        "sha256": "66bfeef164b36cf31cc50d2a3e96656ed46a54237eacc45c125ce10c6fde2337"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35488,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+        "sha256": "23b6ec2c743b7dfcf6b016a87721346c73179063b743773e312f2869cc1d8f8b"
+      },
+      "before": {
+        "bytes": 44293,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+        "sha256": "cdbf2a46eebf80a4d941908b33659f359a4576acebbc363514f93deb345874e9"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35307,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+        "sha256": "cd71a6b45def8630bbd9a28cfbe28b1286d7ea29c270c78a9676c626791d9046"
+      },
+      "before": {
+        "bytes": 43466,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+        "sha256": "634ecda1bd9cd076b0f53ccd9fec0029e1992df6ed43f97c6e2383950bcfd0ac"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 29993,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+        "sha256": "fd603baefd4636bc8984849b5b0d88633f8a68f1a233434e4bc523935e5cc910"
+      },
+      "before": {
+        "bytes": 36058,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+        "sha256": "680214d5fd726cecf9b590e8a17263b9da6c6833bbcb533b0be6c7aaa3a0e4f5"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35067,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+        "sha256": "79b62d52a7216bb953a8690b96652d365744ca21d22d2aac8db96957ea82df50"
+      },
+      "before": {
+        "bytes": 43154,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+        "sha256": "99ea2463fee6b1d20ff0b666fe73eb0990dcbcea65853aec707d8487771f23ff"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35488,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+        "sha256": "ddec4cad42d0235b841ca86539de601238835b4b53b814f49b4fa50b0e5cca1f"
+      },
+      "before": {
+        "bytes": 44293,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+        "sha256": "736680207f717e6bb6fc1fa157897f38d57d38ad5d13eca261cca4fb6407b44c"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35307,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+        "sha256": "a957a805fd542827b6e2d0637d1a275c3069b2ab11d0f00c000fa3da65802a36"
+      },
+      "before": {
+        "bytes": 43466,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+        "sha256": "857d827be70c9859014d52031347f1bbb0e12acb64ea75216b39d6440ba5644c"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 29993,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+        "sha256": "377eaa4e1f3f138c4b78d82a93ced21783db3ed44f1cbc25c0f739c4c0eaa9fc"
+      },
+      "before": {
+        "bytes": 36058,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+        "sha256": "5a8ad548def8338eda937955e2f9d4d7aee4d8478d932974c7b5733bb7ab2b35"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 48492,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+        "sha256": "d9223b01d93a19ae05c1bf55cbc6f4be7db8c8c5afd85593e011517f30a83a46"
+      },
+      "before": {
+        "bytes": 57945,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+        "sha256": "710febe11e5452a5369bc4d15b8f5a15dd1a28f9bf265068eb2404ecda6abb57"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt",
+        "symbol_original"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 48492,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+        "sha256": "132471cfa4e962fd4c39153d5f6fd2069cab26c46273b8dd658c213de7e694d4"
+      },
+      "before": {
+        "bytes": 57945,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+        "sha256": "019ac5276b41ce22d92a1fc79ed2822fdde184b322cc2bb7d34b5bf7f1a040ea"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt",
+        "symbol_original"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 43033,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+        "sha256": "f1edb86ab5502f799bd19cba248dc2de99292d7629f57ef99850ba4862644c27"
+      },
+      "before": {
+        "bytes": 56407,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+        "sha256": "fef9b8e99ee85acc6293d4cd738f0e1815c895fb4cfd2847f31120ea3111745b"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35093,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+        "sha256": "166b22a923e0df613ea240456c5b419acf62d89d7d3abc922c5e27cf21254005"
+      },
+      "before": {
+        "bytes": 46472,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+        "sha256": "4cd6de4edb333364295942ca2462016c6eea4136d5103da3485567304ec28ba2"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 43033,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+        "sha256": "b999eb8cdd7ed94ea1208be50695a2807d1a9668f138a81e02f2ce89c59d5fb4"
+      },
+      "before": {
+        "bytes": 56407,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+        "sha256": "a1223d9c407f404ec836ea439abeeb16a506b88e5b49f18563b46db5733b5289"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 35093,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+        "sha256": "e41f5e5c2ce87abb634ba1f761986cc77b433a8c870a606125296172597627ad"
+      },
+      "before": {
+        "bytes": 46472,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+        "sha256": "19948ae557e6d4e88f878196a618b14fdec19c087aa143bf97cffe1a274a90c1"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "clone_ID",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 36817,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+        "sha256": "9a8cdf45dd800e64d9c34c8b756c4314727deaffdd6bffd27b355b64dd7d837a"
+      },
+      "before": {
+        "bytes": 44489,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+        "sha256": "d6d145cd3b1610d95264acd67dfa27b0c400a048c79617b9170a8f07d1936ea6"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    },
+    {
+      "after": {
+        "bytes": 36817,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+        "sha256": "f29b2c34d126f76a125cf1820834abea2970563adde55ec74742955ec09093e9"
+      },
+      "before": {
+        "bytes": 44489,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+        "sha256": "1bf375283c9cf667b45c48718cd25c73a21f2025e7038020a9c68bf5be5c0aa0"
+      },
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+      "removed_columns": [
+        "aa_change",
+        "ccsb_mutation_id",
+        "nt_change_cdna",
+        "orf_id_wt"
+      ]
+    }
+  ],
+  "git_baseline": "47809d8309d8932f93e4353c78ba2e5f9d09a40b",
+  "policy": "Retain finalized symbol/gene_allele/node_type and all row identities; remove original construct annotations only.",
+  "scope": [
+    7,
+    8,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "untouched_sha256": {
+    "0.allele_data_qc/inputs/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt": "31170d7c84040837d19f3ea57de7536ed8723f1add032db2ac985295aa46314e",
+    "0.allele_data_qc/inputs/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt": "491804cadc6f69be361b9944f9cc8d885c515efbf487426fd5d0914257754f95",
+    "0.allele_data_qc/inputs/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt": "d8be3b59d21601b0b0b03ba2bce921d2a6ba10434700e82c727a0c724376b9a3",
+    "0.allele_data_qc/inputs/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt": "6ae6083c2339f70e0b3781fea966f28ec4a73307a913e4151052d65af7b5ecd3",
+    "0.allele_data_qc/inputs/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt": "6b260032571cb2f5927504de04a78b33aef73797cb6cf2a33055302870d838e3",
+    "0.allele_data_qc/inputs/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt": "5858512ab2b077853fc72ba9568fdbc1f8990f723b1127b78157c6d7372e6efa",
+    "0.allele_data_qc/inputs/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt": "6266af797f10102bfbf3e4932a91e0892dbfa18448d3b50b768dd911b808d172",
+    "0.allele_data_qc/inputs/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt": "c79f00e32007a59b024b746496d7bf3db8d5f59827564d9620b3942e5ead298b",
+    "0.allele_data_qc/inputs/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt": "6ee6a1547c3ef771ae7d6f5d06f63e9da098ae32ae560c0215d656a6011b7a56",
+    "0.allele_data_qc/inputs/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt": "e821c737b6bf316d39444ba6c5827db7258872ee54d80fe52fd12c98ee2e92a2",
+    "0.allele_data_qc/inputs/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt": "ec0b70e6757b2c4d0ec4e7cd98526289139ec5a459fe35c99b4bc13af74822b1",
+    "0.allele_data_qc/inputs/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt": "2957803d870a3f579762aa848430dc3fa865ba6bc1c265c4baefd6cb95d86912",
+    "0.allele_data_qc/inputs/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt": "909e48e2860214658861ac62600261de3103b3996150d4636140d42cdd3f93c8",
+    "0.allele_data_qc/inputs/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt": "24e43f918147551614fa871946ab21d84585ad2a6150429b3b8e2700174515fe",
+    "0.allele_data_qc/inputs/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt": "2dc1d4fac900babd78cdb7485b824c1a52dbd89eb7120c21ea427af8fb071818",
+    "0.allele_data_qc/inputs/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt": "dae91d5cfe520d1f11e52777dbb891d60950c7fe540248a5c31c4dc0257ac032",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/barcode_platemap.csv": "636d2e1f09adb3e7e0b7a7b762db807a92d532045fd7cd5d7f65e0bbd69ec94a",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P1.txt": "c3973c728f9bbc38d2c3c9e7923f6bcffb2f0675b38ac0b3e409626b0d4d204b",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P2.txt": "c036d720af725fbaf10d792d795d971892e5236b60fe519765491ec12426c064",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/barcode_platemap.csv": "b75338e6dcf4a0174d4dd0ca48e279b6ecb80223ee841d73778b1b164f2d0dc8",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P1.txt": "37ee77c6a480cc09253a1e304015efde66ea42a1c1f4e439da888b3dfe17f723",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P2.txt": "880b209694030143c32332467ac92e6f00d4b47bb612f616e43e477f8f222328"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "decision": "Remove deprecated original-construct annotations from the eight-batch release rather than retain ambiguous mapping fields.",
+  "authorization": "User approved dropping these fields because conflicting mapping information is more concerning than retaining the original schema, and requested a separate commit recording the inconsistency issue before upload preparation.",
+  "scope_batches": [7, 8, 11, 12, 13, 14, 15, 16],
+  "deferred_batches": [18, 19],
+  "removed_columns": ["aa_change", "nt_change_cdna", "ccsb_mutation_id", "orf_id_wt", "clone_ID", "symbol_original"],
+  "four_column_review": {
+    "well_records": 5754,
+    "well_records_with_at_least_one_conflict": 438,
+    "nt_change_cdna": {"catalog_mismatch": 308, "reference_with_mutation_annotation": 14, "unverifiable": 344},
+    "ccsb_mutation_id": {"catalog_mismatch": 328, "malformed_id": 2, "unverifiable": 328},
+    "orf_id_wt": {"maps_to_different_gene": 224, "unverifiable": 4},
+    "clone_ID": {"empty_or_absent": 5754},
+    "interpretation": "Counts are well records, including biological replicate batches, not independent variants. Overlapping conflicts must not be summed to count wells. Blank fields and annotations on excluded/unassigned wells are not counted as conflicts. Catalog disagreement is not proof of an erroneous finalized identity; historical sequencing relabelings explain many cases."
+  },
+  "identity_policy": "Retain finalized symbol and gene_allele, the approved MVK exclusion, and documented TPM1 WT/disease_wt identities. Do not infer replacements from stale construct IDs or amino-acid annotations. Pipeline role recomputation and accepted cPC distinctions remain unchanged.",
+  "analysis_policy": "Exclude both bare and Metadata_-prefixed deprecated fields from new annotation, filtering, and feature/metadata selectors. Historical profile and image-QC cache Parquets were not rewritten; this metadata-only release does not establish fresh launch-time provenance or new image measurements.",
+  "recovery": {
+    "archive": "0.allele_data_qc/outputs/metadata_provenance/drop_deprecated_20261205T212618Z",
+    "receipt_sha256": "39c069bc29e6175ecf7317df3f983b5fddfff9c3d3d64a591a58807d4143a4a2",
+    "contents": "Before/after bytes for all 32 corrected/pipeline platemap copies, code snapshots, immutable plan and checksummed receipt; all retained cells were asserted unchanged. Raw downloaded inputs remain unchanged.",
+    "warning": "Recover fields for historical research from snapshots; do not replace active finalized identities with historical construct identities."
+  },
+  "evidence": {
+    "comparison": "catalog_comparison.json",
+    "comparison_sha256": "685dd77961f735b37edbce9509e28e920554bfbb16127187f6bdd31b6d0f7404",
+    "reproduce": "pixi run python 0.allele_data_qc/scripts/inspect_deprecated_columns.py --output NEW_FILE.json"
+  },
+  "publication_policy": "Prepare a fresh post-commit audit for exactly 16 platemaps and eight barcode maps. No B18/19 upload, recursive sync, delete, or source-backend edits. Actual S3 writes require explicit approval of the fresh manifest SHA256 and the verified CPG publishing role."
+}
