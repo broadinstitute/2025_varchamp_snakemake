@@ -1,0 +1,69 @@
+[
+  {
+    "after": [
+      "EGFP",
+      "eGFP"
+    ],
+    "before": [
+      "EGFP"
+    ],
+    "column": "TC",
+    "key": {
+      "file": "2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17_mc.json"
+    },
+    "operation": "change_cell"
+  },
+  {
+    "after": [
+      "KRAS",
+      "PTK2B",
+      "GHSR",
+      "ABL1",
+      "BRD4",
+      "OPRM1",
+      "RB1",
+      "ADA",
+      "PMP22",
+      "LYN",
+      "TNF",
+      "CYP2A6",
+      "CSK",
+      "PAK1",
+      "ALDH2",
+      "CHRM3",
+      "KCNQ2",
+      "ALK_Thr1151Met",
+      "PRKCE",
+      "LPAR1",
+      "PLP1"
+    ],
+    "before": [
+      "KRAS",
+      "PTK2B",
+      "GHSR",
+      "ABL1",
+      "BRD4",
+      "OPRM1",
+      "RB1",
+      "ADA",
+      "WT PMP22",
+      "LYN",
+      "TNF",
+      "CYP2A6",
+      "CSK",
+      "PAK1",
+      "ALDH2",
+      "CHRM3",
+      "KCNQ2",
+      "ALK T1151M",
+      "PRKCE",
+      "LPAR1",
+      "PLP1"
+    ],
+    "column": "cPC",
+    "key": {
+      "file": "2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17_mc.json"
+    },
+    "operation": "change_cell"
+  }
+]

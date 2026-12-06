@@ -1,0 +1,208 @@
+{
+  "authentication": {
+    "profile": "jump-cp-role",
+    "result": "InvalidClientTokenId during AssumeRole"
+  },
+  "committed_release_files_verified": [
+    "0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+    "0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+    "0.allele_data_qc/scripts/0_data_download.sh",
+    "0.allele_data_qc/scripts/1_allele_seq_confirmation.ipynb",
+    "0.allele_data_qc/scripts/2_data_upload.sh",
+    "0.allele_data_qc/scripts/3_metadata_provenance.ipynb",
+    "0.allele_data_qc/scripts/audit_metadata.py",
+    "0.allele_data_qc/scripts/drop_deprecated_metadata.py",
+    "0.allele_data_qc/scripts/inspect_deprecated_columns.py",
+    "0.allele_data_qc/scripts/inspect_metadata_sources.py",
+    "0.allele_data_qc/scripts/publish_metadata.py",
+    "0.allele_data_qc/scripts/test_metadata_provenance.py",
+    "0.allele_data_qc/scripts/test_validate_metadata.py",
+    "0.allele_data_qc/scripts/validate_metadata.py",
+    "2.snakemake_pipeline/inputs/configs/2024_01_23_Batch_7.json",
+    "2.snakemake_pipeline/inputs/configs/2024_02_06_Batch_8.json",
+    "2.snakemake_pipeline/inputs/configs/2024_12_09_Batch_11.json",
+    "2.snakemake_pipeline/inputs/configs/2024_12_09_Batch_12.json",
+    "2.snakemake_pipeline/inputs/configs/2025_01_27_Batch_13.json",
+    "2.snakemake_pipeline/inputs/configs/2025_01_28_Batch_14.json",
+    "2.snakemake_pipeline/inputs/configs/2025_03_17_Batch_15.json",
+    "2.snakemake_pipeline/inputs/configs/2025_03_17_Batch_16.json",
+    "2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/barcode_platemap.csv",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/barcode_platemap.csv",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/barcode_platemap.csv",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/barcode_platemap.csv",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/barcode_platemap.csv",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/barcode_platemap.csv",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/barcode_platemap.csv",
+    "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+    "2.snakemake_pipeline/metadata_columns.py",
+    "2.snakemake_pipeline/utils.py",
+    "pixi.lock",
+    "pyproject.toml"
+  ],
+  "deferred_batches": [
+    18,
+    19
+  ],
+  "git_push": false,
+  "local_publisher_preflight": "passed; AWS session creation intercepted",
+  "manifest": "manifest.json",
+  "manifest_sha256": "f4fe6af87041cf2cc322ef11bf0dc956eaa90eaf4941f5bc9739341fefa7d344",
+  "next_command_after_approval": "pixi run --locked python 0.allele_data_qc/scripts/publish_metadata.py --evidence 0.allele_data_qc/outputs/metadata_provenance/release_ready_20261205 --apply --approve-sha256 f4fe6af87041cf2cc322ef11bf0dc956eaa90eaf4941f5bc9739341fefa7d344 --profile jump-cp-role",
+  "pending_objects": [
+    {
+      "change": "barcode row order only",
+      "relative_path": "2024_01_23_Batch_7/barcode_platemap.csv",
+      "remote_before_version_id": "rfa1yPbL0R_39GMT0knQyf0lRVseJosC",
+      "sha256": "4e9bd3044e8bf278e40d6d22df1e1f57c4bbd00c22153d515f700f5df0b71687"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+      "remote_before_version_id": "jqAFqfjI4jOrqHrrC8xatD.kn07QrUAX",
+      "sha256": "60d8591317bc29522512ac21e41f8f498399ac5322c54f8b2a8de14e1ca76d92"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+      "remote_before_version_id": "2pbmuXxUfLD9KQ2a2luV9tXS6SbHrKh7",
+      "sha256": "23b6ec2c743b7dfcf6b016a87721346c73179063b743773e312f2869cc1d8f8b"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+      "remote_before_version_id": "rjh4t2JE5cF.EkTqOmAPesZKwS.9vyiA",
+      "sha256": "cd71a6b45def8630bbd9a28cfbe28b1286d7ea29c270c78a9676c626791d9046"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+      "remote_before_version_id": "gJZBQlvKWb7qEDsYF1QTyM63My.sWF3_",
+      "sha256": "fd603baefd4636bc8984849b5b0d88633f8a68f1a233434e4bc523935e5cc910"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+      "remote_before_version_id": "pCwCnaRI9pf0DEBFDslzuYUnC.sx1wKC",
+      "sha256": "79b62d52a7216bb953a8690b96652d365744ca21d22d2aac8db96957ea82df50"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+      "remote_before_version_id": "a6PWObmlD6VJs93Vi9mKn8dr75cL7UGl",
+      "sha256": "ddec4cad42d0235b841ca86539de601238835b4b53b814f49b4fa50b0e5cca1f"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+      "remote_before_version_id": "I6kHdsNVDbruCslrcDsmjxXsofkFChJU",
+      "sha256": "a957a805fd542827b6e2d0637d1a275c3069b2ab11d0f00c000fa3da65802a36"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+      "remote_before_version_id": "ipa_X2tXvH7wf0BzP4tp7JIcdeteRSVa",
+      "sha256": "377eaa4e1f3f138c4b78d82a93ced21783db3ed44f1cbc25c0f739c4c0eaa9fc"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+      "remote_before_version_id": "PnfDEz9R9bax2RDjU5sq1ccyj47ct9De",
+      "sha256": "d9223b01d93a19ae05c1bf55cbc6f4be7db8c8c5afd85593e011517f30a83a46"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+      "remote_before_version_id": "awplRXhVEYacOLDRBsnt5RpsEPwl1OPC",
+      "sha256": "132471cfa4e962fd4c39153d5f6fd2069cab26c46273b8dd658c213de7e694d4"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "remote_before_version_id": ".2DtMUaLCT88YCWI0W6E0HBDjhekTNPz",
+      "sha256": "f1edb86ab5502f799bd19cba248dc2de99292d7629f57ef99850ba4862644c27"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+      "remote_before_version_id": "tkES4cTzt3nqi0bObdqk3ZdSmtK7Q1zF",
+      "sha256": "166b22a923e0df613ea240456c5b419acf62d89d7d3abc922c5e27cf21254005"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "remote_before_version_id": "j.a0gp.LM7vvezMZqIAS3FNpCL_KzHMw",
+      "sha256": "b999eb8cdd7ed94ea1208be50695a2807d1a9668f138a81e02f2ce89c59d5fb4"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+      "remote_before_version_id": "f4SYi3jjAmDrkIlfMSfD_ubkDsYQHDZi",
+      "sha256": "e41f5e5c2ce87abb634ba1f761986cc77b433a8c870a606125296172597627ad"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+      "remote_before_version_id": "cpDbDB975D0DzgvFqvB0ccF.vsQ8CV9L",
+      "sha256": "9a8cdf45dd800e64d9c34c8b756c4314727deaffdd6bffd27b355b64dd7d837a"
+    },
+    {
+      "change": "cleaned platemap",
+      "relative_path": "2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+      "remote_before_version_id": "xZ1mJleIRS2PEIMWuzWrI087e20snW1P",
+      "sha256": "f29b2c34d126f76a125cf1820834abea2970563adde55ec74742955ec09093e9"
+    }
+  ],
+  "release_commit": "ac8cb7b407a869051e2a80b3e448d33b0efaeec3",
+  "remaining_uncommitted_work": "Unrelated pipeline execution/compression changes and B17/B18/B19 configs are preserved; their observed bytes, where audited, are snapshot-bound, not claimed to equal the release commit.",
+  "removed_column_cells": {
+    "aa_change": 5754,
+    "ccsb_mutation_id": 5754,
+    "clone_ID": 5108,
+    "nt_change_cdna": 5754,
+    "orf_id_wt": 5754,
+    "symbol_original": 720
+  },
+  "retained_column_changes": {
+    "gene_allele": 36,
+    "node_type": 16,
+    "symbol": 24
+  },
+  "s3_writes": false,
+  "scope_objects": 24,
+  "status": "data_ready_authentication_and_explicit_upload_approval_required",
+  "tests": {
+    "launch_provenance": 5,
+    "metadata": 19
+  }
+}
