@@ -4,6 +4,8 @@ import base64
 import fcntl
 import json
 import os
+import re
+import subprocess
 from pathlib import Path
 from datetime import datetime, timezone
 
@@ -12,6 +14,8 @@ from botocore import UNSIGNED
 from botocore.config import Config
 from audit_metadata import ROOT, PM, MIRROR, BUCKET, PREFIX, audit, sha, save_json
 from validate_metadata import validate
+
+PROFILE = "broad-imaging-administrator"
 
 
 def read_checked(directory, record):
@@ -35,14 +39,14 @@ def check_remote(entry, obj, data):
 
 def check_identity(response):
     arn = response["Arn"]
-    if response.get("Account") != "385009899373" or not arn.startswith(
-        "arn:aws:sts::385009899373:assumed-role/add-jump-cp-role/"
+    if response.get("Account") != "385009899373" or not re.fullmatch(
+        r"arn:aws:sts::385009899373:assumed-role/AWSReservedSSO_AdministratorAccess_[0-9a-fA-F]{16}/[^/]+", arn
     ):
-        raise ValueError("CPG publication requires the verified add-jump-cp-role in account 385009899373")
+        raise ValueError("CPG publication requires the verified broad-imaging-administrator SSO identity in account 385009899373")
     return arn
 
 
-def publish(evidence, approved_sha, profile):
+def publish(evidence, approved_sha, profile=PROFILE, dry_run=False):
     evidence = evidence.resolve()
     raw = (evidence / "manifest.json").read_bytes()
     if sha(raw) != approved_sha:
@@ -83,6 +87,9 @@ def publish(evidence, approved_sha, profile):
         if sha(data) != entry["after_sha256"] or (MIRROR / rel).read_bytes() != data:
             raise ValueError(f"Local/mirror mismatch: {rel}")
         payloads[entry["key"]] = data
+    if profile != PROFILE:
+        raise ValueError(f"Only the explicitly authorized {PROFILE} profile may be used")
+    publisher_sha = sha(Path(__file__).read_bytes())
     session = boto3.Session(profile_name=profile)
     config = Config(connect_timeout=15, read_timeout=30, retries={"max_attempts": 2})
     identity = check_identity(session.client("sts", config=config).get_caller_identity())
@@ -93,10 +100,13 @@ def publish(evidence, approved_sha, profile):
         raise RuntimeError("Installed S3 client does not support conditional PutObject")
     with (evidence / ".publish.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        log_path = evidence / ("dry_run_receipts.jsonl" if dry_run else "publication_receipts.jsonl")
         def record(event):
             event.update(created_utc=datetime.now(timezone.utc).isoformat(), identity=identity,
-                         manifest_sha256=approved_sha)
-            with (evidence / "publication_receipts.jsonl").open("a") as log:
+                         profile=profile, manifest_sha256=approved_sha,
+                         audit_git_commit=manifest.get("git_baseline"), publisher_sha256=publisher_sha,
+                         mode="dry_run" if dry_run else "apply")
+            with log_path.open("a") as log:
                 log.write(json.dumps(event, sort_keys=True) + "\n")
                 log.flush()
                 os.fsync(log.fileno())
@@ -109,7 +119,51 @@ def publish(evidence, approved_sha, profile):
             obj, data = fetch(entry)
             if check_remote(entry, obj, data) == "needs_upload":
                 pending.append(entry)
-        record({"event": "preflight_passed", "pending_objects": len(pending)})
+        if dry_run:
+            record({"event": "preflight_passed", "pending_objects": len(pending), "s3_writes": False})
+            for entry in pending:
+                command = ["aws", "s3", "cp", str(ROOT / PM / entry["relative_path"]),
+                           f"s3://{BUCKET}/{entry['key']}", "--profile", profile, "--dryrun"]
+                record({"event": "dry_run_command_started", "key": entry["key"], "command": command,
+                        "before_sha256": entry["remote_before"]["sha256"], "after_sha256": entry["after_sha256"],
+                        "before_version_id": entry["remote_version_id"]})
+                result = subprocess.run(command, capture_output=True, text=True)
+                record({"event": "dry_run_command_completed", "key": entry["key"],
+                        "returncode": result.returncode, "stdout": result.stdout, "stderr": result.stderr})
+                print(result.stdout, end="")
+                if result.returncode:
+                    raise RuntimeError(f"AWS CLI dry-run failed for {entry['key']}; see {log_path}")
+            # A preview never attests files that changed during its execution.
+            for item in manifest["files"]:
+                if sha((ROOT / item["repository_path"]).read_bytes()) != item["current"]["sha256"]:
+                    raise RuntimeError(f"Local metadata/code changed during dry-run: {item['repository_path']}")
+            for entry in manifest["platemaps"]:
+                data = payloads[entry["key"]]
+                if (ROOT / PM / entry["relative_path"]).read_bytes() != data or (MIRROR / entry["relative_path"]).read_bytes() != data:
+                    raise RuntimeError(f"Local/mirror changed during dry-run: {entry['key']}")
+            record({"event": "dry_run_completed", "pending_keys": [x["key"] for x in pending],
+                    "s3_writes": False, "write_permissions_tested": False})
+            save_json(evidence / "dry_run_status.json", {"status": "dry_run_passed_not_published",
+                      "manifest_sha256": approved_sha, "profile": profile, "identity": identity,
+                      "publisher_sha256": publisher_sha, "audit_git_commit": manifest.get("git_baseline"),
+                      "receipts_sha256": sha(log_path.read_bytes()), "pending_keys": [x["key"] for x in pending],
+                      "completed_utc": datetime.now(timezone.utc).isoformat(), "write_permissions_tested": False})
+            print(f"Dry-run passed for {len(pending)} pending objects; no writes or write-permission test. Receipts: {evidence}")
+            return
+        # Require a completed preview of these exact inputs, including on a resumed apply.
+        dry_status_path = evidence / "dry_run_status.json"
+        if not dry_status_path.exists():
+            raise ValueError("A successful logged --dry-run is required before --apply")
+        dry_status = json.loads(dry_status_path.read_text())
+        if (dry_status.get("status") != "dry_run_passed_not_published" or
+                dry_status.get("manifest_sha256") != approved_sha or dry_status.get("profile") != profile or
+                dry_status.get("publisher_sha256") != publisher_sha or
+                dry_status.get("receipts_sha256") != sha((evidence / "dry_run_receipts.jsonl").read_bytes()) or
+                not {x["key"] for x in pending} <= set(dry_status.get("pending_keys", []))):
+            raise ValueError("Dry-run provenance does not match this publication; rerun --dry-run and review it")
+        record({"event": "preflight_passed", "pending_objects": len(pending),
+                "dry_run_status_sha256": sha(dry_status_path.read_bytes()),
+                "dry_run_receipts_sha256": dry_status["receipts_sha256"]})
         for entry in pending:
             data = payloads[entry["key"]]
             record({"event": "put_started", "key": entry["key"], "before_version_id": entry["remote_version_id"],
@@ -148,6 +202,8 @@ def publish(evidence, approved_sha, profile):
         receipt_hash = sha((evidence / "publication_receipts.jsonl").read_bytes())
         save_json(evidence / "publication_status.json", {"status": "synchronized_at_readback",
                   "manifest_sha256": approved_sha, "receipts_sha256": receipt_hash,
+                  "profile": profile, "identity": identity, "audit_git_commit": manifest.get("git_baseline"),
+                  "publisher_sha256": publisher_sha, "dry_run_status_sha256": sha(dry_status_path.read_bytes()),
                   "verified_utc": datetime.now(timezone.utc).isoformat()})
         print(f"Verified {len(verified)} objects; uploaded {len(pending)}. Receipts: {evidence}")
 
@@ -155,14 +211,17 @@ def publish(evidence, approved_sha, profile):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--evidence", type=Path)
-    parser.add_argument("--apply", action="store_true", help="Perform reviewed, conditional S3 writes")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--apply", action="store_true", help="Perform reviewed, conditional S3 writes after a logged dry-run")
+    mode.add_argument("--dry-run", "--dryrun", dest="dry_run", action="store_true",
+                      help="Verify the audit and SSO identity, then log AWS CLI cp --dryrun; never write S3")
     parser.add_argument("--approve-sha256", help="SHA256 of the reviewed manifest.json")
-    parser.add_argument("--profile", default="varchamp-cpg-publisher")
+    parser.add_argument("--profile", default=PROFILE, choices=[PROFILE])
     args = parser.parse_args()
-    if args.apply:
+    if args.apply or args.dry_run:
         if not args.evidence or not args.approve_sha256:
-            parser.error("--apply requires --evidence and --approve-sha256")
-        publish(args.evidence, args.approve_sha256, args.profile)
+            parser.error("--dry-run/--apply requires --evidence and --approve-sha256")
+        publish(args.evidence, args.approve_sha256, args.profile, dry_run=args.dry_run)
     elif args.evidence:
         print((args.evidence / "status.json").read_text())
         print("Read-only: review manifest.json and changes/; --apply is required for S3 writes.")

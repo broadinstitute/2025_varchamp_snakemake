@@ -1,6 +1,8 @@
 """Small offline safety checks; no AWS credentials, network calls or repository writes."""
 import io
 import json
+import subprocess
+import sys
 from types import SimpleNamespace
 from pathlib import Path
 import tempfile
@@ -8,10 +10,20 @@ import unittest
 from unittest.mock import patch
 
 from audit_metadata import cell_changes, sha, tsv, save_json, repair_combined_tsv
-from publish_metadata import check_identity, check_remote, publish, read_checked
+from publish_metadata import PROFILE, check_identity, check_remote, publish, read_checked
 
 
 class MetadataProvenanceTests(unittest.TestCase):
+    def test_cli_preview_and_apply_are_mutually_exclusive_and_profile_is_fixed(self):
+        script = Path(__file__).with_name("publish_metadata.py")
+        for arguments in [["--apply", "--dry-run"], ["--dryrun"], ["--profile", "unapproved-profile"]]:
+            result = subprocess.run([sys.executable, str(script), *arguments], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 2, result.stderr)
+        help_result = subprocess.run([sys.executable, str(script), "--help"], capture_output=True, text=True)
+        self.assertEqual(help_result.returncode, 0)
+        self.assertIn(PROFILE, help_result.stdout)
+        self.assertIn("--dry-run", help_result.stdout)
+
     def test_keyed_diff_tracks_cells_added_and_removed_columns(self):
         changes = cell_changes([{"well": "A01", "allele": "KLH3", "dropped": ""}],
                                [{"well": "A01", "allele": "KLHL3"}], ["well"])
@@ -23,10 +35,15 @@ class MetadataProvenanceTests(unittest.TestCase):
             cell_changes([{"well": "A01"}, {"well": "A01"}], [], ["well"])
         self.assertEqual(tsv(b"Assay_Plate_Barcode,Plate_Map_Name\np1,m1\n", ",")[0]["Plate_Map_Name"], "m1")
 
-    def test_publisher_refuses_admin_machine_or_wrong_account_identity(self):
-        for account, arn in [("385009899373", "arn:aws:sts::385009899373:assumed-role/broad-imaging-s3-data/test"),
-                             ("385009899373", "arn:aws:sts::385009899373:assumed-role/AWSReservedSSO_AdministratorAccess_test/test"),
-                             ("123456789012", "arn:aws:sts::123456789012:assumed-role/add-jump-cp-role/test")]:
+    def test_publisher_accepts_only_expected_account_and_sso_admin_identity(self):
+        valid = "arn:aws:sts::385009899373:assumed-role/AWSReservedSSO_AdministratorAccess_0123456789abcdef/user"
+        self.assertEqual(check_identity({"Account": "385009899373", "Arn": valid}), valid)
+        for account, arn in [("385009899373", "arn:aws:sts::385009899373:assumed-role/OtherRole/test"),
+                             ("385009899373", "arn:aws:iam::385009899373:user/test"),
+                             ("385009899373", valid.replace("AdministratorAccess", "ReadOnlyAccess")),
+                             ("385009899373", valid.replace("0123456789abcdef", "invalid")),
+                             ("123456789012", valid),
+                             ("385009899373", valid.replace("385009899373", "123456789012"))]:
             with self.assertRaisesRegex(ValueError, "requires the verified"):
                 check_identity({"Account": account, "Arn": arn})
 
@@ -110,7 +127,7 @@ class MetadataProvenanceTests(unittest.TestCase):
                 (evidence / f"old{i}").write_bytes(old)
                 objects[entry["key"]] = (old, "v1", "e1")
             save_json(evidence / "manifest.json", {"status": "audit_passed_not_published", "blockers": [],
-                      "platemaps": entries, "files": [], "evidence_hashes": []})
+                      "git_baseline": "a" * 40, "platemaps": entries, "files": [], "evidence_hashes": []})
             digest = sha((evidence / "manifest.json").read_bytes())
             writes = []
             def get_object(Bucket, Key, **kwargs):
@@ -128,17 +145,58 @@ class MetadataProvenanceTests(unittest.TestCase):
                 meta=SimpleNamespace(service_model=SimpleNamespace(operation_model=lambda _: SimpleNamespace(
                     input_shape=SimpleNamespace(members={"IfMatch": None})))) )
             sts = SimpleNamespace(get_caller_identity=lambda: {"Account": "385009899373",
-                "Arn": "arn:aws:sts::385009899373:assumed-role/add-jump-cp-role/offline-test"})
+                "Arn": "arn:aws:sts::385009899373:assumed-role/AWSReservedSSO_AdministratorAccess_0123456789abcdef/offline-test"})
             session = SimpleNamespace(client=lambda kind, **kwargs: sts if kind == "sts" else s3)
             with patch("publish_metadata.ROOT", root), patch("publish_metadata.PM", Path("pm")), \
-                 patch("publish_metadata.MIRROR", mirror), patch("publish_metadata.boto3.Session", return_value=session), \
+                 patch("publish_metadata.MIRROR", mirror), patch("publish_metadata.boto3.Session", return_value=session) as aws_session, \
+                 patch("publish_metadata.subprocess.run", return_value=SimpleNamespace(returncode=0, stdout="(dryrun) upload: fixture\n", stderr="")) as cli, \
                  patch("publish_metadata.validate", return_value={"status": "no_blockers_in_checked_rules",
                        "files": [{"path": "pm/" + entry["relative_path"]} for entry in entries]}):
-                publish(evidence, digest, "offline")
-                publish(evidence, digest, "offline")
+                with self.assertRaisesRegex(ValueError, "Only the explicitly authorized"):
+                    publish(evidence, digest, "unapproved-profile", dry_run=True)
+                aws_session.assert_not_called()
+                with self.assertRaisesRegex(ValueError, "successful logged --dry-run"):
+                    publish(evidence, digest)
+                self.assertEqual(writes, [])
+                publish(evidence, digest, dry_run=True)
+                aws_session.assert_called_with(profile_name=PROFILE)
+                command = cli.call_args.args[0]
+                self.assertEqual(command[:3], ["aws", "s3", "cp"])
+                self.assertEqual(command[-3:], ["--profile", PROFILE, "--dryrun"])
+                self.assertEqual(writes, [])
+                self.assertFalse((evidence / "publication_status.json").exists())
+                self.assertFalse((evidence / "publication_receipts.jsonl").exists())
+                preview = json.loads((evidence / "dry_run_status.json").read_text())
+                self.assertFalse(preview["write_permissions_tested"])
+                self.assertEqual(preview["audit_git_commit"], "a" * 40)
+                # A failed later preview must invalidate the previous successful preview.
+                cli.return_value = SimpleNamespace(returncode=1, stdout="", stderr="fixture CLI failure")
+                with self.assertRaisesRegex(RuntimeError, "dry-run failed"):
+                    publish(evidence, digest, dry_run=True)
+                with self.assertRaisesRegex(ValueError, "Dry-run provenance"):
+                    publish(evidence, digest)
+                self.assertEqual(writes, [])
+                cli.return_value = SimpleNamespace(returncode=0, stdout="", stderr="")
+                publish(evidence, digest, dry_run=True)
+                preview_path = evidence / "dry_run_status.json"
+                preview = json.loads(preview_path.read_text())
+                for key, invalid in [("manifest_sha256", "changed"), ("profile", "wrong"),
+                                     ("publisher_sha256", "changed"), ("receipts_sha256", "changed"),
+                                     ("pending_keys", [])]:
+                    with self.subTest(tampered=key):
+                        save_json(preview_path, {**preview, key: invalid})
+                        with self.assertRaisesRegex(ValueError, "Dry-run provenance"):
+                            publish(evidence, digest)
+                        self.assertEqual(writes, [])
+                save_json(preview_path, preview)
+                publish(evidence, digest)
+                publish(evidence, digest)
             self.assertEqual(len(writes), 1)
             status = json.loads((evidence / "publication_status.json").read_text())
             self.assertEqual(status["status"], "synchronized_at_readback")
+            self.assertEqual(status["profile"], PROFILE)
+            self.assertEqual(status["audit_git_commit"], "a" * 40)
+            self.assertEqual(status["dry_run_status_sha256"], sha(preview_path.read_bytes()))
 
     def test_guarded_repair_preserves_original_and_rejects_stale_local_file(self):
         with tempfile.TemporaryDirectory() as tmp:
