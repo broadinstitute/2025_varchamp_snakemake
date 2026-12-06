@@ -1,0 +1,30 @@
+{
+  "audit_git_commit": "192372c96c2911e2305c4741a8726d3a39d28629",
+  "completed_utc": "2026-12-06T21:11:02.029848+00:00",
+  "identity": "arn:aws:sts::385009899373:assumed-role/AWSReservedSSO_AdministratorAccess_e1c0ca95db152ef0/shenrunx@broadinstitute.org",
+  "manifest_sha256": "d487156cf14d4e9fc47e1072c1fb76fd8cb304fb89f38fbbd31b39eccfaee2b6",
+  "pending_keys": [
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/barcode_platemap.csv",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+    "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt"
+  ],
+  "profile": "broad-imaging-administrator",
+  "publisher_sha256": "703a1db125910045da8094b64a09f5dae3a07312e4a5ba4055ea73f70f393984",
+  "receipts_sha256": "ab09819bf6a8fd5f828f827ad2207fc292f9fed525a77cb5ed182df315a375f3",
+  "status": "dry_run_passed_not_published",
+  "write_permissions_tested": false
+}
