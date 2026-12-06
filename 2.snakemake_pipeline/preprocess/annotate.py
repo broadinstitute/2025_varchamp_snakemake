@@ -2,6 +2,7 @@
 import pandas as pd
 import numpy as np
 from utils import remove_nan_infs_columns
+from metadata_columns import deprecated_columns
 from typing import List
 import sys
 sys.path.append("..")
@@ -21,6 +22,9 @@ def annotate_with_platemap(
 
     profile = pd.read_parquet(profile_path, engine="pyarrow")
     platemap = pd.read_csv(platemap_path, sep="\t").copy()
+    # Discard original construct annotations, including those carried in legacy profiles.
+    profile = profile.drop(columns=deprecated_columns(profile.columns))
+    platemap = platemap.drop(columns=deprecated_columns(platemap.columns))
 
     if "Metadata_Well" not in platemap.columns:
         platemap["Metadata_Well"] = platemap["well_position"]

@@ -4,13 +4,15 @@ import pandas as pd
 import numpy as np
 import scipy.stats as ss
 import polars as pl
+from metadata_columns import DEPRECATED_METADATA_COLUMNS, deprecated_columns
 
 
 def find_feat_cols(lframe):
-    return [col for col in lframe.columns if not col.startswith('Metadata_')]
+    return [col for col in lframe.columns if not col.startswith('Metadata_') and col not in DEPRECATED_METADATA_COLUMNS]
 
 def find_meta_cols(lframe):
-    return [col for col in lframe.columns if col.startswith('Metadata_')]
+    deprecated = set(deprecated_columns(lframe.columns))
+    return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
 
 def remove_nan_infs_columns(dframe: pd.DataFrame):
     """Remove columns with NaN and INF"""

@@ -1,5 +1,6 @@
 """Filter cells and wells"""
 import polars as pl
+from metadata_columns import deprecated_columns
 
 
 def filter_cells(input_path: str, output_path: str, TC: list, NC: list, PC: list, cPC: list)-> None:
@@ -56,6 +57,9 @@ def filter_cells(input_path: str, output_path: str, TC: list, NC: list, PC: list
         .filter(pl.col("Metadata_CellID").is_in(cell_IDs))
         .collect()
     )
+
+    # Also clean cached profiles produced before deprecated construct fields were removed.
+    dframe = dframe.drop(deprecated_columns(dframe.columns))
 
     # filter wells with NA (allele mixture or empty)
     dframe = dframe.filter(~pl.col("Metadata_symbol").is_null())
