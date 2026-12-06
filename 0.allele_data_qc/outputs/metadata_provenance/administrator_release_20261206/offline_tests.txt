@@ -1,0 +1,31 @@
+test_blocked_or_unapproved_manifest_cannot_authenticate (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_cli_preview_and_apply_are_mutually_exclusive_and_profile_is_fixed (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_duplicate_keys_refused_and_csv_barcode_parsed (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_guarded_repair_preserves_original_and_rejects_stale_local_file (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_keyed_diff_tracks_cells_added_and_removed_columns (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_old_passed_manifest_cannot_bypass_semantic_blockers (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_publish_conditional_write_readback_and_resume_offline (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_publisher_accepts_only_expected_account_and_sso_admin_identity (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_publisher_refuses_duplicate_or_out_of_scope_targets_before_auth (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_remote_guard_supports_resume_but_rejects_third_party_changes (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_snapshot_tamper_and_path_escape_refused (test_metadata_provenance.MetadataProvenanceTests) ... ok
+test_all_deprecated_fields_refused_even_if_empty (test_validate_metadata.SemanticTests) ... ok
+test_annotation_and_feature_guards_cover_legacy_inputs (test_validate_metadata.SemanticTests) ... ok
+test_cleanup_is_idempotent_and_preserves_final_tpm1_and_exclusion (test_validate_metadata.SemanticTests) ... ok
+test_exclusions_and_deferred_batches (test_validate_metadata.SemanticTests) ... ok
+test_notebook_uses_same_column_policy (test_validate_metadata.SemanticTests) ... ok
+test_substitutions_synonymous_and_stop_need_no_aa_column (test_validate_metadata.SemanticTests) ... ok
+test_type_and_symbol_consistency (test_validate_metadata.SemanticTests) ... ok
+test_uppercase_and_invalid_amino_acids (test_validate_metadata.SemanticTests) ... ok
+test_wells_whitespace_and_missing_batches (test_validate_metadata.SemanticTests) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.040s
+
+OK
+Installed eight ledger-derived PC corrections: /tmp/tmpl1d_07_9/2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv. Rerun audit before publishing.
+(dryrun) upload: fixture
+Dry-run passed for 1 pending objects; no writes or write-permission test. Receipts: /tmp/tmp2w3qrwa2/evidence
+Dry-run passed for 1 pending objects; no writes or write-permission test. Receipts: /tmp/tmp2w3qrwa2/evidence
+Verified 24 objects; uploaded 1. Receipts: /tmp/tmp2w3qrwa2/evidence
+Verified 24 objects; uploaded 0. Receipts: /tmp/tmp2w3qrwa2/evidence
