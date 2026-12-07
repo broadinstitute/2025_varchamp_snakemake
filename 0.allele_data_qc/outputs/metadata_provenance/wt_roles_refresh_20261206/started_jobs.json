@@ -1,0 +1,28 @@
+{
+  "freeze_manifest_sha256": "cdee4b3e184186185eaaa7e475ed56651829c657e75a68aa5b8d534d9a890d07",
+  "jobs": [
+    {
+      "batch": 13,
+      "cpu_affinity": "0-63",
+      "log": "2.snakemake_pipeline/outputs/wt_role_refresh_20261206/batch13.log",
+      "pid": 2016959
+    },
+    {
+      "batch": 14,
+      "cpu_affinity": "64-127",
+      "log": "2.snakemake_pipeline/outputs/wt_role_refresh_20261206/batch14.log",
+      "pid": 2016960
+    }
+  ],
+  "metadata_commit": "dadd2a4",
+  "output_policy": "isolated; historical profiles and classification results are not overwritten",
+  "s3_writes": false,
+  "source_snapshot_commit": "afac67571d05ece14447bb2da23e3498586f9e05",
+  "started_utc": "2026-12-07T03:57:11.986875+00:00",
+  "status": "started_not_complete",
+  "visible_gpus": [
+    0,
+    1,
+    2
+  ]
+}
