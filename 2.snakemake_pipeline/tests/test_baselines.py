@@ -186,6 +186,38 @@ class BaselineTests(unittest.TestCase):
             self.assertEqual(len(folds.loc[folds.status.eq("completed")]), len(metrics))
             self.assertFalse(metrics.loc[~metrics.Metadata_Control].allele_0.str.startswith("H_").any())
 
+    def test_splitter_layout_exclusions_are_explicit(self):
+        for layout in ["missing_plate", "three_wells", "eight_wells"]:
+            multi = layout != "missing_plate"
+            frame = fixture(multi)
+            if multi:
+                ctrl = frame.Metadata_symbol.eq("CTRL")
+                if layout == "three_wells":
+                    frame = frame.loc[~(ctrl & frame.Metadata_well_position.eq("C3"))]
+                else:
+                    extra = frame.loc[ctrl].copy()
+                    for column in ["Metadata_Well", "Metadata_well_position"]:
+                        extra[column] += "extra"
+                    extra["Metadata_ImageNumber"] += 2000
+                    frame = pd.concat([frame, extra], ignore_index=True)
+                reason = "unsupported_control_well_count"
+            else:
+                extra = frame.loc[frame.Metadata_symbol.eq("G")].copy()
+                extra["Metadata_symbol"] = "H"
+                extra["Metadata_gene_allele"] = extra.Metadata_gene_allele.str.replace("G", "H", regex=False)
+                for column in ["Metadata_Well", "Metadata_well_position"]:
+                    extra[column] = "H" + extra[column]
+                    extra.loc[extra.Metadata_Plate.isin(["P3", "P4"]), column] += "other"
+                extra["Metadata_ImageNumber"] += 1000
+                frame = pd.concat([frame, extra], ignore_index=True)
+                reason = "missing_test_plate"
+            self.save(frame)
+            root = self.root / layout
+            with patch.object(helper, "get_available_gpu", return_value=None):
+                run_baselines(self.final, self.full, root, "multi_rep" if multi else "single_rep")
+            folds = pd.read_csv(root / self.final.parent.name / "fold_eligibility.csv")
+            self.assertIn(reason, set(folds.reason.dropna()))
+
     def test_shuffle_uses_shuffled_labels(self):
         frame = fixture().loc[lambda x: x.Metadata_symbol.eq("G")].copy()
         frame["Label"] = frame.Metadata_node_type.eq("disease_wt").astype(int)

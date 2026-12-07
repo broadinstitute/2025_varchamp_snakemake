@@ -114,6 +114,8 @@ def control_group_runner_fewer_rep(
             try:
                 def classify_by_well_pair_helper(df_sampled: pd.DataFrame, well_pair: tuple, log_file=err_logger):
                     """Helper func to run classifiers in parallel"""
+                    if strict and df_sampled.Metadata_well_position.nunique() != 4:
+                        return {f"trn_{well_pair[0]}_{well_pair[1]}": [None, None, None, "unsupported_control_well_count"]}
                     df_train, df_test = stratify_by_well_pair_ctrl(df_sampled, well_pair)
                     issue = baseline_fold_issue(df_train, df_test) if strict else None
                     if issue:

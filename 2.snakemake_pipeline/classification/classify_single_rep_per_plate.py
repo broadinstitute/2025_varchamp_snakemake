@@ -127,6 +127,8 @@ def experimental_runner(
                 df_sampled = df_sampled_[df_sampled_["Metadata_well_position"].isin(ref_var)]
                 ## Define the func. for thread_map the plate on the same df_sampled
                 def classify_by_plate_helper(plate):
+                    if strict and not df_sampled.Metadata_Plate.eq(plate).any():
+                        return {plate: [None, None, None, "missing_test_plate"]}
                     df_train, df_test = stratify_by_plate(df_sampled, plate)
                     issue = baseline_fold_issue(df_train, df_test) if strict else None
                     if issue:
@@ -257,6 +259,8 @@ def control_group_runner(
                     plate_list = get_common_plates(df_group_one, df_group_two)
 
                     def classify_by_plate_helper(plate):
+                        if strict and not df_sampled.Metadata_Plate.eq(plate).any():
+                            return {plate: [None, None, None, "missing_test_plate"]}
                         df_train, df_test = stratify_by_plate(df_sampled, plate)
                         issue = baseline_fold_issue(df_train, df_test) if strict else None
                         if issue:
