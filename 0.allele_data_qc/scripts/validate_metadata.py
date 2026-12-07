@@ -71,7 +71,7 @@ def row_issues(row):
     elif allele != symbol and not allele.startswith(symbol + "_"):
         add("symbol_allele_disagree", f"{symbol} / {allele}")
     if symbol and allele == symbol and node == "allele":
-        add("reference_marked_allele", "Pipeline recomputes disease_wt from finalized identity: " + allele, "warning")
+        add("reference_marked_allele", "WT role must be correct before unpruned profile export: " + allele)
     if node == "disease_wt" and allele != symbol:
         add("variant_marked_reference", allele)
     if "_" in allele:
@@ -151,7 +151,7 @@ def validate(root=ROOT):
                 "Only simple substitutions (including synonymous and Ter) have a defined naming grammar here; other forms require review.",
                 "No inference of physical clone identity, transcript coordinates, clinical assertions, or sequencing validity.",
                 "Blank annotation and missing source data are not repaired or assumed to pass sequencing.",
-                "Historical node types and cPC roles are warnings: filter.py recomputes analytical roles from finalized labels and config.",
+                "Control-policy differences remain warnings; bare-gene references tagged allele are errors at source.",
                 "Original construct fields must be absent; no correction of final labels is inferred from their historical values."]}
 
 
