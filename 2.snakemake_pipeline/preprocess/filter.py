@@ -103,4 +103,4 @@ def filter_cells(input_path: str, output_path: str, TC: list, NC: list, PC: list
         .alias("Metadata_node_type")
     )
     
-    dframe.write_parquet(output_path, compression="gzip")
+    dframe.write_parquet(output_path)

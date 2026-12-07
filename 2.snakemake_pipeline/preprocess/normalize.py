@@ -175,8 +175,7 @@ def select_variant_features_polars(parquet_path, norm_stats_path, variant_feats_
     plate_list = [x[0] for x in plate_list]
     lframe = lframe.filter(pl.col("Metadata_Plate").is_in(plate_list))
     lframe = lframe.select(pl.col(meta_col + list(variant_features)))
-    lframe = lframe.collect().to_pandas()
-    lframe.to_parquet(variant_feats_path, compression="gzip", index=False)
+    lframe.collect().write_parquet(variant_feats_path)
 
 
 def select_variant_features(parquet_path, norm_stats_path, variant_feats_path):

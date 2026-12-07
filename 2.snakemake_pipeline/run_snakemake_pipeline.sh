@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 # Unified Snakemake Pipeline Runner
 # Supports both parallel and sequential batch execution
@@ -7,9 +7,10 @@
 #   ./run_snakemake_pipeline.sh --sequential 15 16 11 # Run batches sequentially
 #   ./run_snakemake_pipeline.sh 13 14                 # Default: sequential
 
-# Activate conda environment
-source ~/software/anaconda3/etc/profile.d/conda.sh
-conda activate varchamp
+# Use pixi environment from repo root
+REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+export CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES:-0,1,2}"
+CORES="${CORES:-256}"
 
 # Memory monitoring function
 monitor_memory() {
@@ -43,7 +44,7 @@ monitor_memory() {
     echo "Memory monitoring finished for $batch_name at $(date)" >> "$log_file"
 }
 
-# Function to run batch with memory monitoring
+# Function to run batch with memory monitoring (sets LAST_SNAKE_PID and LAST_MONITOR_PID in parent shell)
 run_batch_with_monitoring() {
     mkdir -p "outputs/snakemake_logs/"
 
@@ -53,21 +54,20 @@ run_batch_with_monitoring() {
 
     echo "Starting batch $batch_num at $(date)"
 
-    # Run snakemake directly from inputs/snakemake_files (no copy needed)
-    nohup snakemake \
+    # Refuse execution unless input hashes and metadata/code snapshots are recorded first.
+    nohup pixi run --manifest-path "$REPO_ROOT/pyproject.toml" python launch_provenance.py \
+        --batch "$batch_num" -- snakemake \
         --snakefile "$snakefile" \
+        --nolock \
         --rerun-incomplete \
-        --cores 256 > "$log_file" 2>&1 &
+        --cores "$CORES" < /dev/null > "$log_file" 2>&1 &
 
-    local snake_pid=$!
-    echo "Snakemake PID: $snake_pid for batch $batch_num"
+    LAST_SNAKE_PID=$!
+    echo "Snakemake PID: $LAST_SNAKE_PID for batch $batch_num"
 
     # Start memory monitoring in background
-    monitor_memory "$snake_pid" "batch${batch_num}" &
-    local monitor_pid=$!
-
-    # Return both PIDs for caller to manage
-    echo "$snake_pid:$monitor_pid"
+    monitor_memory "$LAST_SNAKE_PID" "batch${batch_num}" < /dev/null >/dev/null 2>&1 &
+    LAST_MONITOR_PID=$!
 }
 
 # Function to wait for batch and report status
@@ -149,12 +149,9 @@ if [ "$MODE" == "parallel" ]; then
 
     # Start all batches
     for batch in "${BATCHES[@]}"; do
-        pids=$(run_batch_with_monitoring "$batch")
-        snake_pid=$(echo "$pids" | cut -d: -f1)
-        monitor_pid=$(echo "$pids" | cut -d: -f2)
-
-        BATCH_PIDS[$batch]=$snake_pid
-        MONITOR_PIDS[$batch]=$monitor_pid
+        run_batch_with_monitoring "$batch"
+        BATCH_PIDS[$batch]=$LAST_SNAKE_PID
+        MONITOR_PIDS[$batch]=$LAST_MONITOR_PID
         echo ""
     done
 
@@ -197,9 +194,9 @@ else
         echo "Running Batch $batch"
         echo "==========================================="
 
-        pids=$(run_batch_with_monitoring "$batch")
-        snake_pid=$(echo "$pids" | cut -d: -f1)
-        monitor_pid=$(echo "$pids" | cut -d: -f2)
+        run_batch_with_monitoring "$batch"
+        snake_pid=$LAST_SNAKE_PID
+        monitor_pid=$LAST_MONITOR_PID
 
         if ! wait_for_batch "$batch" "$snake_pid" "$monitor_pid"; then
             echo ""

@@ -45,26 +45,16 @@ COMMANDS =  """
 
 
 
-def convert_parquet(
-    input_file,
-    output_file,
-    cols=COLUMNS,
-    chunk_size=150000,
-    joins=COMMANDS,
-    thread=2,
-):
-    """Convert sqlite profiles to parquet"""
-
+def _convert_worker(input_file, output_file, cols, chunk_size, joins, thread):
     hash_str = str(random.getrandbits(128))
     parsl_config = Config(
-                        executors=[
-                            ThreadPoolExecutor(
-                                max_threads=thread
-                            )
-                        ],
-                        run_dir=f'./runinfo/{hash_str}'
-                    )
-   
+        executors=[
+            ThreadPoolExecutor(
+                max_threads=int(thread)
+            )
+        ],
+        run_dir=f'./runinfo/{hash_str}'
+    )
     convert(
         source_path=input_file,
         dest_path=output_file,
@@ -76,3 +66,27 @@ def convert_parquet(
         reload_parsl_config=True,
         parsl_config=parsl_config
     )
+
+
+def convert_parquet(
+    input_file,
+    output_file,
+    cols=COLUMNS,
+    chunk_size=150000,
+    joins=COMMANDS,
+    thread=2,
+):
+    """Convert sqlite profiles to parquet in an isolated process to avoid Parsl singleton conflicts."""
+    import multiprocessing as mp
+    import os
+    if os.path.exists(output_file):
+        os.remove(output_file)
+    ctx = mp.get_context("spawn")
+    proc = ctx.Process(
+        target=_convert_worker,
+        args=(input_file, output_file, cols, chunk_size, joins, int(thread)),
+    )
+    proc.start()
+    proc.join()
+    if proc.exitcode != 0:
+        raise RuntimeError(f"convert_parquet failed for {input_file} with exit code {proc.exitcode}")

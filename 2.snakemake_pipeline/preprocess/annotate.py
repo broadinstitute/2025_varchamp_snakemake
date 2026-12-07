@@ -38,7 +38,7 @@ def annotate_with_platemap(
     # Annotate with platemap
     aligned_df = platemap.merge(profile, on=["Metadata_Well"], how="inner")
 
-    aligned_df.to_parquet(path=output_file_path, compression="gzip", index=False)
+    aligned_df.to_parquet(path=output_file_path, index=False)
 
 
 def aggregate(plate_list: List[str], output_path: str):
@@ -50,14 +50,14 @@ def aggregate(plate_list: List[str], output_path: str):
         df = pd.read_parquet(file)
         df_plate_list.append(df)
     df_agg = pd.concat(df_plate_list, ignore_index=True)
-    df_agg.to_parquet(path=output_path, compression="gzip", index=False)
+    df_agg.to_parquet(path=output_path, index=False)
 
 
 def filter_nan(input_path: str, output_path: str):
     """Filter nan and inf columns"""
     dframe = pd.read_parquet(input_path)
     dframe = remove_nan_infs_columns(dframe)
-    dframe.to_parquet(output_path, compression="gzip", index=False)
+    dframe.to_parquet(output_path, index=False)
 
 
 def drop_nan_features(input_path: str, output_path: str, cell_threshold=100):
@@ -104,7 +104,7 @@ def drop_nan_features(input_path: str, output_path: str, cell_threshold=100):
         np.isfinite(sc_profiles[feat_col]).all().all()
     ), "Dataframe contain infinite feature values."
 
-    sc_profiles.to_parquet(output_path, compression='gzip', index=False)
+    sc_profiles.to_parquet(output_path, index=False)
 
 
 def drop_empty_wells(
@@ -119,4 +119,4 @@ def drop_empty_wells(
     dframe = dframe[~dframe["Metadata_well_position"].isna()].reset_index(drop=True)
     # drop transfection control wells
     dframe = dframe[~dframe[pert_col].isin(pert_name)].reset_index(drop=True)
-    dframe.to_parquet(output_path, compression="gzip", index=False)
+    dframe.to_parquet(output_path, index=False)

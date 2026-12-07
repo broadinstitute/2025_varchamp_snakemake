@@ -1,5 +1,6 @@
 import sys
 import os
+import itertools
 import numpy as np
 import pandas as pd
 import cupy as cp
@@ -10,29 +11,16 @@ from utils import find_feat_cols, find_meta_cols
 
 # Constants
 FEAT_TYPE_SET = ["GFP", "DNA", "AGP", "Mito", "Morph"] ##, "DNA", "AGP", "Mito", "Morph", temporarily disable other channels
+_GPU_CYCLE = itertools.count()
 
 # GPU Management
 def get_available_gpu():
-    """Get the least loaded GPU device ID"""
+    """Get a GPU device ID bounded to at most 3 of 4 GPUs via round-robin."""
     try:
-        # Get number of available GPUs
-        num_gpus = cp.cuda.runtime.getDeviceCount()
-        if num_gpus == 0:
+        num_gpus = min(3, cp.cuda.runtime.getDeviceCount())
+        if num_gpus <= 0:
             return None
-            
-        # Get current GPU utilization - use GPU with lowest memory usage
-        best_gpu = 0
-        min_memory = float('inf')
-        
-        for gpu_id in range(num_gpus):
-            with cp.cuda.Device(gpu_id):
-                mem_info = cp.cuda.runtime.memGetInfo()
-                used_memory = mem_info[1] - mem_info[0]  # total - free = used
-                if used_memory < min_memory:
-                    min_memory = used_memory
-                    best_gpu = gpu_id
-                    
-        return best_gpu
+        return next(_GPU_CYCLE) % num_gpus
     except Exception:
         return None
 
@@ -167,23 +155,20 @@ def classifier_gpu(df_train, df_test, log_file, target="Label", shuffle=False):
         feat_importances = pd.Series(np.nan, index=df_train[feat_col].columns)
         return feat_importances, None, None
 
-    # Prepare data based on GPU availability
+    # Prepare data and run XGBoost on GPU (inside device context so fit & predict match ordinal)
+    x_train_np = df_train[feat_col].to_numpy()
+    x_test_np = df_test[feat_col].to_numpy()
+    y_train_np = df_train[target].values
+    y_test_np = df_test[target].values
+    if shuffle:
+        y_train_np = np.random.permutation(y_train_np.copy())
+
     if use_gpu:
         try:
             with cp.cuda.Device(gpu_id):
-                # Convert data to numpy first, then to CuPy on the specific device
-                x_train_np = df_train[feat_col].to_numpy()
-                x_test_np = df_test[feat_col].to_numpy()
-                y_train_np = df_train[target].values
-                y_test_np = df_test[target].values
-                
-                # Move to GPU
-                x_train = cp.array(x_train_np)
-                x_test = cp.array(x_test_np) 
-                y_train = cp.array(y_train_np)
-                y_test = cp.array(y_test_np)
-                
-                # XGBoost configuration for GPU
+                x_train = cp.asarray(x_train_np)
+                x_test = cp.asarray(x_test_np)
+                y_train = cp.asarray(y_train_np)
                 xgb_params = {
                     "objective": "binary:logistic",
                     "n_estimators": 150,
@@ -192,39 +177,30 @@ def classifier_gpu(df_train, df_test, log_file, target="Label", shuffle=False):
                     "learning_rate": 0.05,
                     "scale_pos_weight": scale_pos_weight,
                 }
+                model = xgb.XGBClassifier(**xgb_params)
+                model.fit(x_train, y_train, verbose=False)
+                pred_score = model.predict_proba(x_test)[:, 1]
+                if hasattr(pred_score, "get"):
+                    pred_score = pred_score.get()
         except Exception as e:
-            log_file.write(f"GPU initialization failed: {e}, falling back to CPU\n")
+            log_file.write(f"GPU training failed on cuda:{gpu_id}: {e}, falling back to CPU\n")
             use_gpu = False
-    
+
     if not use_gpu:
-        # CPU fallback
-        x_train = df_train[feat_col].to_numpy()
-        x_test = df_test[feat_col].to_numpy()
-        y_train = df_train[target].values
-        y_test = df_test[target].values
-        
         xgb_params = {
-            "objective": "binary:logistic", 
+            "objective": "binary:logistic",
             "n_estimators": 150,
             "tree_method": "hist",
             "learning_rate": 0.05,
             "scale_pos_weight": scale_pos_weight,
+            "n_jobs": 2,
         }
+        model = xgb.XGBClassifier(**xgb_params)
+        model.fit(x_train_np, y_train_np, verbose=False)
+        pred_score = model.predict_proba(x_test_np)[:, 1]
 
-    if shuffle:
-        # Create shuffled train labels
-        if use_gpu:
-            y_train_shuff = y_train.copy()
-            y_train_shuff = cp.random.permutation(y_train_shuff)
-        else:
-            y_train_shuff = np.random.permutation(y_train.copy())
-
-    # Train model
-    model = xgb.XGBClassifier(**xgb_params)
-    model.fit(x_train, y_train, verbose=False)
-
-    # Get predictions and scores
-    pred_score = model.predict_proba(x_test)[:, 1]
+    y_train_cpu = y_train_np
+    y_test_cpu = y_test_np
 
     # Return classifier info
     info_0 = df_test[df_test["Label"] == 0].iloc[0]
@@ -236,15 +212,7 @@ def classifier_gpu(df_train, df_test, log_file, target="Label", shuffle=False):
         + "_"
         + info_1["Metadata_well_position"]
     )
-    
-    # Convert GPU arrays back to CPU for output
-    if use_gpu:
-        y_train_cpu = y_train.get() if hasattr(y_train, 'get') else y_train
-        y_test_cpu = y_test.get() if hasattr(y_test, 'get') else y_test
-    else:
-        y_train_cpu = y_train
-        y_test_cpu = y_test
-        
+
     classifier_df = pd.DataFrame({
         "Classifier_ID": [class_ID],
         "Plate": [info_0["Metadata_Plate"]],
@@ -280,105 +248,5 @@ def classifier_gpu(df_train, df_test, log_file, target="Label", shuffle=False):
 
 
 def classifier(df_train, df_test, log_file, target="Label", shuffle=False):
-    """
-    CPU-only XGBoost classifier for single-cell profiles from ref. and var. alleles.
-    Simplified version without GPU dependencies for better stability and debugging.
-    """
-    feat_col = find_feat_cols(df_train)
-    feat_col.remove(target)
-
-    num_pos = df_train[df_train[target] == 1].shape[0]
-    num_neg = df_train[df_train[target] == 0].shape[0]
-
-    unique_plates = ",".join(sorted(df_train['Metadata_Plate'].unique()))
-    gene_symbols = ",".join(sorted(df_train['Metadata_symbol'].unique()))
-    wells = ",".join(sorted(df_train['Metadata_well_position'].unique()))
-
-    if (num_pos == 0) or (num_neg == 0):
-        log_file.write(f"Missing positive/negative labels for {gene_symbols} in wells: {wells} from plates {unique_plates}\n")
-        log_file.write(f"Size of pos: {num_pos}, Size of neg: {num_neg}\n")
-        print(f"Size of pos: {num_pos}, Size of neg: {num_neg}")
-        feat_importances = pd.Series(np.nan, index=df_train[feat_col].columns)
-        return feat_importances, None, None
-
-    scale_pos_weight = num_neg / num_pos
-
-    if (scale_pos_weight > 100) or (scale_pos_weight < 0.01):
-        log_file.write(f"Extreme class imbalance for {gene_symbols} in wells: {wells} from plates {unique_plates}\n")
-        log_file.write(f"Scale_pos_weight: {scale_pos_weight}, Size of pos: {num_pos}, Size of neg: {num_neg}\n")
-        print(
-            f"Scale_pos_weight: {scale_pos_weight}, Size of pos: {num_pos}, Size of neg: {num_neg}"
-        )
-        feat_importances = pd.Series(np.nan, index=df_train[feat_col].columns)
-        return feat_importances, None, None
-
-    # CPU-only data preparation
-    x_train = df_train[feat_col].to_numpy()
-    x_test = df_test[feat_col].to_numpy()
-    y_train = df_train[target].values
-    y_test = df_test[target].values
-
-    # XGBoost configuration for CPU
-    xgb_params = {
-        "objective": "binary:logistic",
-        "n_estimators": 150,
-        "tree_method": "hist",
-        "learning_rate": 0.05,
-        "scale_pos_weight": scale_pos_weight,
-        "n_jobs": 2,  # Use all CPU cores
-    }
-
-    if shuffle:
-        # Create shuffled train labels
-        y_train_shuff = np.random.permutation(y_train.copy())
-
-    # Train model
-    model = xgb.XGBClassifier(**xgb_params)
-    model.fit(x_train, y_train, verbose=False)
-
-    # Get predictions and scores
-    pred_score = model.predict_proba(x_test)[:, 1]
-
-    # Return classifier info
-    info_0 = df_test[df_test["Label"] == 0].iloc[0]
-    info_1 = df_test[df_test["Label"] == 1].iloc[0]
-    class_ID = (
-        info_0["Metadata_Plate"]
-        + "_"
-        + info_0["Metadata_well_position"]
-        + "_"
-        + info_1["Metadata_well_position"]
-    )
-
-    classifier_df = pd.DataFrame({
-        "Classifier_ID": [class_ID],
-        "Plate": [info_0["Metadata_Plate"]],
-        "trainsize_0": [sum(y_train == 0)],
-        "testsize_0": [sum(y_test == 0)],
-        "well_0": [info_0["Metadata_well_position"]],
-        "allele_0": [info_0["Metadata_gene_allele"]],
-        "trainsize_1": [sum(y_train == 1)],
-        "testsize_1": [sum(y_test == 1)],
-        "well_1": [info_1["Metadata_well_position"]],
-        "allele_1": [info_1["Metadata_gene_allele"]],
-    })
-
-    # Store feature importance
-    feat_importances = pd.Series(
-        model.feature_importances_, index=df_train[feat_col].columns
-    )
-
-    # Return cell-level predictions
-    cellID = df_test.apply(
-        lambda row: f"{row['Metadata_Plate']}_{row['Metadata_well_position']}_{row['Metadata_ImageNumber']}_{row['Metadata_ObjectNumber']}",
-        axis=1,
-    ).to_list()
-
-    pred_df = pd.DataFrame({
-        "Classifier_ID": class_ID,
-        "CellID": cellID,
-        "Label": y_test,
-        "Prediction": pred_score,
-    })
-
-    return feat_importances, classifier_df, pred_df
+    """Run GPU-accelerated XGBoost classifier (bounded to <=3 GPUs) with automatic CPU fallback."""
+    return classifier_gpu(df_train, df_test, log_file, target=target, shuffle=shuffle)

@@ -116,9 +116,9 @@ def experimental_runner(
             df_group_two["Label"] = 0
             plate_list = get_common_plates(df_group_one, df_group_two)
 
-            ## Get ALL the wells for reference gene and variant alleles and pair up all possible combinations
-            ref_wells = df_group_one["Metadata_well_position"].unique()
-            var_wells = list(df_group_two["Metadata_well_position"].unique())
+            ## Get ALL the wells for reference gene and variant alleles on the common plates and pair up all possible combinations
+            ref_wells = df_group_one[df_group_one["Metadata_Plate"].isin(plate_list)]["Metadata_well_position"].unique()
+            var_wells = list(df_group_two[df_group_two["Metadata_Plate"].isin(plate_list)]["Metadata_well_position"].unique())
             ref_var_pairs = [(ref_well, var_well) for ref_well in ref_wells for var_well in var_wells]
             df_sampled_ = pd.concat([df_group_one, df_group_two], ignore_index=True)
             ## Per each ref-var well pair on the SAME plate, train and test the classifier
