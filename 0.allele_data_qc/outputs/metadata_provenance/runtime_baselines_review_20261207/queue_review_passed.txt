@@ -1,0 +1,8 @@
+No findings.
+
+Confirmed recipe/plan compatibility, clean `source_final` at `040fd229…`, ten batches, two disjoint 64-CPU affinities, GPU visibility `0,1,2`, unchanged input pins, and all ten metadata-only preflight results. Each worker completes five baselines before standard reruns; resource logging precedes each job. No source/payload overwrites or model execution in preflight.
+
+Current recipe SHA256:
+`894298090ec3c3c070cc16807f52ad81dd52c8496b15e12cef692499bdaf01ea`
+
+Not checked: large-input hash recomputation or production execution. No files changed; commit-before-launch remains required.
