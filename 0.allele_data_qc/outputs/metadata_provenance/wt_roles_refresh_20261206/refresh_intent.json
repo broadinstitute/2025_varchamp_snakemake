@@ -1,0 +1,24 @@
+{
+  "fresh_release_manifest": "0.allele_data_qc/outputs/metadata_provenance/wt_roles_release_pending_20261206/manifest.json",
+  "fresh_release_manifest_sha256": "69010d82e565debbb9f7d3527ae952bfe33266b878aeced1aeaa6b72f252d02d",
+  "frozen_source_manifest_sha256": "cdee4b3e184186185eaaa7e475ed56651829c657e75a68aa5b8d534d9a890d07",
+  "metadata_commit": "dadd2a4648baa44031a82e0416b071a2f4cf1ab5",
+  "old_s3_approval_superseded": true,
+  "orchestration_script": "0.allele_data_qc/outputs/metadata_provenance/wt_roles_refresh_20261206/run_refresh_batch.sh",
+  "orchestration_sha256": "80f407cd8c800be5e34cf6e7bb021eef52121767899ed43b48a0419504f6ba91",
+  "post_run_requirements": [
+    "Verify launch/completion input hashes and required nonempty outputs for both batches",
+    "Verify corrected roles at raw/unpruned stages and unchanged final control policy",
+    "Confirm no gene/allele identity changes or cohort loss",
+    "Migrate downstream reader away from required deprecated ORF metadata, remove obsolete WT patches only with newly pinned inputs",
+    "Record exact new output hashes and parent run manifests before downstream regeneration or replacement of historical outputs",
+    "Generate a passed final CPG audit/review before another upload attempt"
+  ],
+  "refresh_scope": "B13/14 only: SQLite conversion, all preprocessing, standard/GFP-adjusted classification and control-GFP-adjusted classification. Unaffected batches and old outputs preserved. Downstream input pins/reader compatibility must be refreshed after validated output promotion.",
+  "release_blockers": [
+    "Run annotations mismatch: 2.snakemake_pipeline/outputs/batch_profiles/2025_01_27_Batch_13/profiles.parquet",
+    "Run annotations mismatch: 2.snakemake_pipeline/outputs/batch_profiles/2025_01_28_Batch_14/profiles.parquet"
+  ],
+  "release_status": "blocked_until_refreshed_profiles_are_verified_and_promoted; generate a new final audit afterward",
+  "s3_writes_authorized_now": false
+}

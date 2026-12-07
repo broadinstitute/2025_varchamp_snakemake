@@ -1,0 +1,81 @@
+{
+  "after_sha256": "59fc9b510b20d7258817a10cf636138ffe0b2002be7dbdde1eb73b6af796ceea",
+  "before_sha256": "6151f924f7b02afaf6d4124c4e6f4412f568c5f401dc2cdbed6ae9b52a95138d",
+  "changes": [
+    {
+      "after": "PC",
+      "before": "allele",
+      "column": "node_type",
+      "key": {
+        "row": 1876
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "PC",
+      "before": "allele",
+      "column": "node_type",
+      "key": {
+        "row": 1972
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "PC",
+      "before": "allele",
+      "column": "node_type",
+      "key": {
+        "row": 2068
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "PC",
+      "before": "allele",
+      "column": "node_type",
+      "key": {
+        "row": 2158
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "PC",
+      "before": "allele",
+      "column": "node_type",
+      "key": {
+        "row": 4039
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "PC",
+      "before": "allele",
+      "column": "node_type",
+      "key": {
+        "row": 4135
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "PC",
+      "before": "allele",
+      "column": "node_type",
+      "key": {
+        "row": 4231
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "PC",
+      "before": "allele",
+      "column": "node_type",
+      "key": {
+        "row": 4321
+      },
+      "operation": "change_cell"
+    }
+  ],
+  "created_utc": "2026-12-01T18:56:43.760890+00:00",
+  "manifest_sha256": "1ad3000710dba5ff01d59f132d9e3e62156bb7bbf86e0ec7a953dd056bf94aea",
+  "path": "2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv"
+}

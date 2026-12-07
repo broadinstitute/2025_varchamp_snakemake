@@ -1,0 +1,22 @@
+{
+  "changed_files": [
+    {
+      "relative_path": "2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "sha256": "b608a9c936b978e4327c5a48bee41c61f8e7f78ac278568e96b08db67f418acb"
+    },
+    {
+      "relative_path": "2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+      "sha256": "a75f25cdc1d1780ee49b7b8545fb28e34c451e888f280a332ffb8c57f80e0a90"
+    },
+    {
+      "relative_path": "2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "sha256": "0ebf4943e3f48e23401b85dcd99d4133eed0e3e90e12dec6d365931c04c04c51"
+    },
+    {
+      "relative_path": "2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+      "sha256": "5631083a42948284ad45308048a00d04f26b7bff82adde3ee7fa49d353d7a190"
+    }
+  ],
+  "metadata_receipt_sha256": "d5f4da97496fa02074fb977003e57bdd4b067185912fa17277956e0fdccb700b",
+  "s3_writes": false
+}

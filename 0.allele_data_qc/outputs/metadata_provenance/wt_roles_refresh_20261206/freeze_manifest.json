@@ -1,0 +1,469 @@
+{
+  "backend_resolved": "/work/oppy/datasets/cpg0020-varchamp/broad/workspace/backend",
+  "batches": [
+    13,
+    14
+  ],
+  "data_policy": "Read original backend SQLite via symlink; no source writes or downloads. No historical outputs copied into fresh destination.",
+  "files": [
+    {
+      "repository_path": "2.snakemake_pipeline/classification/RUN_CONTROL_GFP_CLASSIFICATION.sh",
+      "sha256": "1d4ec7cf5bec862937a613c98d29d52b479a1b447f046e50b0f1ef13f5a0fd92",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/RUN_CONTROL_GFP_CLASSIFICATION.sh"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/classification/__init__.py",
+      "sha256": "7cc8b7077f8ff05ead1a516062aaf40a45f6c3e61b4c9665bdd30e000b538851",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/__init__.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/classification/analysis.py",
+      "sha256": "566f133260d38ad6130e03d57b2bae00e1e0e2f9b7d40fec21d3e8cdf549718f",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/analysis.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/classification/classify.py",
+      "sha256": "8d54b9433852a605fce91ad4e8e5cca4db576ae1365717ca8a78e0679fb374ec",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/classify.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/classification/classify_backup.py",
+      "sha256": "f45f98e182094b8d05c29eab495f1aec9c86e0c7b772589e35d1c15714978f0c",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/classify_backup.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/classification/classify_gfp_filter_func.py",
+      "sha256": "8f349e32115c62f20095c4e261d814b5acc4ed2495e0f09a83f4c6d22d17fd65",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/classify_gfp_filter_func.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/classification/classify_gfp_filtered_cmd.py",
+      "sha256": "53ce268d3a7265b4ed0fcbff33102c73f097ac53b4630c25f39d33423028bd8a",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/classify_gfp_filtered_cmd.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/classification/classify_gfp_filtered_control_cmd.py",
+      "sha256": "b2c442ad13560486dbcaf4dfa3a6f7d1b5e63a48b0eae9f07c9966035bc1d28d",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/classify_gfp_filtered_control_cmd.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/classification/classify_helper_func.py",
+      "sha256": "33782d8c65a5b642a1379661809d9384b2b8b3e8cb4fd99e3e31cbfe3b84edac",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/classify_helper_func.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/classification/classify_multi_rep_per_plate.py",
+      "sha256": "d590698e65ab32a8736734c10bba54a9d8b94b76f049322e616ed31b67eb8e9f",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/classify_multi_rep_per_plate.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/classification/classify_single_rep_per_plate.py",
+      "sha256": "d39a92cd3f635ff77094023826e1213e7d2957c48a1675815da2811f7dacecc2",
+      "snapshot": "refresh_source/2.snakemake_pipeline/classification/classify_single_rep_per_plate.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2024_01_23_Batch_7.json",
+      "sha256": "d41a9d427ed7bc63dad8d179d07e8d5047e61d536535823e8eb7635ac2740261",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2024_01_23_Batch_7.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2024_02_06_Batch_8.json",
+      "sha256": "8ab0a29b38a2d45c055c95d489a38852f82bcf2a9de9145177420028fb47531c",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2024_02_06_Batch_8.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2024_12_09_Batch_11.json",
+      "sha256": "52a13cc0be14f922026e510cae0562f2fc627735edeec35749b90798edb192b8",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2024_12_09_Batch_11.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2024_12_09_Batch_12.json",
+      "sha256": "cedaa4101c03c2aa8c9b2ce0c0540257daab868661e35cd61b6c246f630d336d",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2024_12_09_Batch_12.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2025_01_27_Batch_13.json",
+      "sha256": "4b1e878b0d4d0c6a61e67d8fd642371f02d603b9cfeeca912df10a2114932c6b",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2025_01_27_Batch_13.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2025_01_28_Batch_14.json",
+      "sha256": "e85ce4c3c28574e605a019f62135ad27c9c0c1f2f324750170511a815b734cb0",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2025_01_28_Batch_14.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2025_03_17_Batch_15.json",
+      "sha256": "12567ce4489e5f1df10dac8b36b51301d8f130fa0a8bff51de5c7e985edd378f",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2025_03_17_Batch_15.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2025_03_17_Batch_16.json",
+      "sha256": "d1bcf006bc1c754eb03cadda12ec2caadce36e9816616197d5ac8bb9680c49bc",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2025_03_17_Batch_16.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17.json",
+      "sha256": "ebc005fd66d26c3408d9be8db1214199045375d8a6efcdd1490037eaaba66b56",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17_mc.json",
+      "sha256": "98770541c039e69c8fcc8403256a449ff37fff11a2a8428ed233fceb4d75f30d",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17_mc.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_18.json",
+      "sha256": "f2f19c65c7c4c5c04b8b37e40106ea8c985724da0733cc2f105303990ad981c1",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_18.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_19.json",
+      "sha256": "1827a0c97bf18339889608cb5a07410729600ddb1a53379048b4821ff973f023",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_19.json"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv",
+      "sha256": "4ad965ce2f505ed66b0d91c68e347f71360b39d87799ce4f1ac1a41ffae7bf8d",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/barcode_platemap.csv",
+      "sha256": "4e9bd3044e8bf278e40d6d22df1e1f57c4bbd00c22153d515f700f5df0b71687",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+      "sha256": "60d8591317bc29522512ac21e41f8f498399ac5322c54f8b2a8de14e1ca76d92",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+      "sha256": "23b6ec2c743b7dfcf6b016a87721346c73179063b743773e312f2869cc1d8f8b",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+      "sha256": "cd71a6b45def8630bbd9a28cfbe28b1286d7ea29c270c78a9676c626791d9046",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+      "sha256": "fd603baefd4636bc8984849b5b0d88633f8a68f1a233434e4bc523935e5cc910",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/barcode_platemap.csv",
+      "sha256": "1e46f53eea518fba2a389e57461f1294f03c64d5f402795f6fc9a82eff50bfb7",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+      "sha256": "79b62d52a7216bb953a8690b96652d365744ca21d22d2aac8db96957ea82df50",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+      "sha256": "ddec4cad42d0235b841ca86539de601238835b4b53b814f49b4fa50b0e5cca1f",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+      "sha256": "a957a805fd542827b6e2d0637d1a275c3069b2ab11d0f00c000fa3da65802a36",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+      "sha256": "377eaa4e1f3f138c4b78d82a93ced21783db3ed44f1cbc25c0f739c4c0eaa9fc",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/barcode_platemap.csv",
+      "sha256": "45a547add5e800c68af967c5271f6b1b075ce05eca8f0a5d95100c04a8484957",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+      "sha256": "d9223b01d93a19ae05c1bf55cbc6f4be7db8c8c5afd85593e011517f30a83a46",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/barcode_platemap.csv",
+      "sha256": "6a61962dc35d266ffc2fc7e21bcb1dcbc64c867f2c191f6e249dd6e244906faa",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+      "sha256": "132471cfa4e962fd4c39153d5f6fd2069cab26c46273b8dd658c213de7e694d4",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv",
+      "sha256": "24e4e78eb1310aa6843fcb87fc0992d53bb4b518801912353da64329d804686b",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "sha256": "b608a9c936b978e4327c5a48bee41c61f8e7f78ac278568e96b08db67f418acb",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+      "sha256": "a75f25cdc1d1780ee49b7b8545fb28e34c451e888f280a332ffb8c57f80e0a90",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/barcode_platemap.csv",
+      "sha256": "eb79a3abc3a4eb2c4a69484a15a2ffe30a1b618226d33c6846729ca46650d36b",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "sha256": "0ebf4943e3f48e23401b85dcd99d4133eed0e3e90e12dec6d365931c04c04c51",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+      "sha256": "5631083a42948284ad45308048a00d04f26b7bff82adde3ee7fa49d353d7a190",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/barcode_platemap.csv",
+      "sha256": "3b220f2b4bde1862d7b90b34bca2fd62403d2e6394442002cfd4355dacc187f3",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+      "sha256": "9a8cdf45dd800e64d9c34c8b756c4314727deaffdd6bffd27b355b64dd7d837a",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/barcode_platemap.csv",
+      "sha256": "f089f71378582ec1c7cc4b1a463137aa7876b8c4fa51cfdab609a4075d5d1a4a",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+      "sha256": "f29b2c34d126f76a125cf1820834abea2970563adde55ec74742955ec09093e9",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_05_23_Batch_17/barcode_platemap.csv",
+      "sha256": "ae5f6a9625dc23165c372ff373007bde4e2affe7c5344d01a85d5b1e0a4c8c40",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_05_23_Batch_17/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_05_23_Batch_17/platemap/B17A9R1_P1.txt",
+      "sha256": "f23b58ddff3368fe9a0716de6099981773112d44657e815dbf7764ea41fcca0d",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_05_23_Batch_17/platemap/B17A9R1_P1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_05_23_Batch_17_media_change/barcode_platemap.csv",
+      "sha256": "ae412dd3fc5f82b61ebcd58a30425a073352f5e7a216abae0553cdf046e4285a",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_05_23_Batch_17_media_change/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_05_23_Batch_17_media_change/platemap/B17A9R1_P1.txt",
+      "sha256": "f23b58ddff3368fe9a0716de6099981773112d44657e815dbf7764ea41fcca0d",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_05_23_Batch_17_media_change/platemap/B17A9R1_P1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/barcode_platemap.csv",
+      "sha256": "636d2e1f09adb3e7e0b7a7b762db807a92d532045fd7cd5d7f65e0bbd69ec94a",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P1.txt",
+      "sha256": "c3973c728f9bbc38d2c3c9e7923f6bcffb2f0675b38ac0b3e409626b0d4d204b",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P2.txt",
+      "sha256": "c036d720af725fbaf10d792d795d971892e5236b60fe519765491ec12426c064",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P2.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/barcode_platemap.csv",
+      "sha256": "b75338e6dcf4a0174d4dd0ca48e279b6ecb80223ee841d73778b1b164f2d0dc8",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/barcode_platemap.csv"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P1.txt",
+      "sha256": "37ee77c6a480cc09253a1e304015efde66ea42a1c1f4e439da888b3dfe17f723",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P1.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P2.txt",
+      "sha256": "880b209694030143c32332467ac92e6f00d4b47bb612f616e43e477f8f222328",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P2.txt"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch11",
+      "sha256": "eac069bf26ce8aac77043fb44ff715b4146ddfa28650821acb05af969a19bcf5",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch11"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch12",
+      "sha256": "04bc6a27190048272f0ed19b7f56118ee82cf606d86148bbefc1162a1453ef5c",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch12"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch13",
+      "sha256": "b02a98b459512df65fa9aa700812e97593cf13d2869fd82d30c661efa1efc35b",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch13"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch14",
+      "sha256": "43188e7f14620ad487b7a2e3f24189360c2614069a6c54f8b090932458e27434",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch14"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch15",
+      "sha256": "9aab518d7f6ffb5c88d8aba812a03b7e00dabab02963dcc68848153622c94aa8",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch15"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch16",
+      "sha256": "c67d996f297902ac7fa1df34953e2c42d4ff4e6d79b9e03865b2ec66f219411e",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch16"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch17",
+      "sha256": "54a312478efb96204146b0c97e3144b841e87fb98aa2a3fdb23293c7f4d4554b",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch17"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch17_mc",
+      "sha256": "34c14f51ea2b97fbb31387bb64e54d5efa3162d665b219f33ca164f5236531a1",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch17_mc"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch18",
+      "sha256": "c12a1129fdec51b83fbefd455003c973bced3aec76ee4f511637799e40e14859",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch18"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch19",
+      "sha256": "47a0ffb28ba16fa2c90db08474e8e2e0e29e19788ded4dc83b87790e7399d053",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch19"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch7",
+      "sha256": "c1789132987625328cc42afee61a35aee5ee587e39e7aac739ebaf7e088bc9b0",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch7"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch8",
+      "sha256": "b09a76ed1ee8cb94d8c7ac92195e418e596008faa0915c613f38b6f937010473",
+      "snapshot": "refresh_source/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch8"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/launch_provenance.py",
+      "sha256": "1f8e347bbbadc1f9663aa657da8baf5f3ce9ec86958087b64e054ce2d78c7059",
+      "snapshot": "refresh_source/2.snakemake_pipeline/launch_provenance.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/metadata_columns.py",
+      "sha256": "f507226ecbccdaf035d6719ae081d494a98f92e999b1982bb6607715c30d8108",
+      "snapshot": "refresh_source/2.snakemake_pipeline/metadata_columns.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/preprocess/__init__.py",
+      "sha256": "3aedba4173c57732e38a5408e4e8b6121477b8ab39b18b9dcfa4cdfe3f8babea",
+      "snapshot": "refresh_source/2.snakemake_pipeline/preprocess/__init__.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/preprocess/annotate.py",
+      "sha256": "ccb254a38192285a06f1634f0c095be75408d4c2681339f70e3f1610c0048a93",
+      "snapshot": "refresh_source/2.snakemake_pipeline/preprocess/annotate.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/preprocess/clean.py",
+      "sha256": "be44267624d3afa1211f68b03b317dfa0aef95349c6f3344d57929e8872f7812",
+      "snapshot": "refresh_source/2.snakemake_pipeline/preprocess/clean.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/preprocess/feature_select.py",
+      "sha256": "a4975d6f39093f0e517d7f0956e766953679561179d661ff798cabd67cdf3888",
+      "snapshot": "refresh_source/2.snakemake_pipeline/preprocess/feature_select.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/preprocess/filter.py",
+      "sha256": "702c2fba38832cc543f8d7a36acd2f19aab06eea5ab8ebeb5102c7b9effe96e4",
+      "snapshot": "refresh_source/2.snakemake_pipeline/preprocess/filter.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/preprocess/normalize.py",
+      "sha256": "9235ffd71809adc1ea1adf9d9e1cee8aef1277e7e5a95810bf7805b9c2747a89",
+      "snapshot": "refresh_source/2.snakemake_pipeline/preprocess/normalize.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/preprocess/to_parquet.py",
+      "sha256": "ca8c03bfd087d56e3fceb370b46f6aaa891ea8ee1345813ca6b8d97a6ff222ff",
+      "snapshot": "refresh_source/2.snakemake_pipeline/preprocess/to_parquet.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/profiling/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "snapshot": "refresh_source/2.snakemake_pipeline/profiling/__init__.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/profiling/metrics.py",
+      "sha256": "069cca0c049af451311ad69e3c38b45f178f4cec249626087b35664e089ec866",
+      "snapshot": "refresh_source/2.snakemake_pipeline/profiling/metrics.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/profiling/profiling.py",
+      "sha256": "f2d88673d2dcc02e1cb4ef64f6c5e7bbdce555ccc8169e9f8aa802ddb24a181d",
+      "snapshot": "refresh_source/2.snakemake_pipeline/profiling/profiling.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/profiling/quality.py",
+      "sha256": "0f2d2b89602e78f96388837157c130b99a8dcdc56e6ba047358b2648d59e9278",
+      "snapshot": "refresh_source/2.snakemake_pipeline/profiling/quality.py"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/rules/analysis.smk",
+      "sha256": "90c4d6b8bd614a8ea719acf5993a1102380ebcad5f6a31dc0a4fc2b8d3889379",
+      "snapshot": "refresh_source/2.snakemake_pipeline/rules/analysis.smk"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/rules/common.smk",
+      "sha256": "251bf6c0549b489f5276697bb559ee1eff1a15d2deac98aae48796529ed7efd7",
+      "snapshot": "refresh_source/2.snakemake_pipeline/rules/common.smk"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/rules/preprocess.smk",
+      "sha256": "848bee14ea50b9d7dc702c98264edc00c18561fb098a9d4df0a4f4a3289d8e49",
+      "snapshot": "refresh_source/2.snakemake_pipeline/rules/preprocess.smk"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/run_snakemake_pipeline.sh",
+      "sha256": "3abfc52d8381dc65e644085f69d38b676e84861654e33b1ea0c0015f8f574be1",
+      "snapshot": "refresh_source/2.snakemake_pipeline/run_snakemake_pipeline.sh"
+    },
+    {
+      "repository_path": "2.snakemake_pipeline/utils.py",
+      "sha256": "2c57bccc3f061a5c5dd7ce766cff4c1ba3c456072ca72d6204dc39fca474f108",
+      "snapshot": "refresh_source/2.snakemake_pipeline/utils.py"
+    },
+    {
+      "repository_path": "pixi.lock",
+      "sha256": "a754886233c9995a9e83cc88af468fcf093dd8036915225191e02fbe3960846c",
+      "snapshot": "refresh_source/pixi.lock"
+    },
+    {
+      "repository_path": "pyproject.toml",
+      "sha256": "70a502e714cd5698ed4ba9cbf12ced7f3b78b6bf04bf90d96d35dea0f4a88193",
+      "snapshot": "refresh_source/pyproject.toml"
+    }
+  ],
+  "metadata_commit": "dadd2a4648baa44031a82e0416b071a2f4cf1ab5",
+  "resources": {
+    "cpus_each": 64,
+    "polars_threads_each": 8,
+    "total_cpu_cap": 128,
+    "visible_gpus": "0,1,2"
+  },
+  "source_policy": "Frozen byte copies of current working-tree source, including existing uncommitted runtime fixes; not a claim that Git HEAD alone equals executable source. All source bytes stored in refresh_source/.",
+  "workspace": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace"
+}

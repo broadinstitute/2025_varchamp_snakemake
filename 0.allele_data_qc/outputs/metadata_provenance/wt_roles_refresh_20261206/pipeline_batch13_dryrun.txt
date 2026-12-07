@@ -1,0 +1,345 @@
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/lib/python3.10/site-packages/google/api_core/_python_version_support.py:212: FutureWarning: You are using a non-supported Python version (3.10.22). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+Building DAG of jobs...
+Job stats:
+job                          count
+-------------------------  -------
+aggregate                        1
+all                              1
+annotate                         8
+calculate_metrics                1
+calculate_metrics_gfp_adj        1
+classify                         1
+drop_empty_wells                 1
+feat_select                      1
+filter_cells                     1
+mad                              1
+outlier_removal                  1
+parquet_convert                  8
+plate_stats                      1
+remove_nan                       1
+select_variant_feats             1
+total                           29
+
+
+[Sun Dec  6 22:54:10 2026]
+rule parquet_convert:
+    input: inputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3/2025_01_27_B13A7A8P1_T3.sqlite
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3_raw.parquet
+    jobid: 16
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/parquet_convert_2025_01_27_B13A7A8P1_T3.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P1_T3
+    threads: 6
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule parquet_convert:
+    input: inputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4/2025_01_27_B13A7A8P1_T4.sqlite
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4_raw.parquet
+    jobid: 18
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/parquet_convert_2025_01_27_B13A7A8P1_T4.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P1_T4
+    threads: 6
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule parquet_convert:
+    input: inputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1/2025_01_27_B13A7A8P2_T1.sqlite
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1_raw.parquet
+    jobid: 20
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/parquet_convert_2025_01_27_B13A7A8P2_T1.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P2_T1
+    threads: 6
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule parquet_convert:
+    input: inputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2/2025_01_27_B13A7A8P2_T2.sqlite
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2_raw.parquet
+    jobid: 22
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/parquet_convert_2025_01_27_B13A7A8P2_T2.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P2_T2
+    threads: 6
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule parquet_convert:
+    input: inputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3/2025_01_27_B13A7A8P2_T3.sqlite
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3_raw.parquet
+    jobid: 24
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/parquet_convert_2025_01_27_B13A7A8P2_T3.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P2_T3
+    threads: 6
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule parquet_convert:
+    input: inputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4/2025_01_27_B13A7A8P2_T4.sqlite
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4_raw.parquet
+    jobid: 26
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/parquet_convert_2025_01_27_B13A7A8P2_T4.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P2_T4
+    threads: 6
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule parquet_convert:
+    input: inputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1/2025_01_27_B13A7A8P1_T1.sqlite
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1_raw.parquet
+    jobid: 12
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/parquet_convert_2025_01_27_B13A7A8P1_T1.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P1_T1
+    threads: 6
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule parquet_convert:
+    input: inputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2/2025_01_27_B13A7A8P1_T2.sqlite
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2_raw.parquet
+    jobid: 14
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/parquet_convert_2025_01_27_B13A7A8P1_T2.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P1_T2
+    threads: 6
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule annotate:
+    input: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1_raw.parquet, inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv, inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1_annotated.parquet
+    jobid: 11
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/annotate_2025_01_27_B13A7A8P1_T1.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1_annotated.parquet; Input files updated by another job: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P1_T1
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule annotate:
+    input: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2_raw.parquet, inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv, inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2_annotated.parquet
+    jobid: 13
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/annotate_2025_01_27_B13A7A8P1_T2.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2_annotated.parquet; Input files updated by another job: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P1_T2
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule annotate:
+    input: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3_raw.parquet, inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv, inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3_annotated.parquet
+    jobid: 15
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/annotate_2025_01_27_B13A7A8P1_T3.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3_annotated.parquet; Input files updated by another job: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P1_T3
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule annotate:
+    input: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4_raw.parquet, inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv, inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4_annotated.parquet
+    jobid: 17
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/annotate_2025_01_27_B13A7A8P1_T4.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4_annotated.parquet; Input files updated by another job: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P1_T4
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule annotate:
+    input: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1_raw.parquet, inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv, inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1_annotated.parquet
+    jobid: 19
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/annotate_2025_01_27_B13A7A8P2_T1.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1_annotated.parquet; Input files updated by another job: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P2_T1
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule annotate:
+    input: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2_raw.parquet, inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv, inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2_annotated.parquet
+    jobid: 21
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/annotate_2025_01_27_B13A7A8P2_T2.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2_annotated.parquet; Input files updated by another job: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P2_T2
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule annotate:
+    input: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3_raw.parquet, inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv, inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3_annotated.parquet
+    jobid: 23
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/annotate_2025_01_27_B13A7A8P2_T3.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3_annotated.parquet; Input files updated by another job: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P2_T3
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule annotate:
+    input: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4_raw.parquet, inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv, inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt
+    output: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4_annotated.parquet
+    jobid: 25
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/annotate_2025_01_27_B13A7A8P2_T4.bwa.benchmark.txt
+    reason: Missing output files: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4_annotated.parquet; Input files updated by another job: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4_raw.parquet
+    wildcards: plate=2025_01_27_B13A7A8P2_T4
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule aggregate:
+    input: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4_annotated.parquet
+    output: outputs/batch_profiles/2025_01_27_Batch_13/profiles.parquet
+    jobid: 10
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/aggregate.bwa.benchmark.txt
+    reason: Missing output files: outputs/batch_profiles/2025_01_27_Batch_13/profiles.parquet; Input files updated by another job: outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1_annotated.parquet, outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4_annotated.parquet
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule drop_empty_wells:
+    input: outputs/batch_profiles/2025_01_27_Batch_13/profiles.parquet
+    output: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped.parquet
+    jobid: 9
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/profiles_tcdropped.bwa.benchmark.txt
+    reason: Missing output files: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped.parquet; Input files updated by another job: outputs/batch_profiles/2025_01_27_Batch_13/profiles.parquet
+    wildcards: batch=2025_01_27_Batch_13
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule remove_nan:
+    input: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped.parquet
+    output: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered.parquet
+    jobid: 8
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/profiles_tcdropped_filtered.bwa.benchmark.txt
+    reason: Missing output files: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered.parquet; Input files updated by another job: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped.parquet
+    wildcards: batch=2025_01_27_Batch_13, pipeline=profiles_tcdropped
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule plate_stats:
+    input: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered.parquet
+    output: outputs/batch_profiles/2025_01_27_Batch_13/plate_stats.parquet
+    jobid: 27
+    benchmark: outputs/benchmarks/plate_stats_2025_01_27_Batch_13.bwa.benchmark.txt
+    reason: Missing output files: outputs/batch_profiles/2025_01_27_Batch_13/plate_stats.parquet; Input files updated by another job: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered.parquet
+    wildcards: batch=2025_01_27_Batch_13
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule select_variant_feats:
+    input: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered.parquet, outputs/batch_profiles/2025_01_27_Batch_13/plate_stats.parquet
+    output: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var.parquet
+    jobid: 7
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_2025_01_27_Batch_13.bwa.benchmark.txt
+    reason: Missing output files: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var.parquet; Input files updated by another job: outputs/batch_profiles/2025_01_27_Batch_13/plate_stats.parquet, outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered.parquet
+    wildcards: batch=2025_01_27_Batch_13, pipeline=profiles_tcdropped_filtered
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule mad:
+    input: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var.parquet, outputs/batch_profiles/2025_01_27_Batch_13/plate_stats.parquet
+    output: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad.parquet
+    jobid: 6
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_2025_01_27_Batch_13.bwa.benchmark.txt
+    reason: Missing output files: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad.parquet; Input files updated by another job: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var.parquet, outputs/batch_profiles/2025_01_27_Batch_13/plate_stats.parquet
+    wildcards: batch=2025_01_27_Batch_13, pipeline=profiles_tcdropped_filtered_var
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule outlier_removal:
+    input: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad.parquet
+    output: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier.parquet
+    jobid: 5
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_2025_01_27_Batch_13.bwa.benchmark.txt
+    reason: Missing output files: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier.parquet; Input files updated by another job: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad.parquet
+    wildcards: batch=2025_01_27_Batch_13, pipeline=profiles_tcdropped_filtered_var_mad
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule feat_select:
+    input: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier.parquet
+    output: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet
+    jobid: 4
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_feat_select_2025_01_27_Batch_13.bwa.benchmark.txt
+    reason: Missing output files: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet; Input files updated by another job: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier.parquet
+    wildcards: batch=2025_01_27_Batch_13, pipeline=profiles_tcdropped_filtered_var_mad_outlier
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule filter_cells:
+    input: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet
+    output: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet
+    jobid: 3
+    reason: Missing output files: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet; Input files updated by another job: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet
+    wildcards: batch=2025_01_27_Batch_13, pipeline=profiles_tcdropped_filtered_var_mad_outlier_featselect
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule classify:
+    input: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet, outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier.parquet
+    output: outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet
+    jobid: 2
+    benchmark: outputs/benchmarks/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells_classify_2025_01_27_Batch_13.bwa.benchmark.txt
+    reason: Missing output files: outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv; Input files updated by another job: outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier.parquet, outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet
+    wildcards: pipeline=profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule calculate_metrics_gfp_adj:
+    input: outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet
+    output: outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv
+    jobid: 28
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells_calc_metrics.bwa.benchmark_gfp_adj.txt
+    reason: Missing output files: outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv; Input files updated by another job: outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet
+    wildcards: pipeline=profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+rule calculate_metrics:
+    input: outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet
+    output: outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv
+    jobid: 1
+    benchmark: outputs/benchmarks/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells_calc_metrics.bwa.benchmark.txt
+    reason: Missing output files: outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv; Input files updated by another job: outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet, outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv
+    wildcards: pipeline=profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells
+    resources: tmpdir=/tmp
+
+[Sun Dec  6 22:54:10 2026]
+localrule all:
+    input: outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv, outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv
+    jobid: 0
+    reason: Input files updated by another job: outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv, outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv
+    resources: tmpdir=/tmp
+
+Job stats:
+job                          count
+-------------------------  -------
+aggregate                        1
+all                              1
+annotate                         8
+calculate_metrics                1
+calculate_metrics_gfp_adj        1
+classify                         1
+drop_empty_wells                 1
+feat_select                      1
+filter_cells                     1
+mad                              1
+outlier_removal                  1
+parquet_convert                  8
+plate_stats                      1
+remove_nan                       1
+select_variant_feats             1
+total                           29
+
+Reasons:
+    (check individual jobs above for details)
+    input files updated by another job:
+        aggregate, all, annotate, calculate_metrics, calculate_metrics_gfp_adj, classify, drop_empty_wells, feat_select, filter_cells, mad, outlier_removal, plate_stats, remove_nan, select_variant_feats
+    missing output files:
+        aggregate, annotate, calculate_metrics, calculate_metrics_gfp_adj, classify, drop_empty_wells, feat_select, filter_cells, mad, outlier_removal, parquet_convert, plate_stats, remove_nan, select_variant_feats
+
+This was a dry-run (flag -n). The order of jobs does not reflect the order of execution.

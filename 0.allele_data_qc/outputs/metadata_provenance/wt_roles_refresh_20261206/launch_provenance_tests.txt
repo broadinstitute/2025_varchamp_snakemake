@@ -1,0 +1,14 @@
+test_changed_input_invalidates_run (test_launch_provenance.LaunchProvenanceTests) ... Pre-launch provenance recorded: /tmp/tmp1r7rb0t8/pipeline/outputs/launch_provenance/test_Batch_7/20261207T035632-fcnbr8p8/launch.json
+ok
+test_manifest_precedes_child_and_hashes_match (test_launch_provenance.LaunchProvenanceTests) ... Pre-launch provenance recorded: /tmp/tmpxgofi6r8/pipeline/outputs/launch_provenance/test_Batch_7/20261207T035632-ej7nfi14/launch.json
+ok
+test_missing_input_prevents_child_and_nonzero_exit_is_preserved (test_launch_provenance.LaunchProvenanceTests) ... Pre-launch provenance recorded: /tmp/tmpf1whx_lv/pipeline/outputs/launch_provenance/test_Batch_7/20261207T035632-fhh6rfpy/launch.json
+ok
+test_platemap_content_change_invalidates_annotation_with_preserved_mtime (test_launch_provenance.LaunchProvenanceTests) ... ok
+test_sqlite_selection_matches_platemap_and_excludes_widefield (test_launch_provenance.LaunchProvenanceTests) ... Pre-launch provenance recorded: /tmp/tmpnlq8kwm2/pipeline/outputs/launch_provenance/test_Batch_7/20261207T035637-u4zptigm/launch.json
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.081s
+
+OK

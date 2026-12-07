@@ -1,0 +1,388 @@
+{
+  "changed_files": 16,
+  "evidence_hashes": [
+    {
+      "path": "before/2024_01_23_Batch_7/barcode_platemap.csv",
+      "sha256": "4e9bd3044e8bf278e40d6d22df1e1f57c4bbd00c22153d515f700f5df0b71687"
+    },
+    {
+      "path": "before/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+      "sha256": "66bfeef164b36cf31cc50d2a3e96656ed46a54237eacc45c125ce10c6fde2337"
+    },
+    {
+      "path": "before/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+      "sha256": "cdbf2a46eebf80a4d941908b33659f359a4576acebbc363514f93deb345874e9"
+    },
+    {
+      "path": "before/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+      "sha256": "634ecda1bd9cd076b0f53ccd9fec0029e1992df6ed43f97c6e2383950bcfd0ac"
+    },
+    {
+      "path": "before/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+      "sha256": "680214d5fd726cecf9b590e8a17263b9da6c6833bbcb533b0be6c7aaa3a0e4f5"
+    },
+    {
+      "path": "before/2024_02_06_Batch_8/barcode_platemap.csv",
+      "sha256": "1e46f53eea518fba2a389e57461f1294f03c64d5f402795f6fc9a82eff50bfb7"
+    },
+    {
+      "path": "before/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+      "sha256": "99ea2463fee6b1d20ff0b666fe73eb0990dcbcea65853aec707d8487771f23ff"
+    },
+    {
+      "path": "before/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+      "sha256": "736680207f717e6bb6fc1fa157897f38d57d38ad5d13eca261cca4fb6407b44c"
+    },
+    {
+      "path": "before/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+      "sha256": "857d827be70c9859014d52031347f1bbb0e12acb64ea75216b39d6440ba5644c"
+    },
+    {
+      "path": "before/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+      "sha256": "5a8ad548def8338eda937955e2f9d4d7aee4d8478d932974c7b5733bb7ab2b35"
+    },
+    {
+      "path": "before/2024_12_09_Batch_11/barcode_platemap.csv",
+      "sha256": "45a547add5e800c68af967c5271f6b1b075ce05eca8f0a5d95100c04a8484957"
+    },
+    {
+      "path": "before/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+      "sha256": "710febe11e5452a5369bc4d15b8f5a15dd1a28f9bf265068eb2404ecda6abb57"
+    },
+    {
+      "path": "before/2024_12_09_Batch_12/barcode_platemap.csv",
+      "sha256": "6a61962dc35d266ffc2fc7e21bcb1dcbc64c867f2c191f6e249dd6e244906faa"
+    },
+    {
+      "path": "before/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+      "sha256": "019ac5276b41ce22d92a1fc79ed2822fdde184b322cc2bb7d34b5bf7f1a040ea"
+    },
+    {
+      "path": "before/2025_01_27_Batch_13/barcode_platemap.csv",
+      "sha256": "24e4e78eb1310aa6843fcb87fc0992d53bb4b518801912353da64329d804686b"
+    },
+    {
+      "path": "before/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "sha256": "fef9b8e99ee85acc6293d4cd738f0e1815c895fb4cfd2847f31120ea3111745b"
+    },
+    {
+      "path": "before/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+      "sha256": "4cd6de4edb333364295942ca2462016c6eea4136d5103da3485567304ec28ba2"
+    },
+    {
+      "path": "before/2025_01_28_Batch_14/barcode_platemap.csv",
+      "sha256": "eb79a3abc3a4eb2c4a69484a15a2ffe30a1b618226d33c6846729ca46650d36b"
+    },
+    {
+      "path": "before/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "sha256": "a1223d9c407f404ec836ea439abeeb16a506b88e5b49f18563b46db5733b5289"
+    },
+    {
+      "path": "before/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+      "sha256": "19948ae557e6d4e88f878196a618b14fdec19c087aa143bf97cffe1a274a90c1"
+    },
+    {
+      "path": "before/2025_03_17_Batch_15/barcode_platemap.csv",
+      "sha256": "3b220f2b4bde1862d7b90b34bca2fd62403d2e6394442002cfd4355dacc187f3"
+    },
+    {
+      "path": "before/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+      "sha256": "d6d145cd3b1610d95264acd67dfa27b0c400a048c79617b9170a8f07d1936ea6"
+    },
+    {
+      "path": "before/2025_03_17_Batch_16/barcode_platemap.csv",
+      "sha256": "f089f71378582ec1c7cc4b1a463137aa7876b8c4fa51cfdab609a4075d5d1a4a"
+    },
+    {
+      "path": "before/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+      "sha256": "1bf375283c9cf667b45c48718cd25c73a21f2025e7038020a9c68bf5be5c0aa0"
+    },
+    {
+      "path": "files_to_copy.txt",
+      "sha256": "6deb00e46659832630e509790e44c96dbbc730b765516dbbbd0427c30addf261"
+    },
+    {
+      "path": "plan.json",
+      "sha256": "46784d49916df72686139496633630455291ecceb1d692a9fda237f82909ff2c"
+    },
+    {
+      "path": "rsync.log",
+      "sha256": "48901ba822871e6a7b0d027447969a3153683f145b3e38db5269d76ca51e504f"
+    }
+  ],
+  "files": [
+    {
+      "after_sha256": "4e9bd3044e8bf278e40d6d22df1e1f57c4bbd00c22153d515f700f5df0b71687",
+      "before": {
+        "bytes": 563,
+        "path": "before/2024_01_23_Batch_7/barcode_platemap.csv",
+        "sha256": "4e9bd3044e8bf278e40d6d22df1e1f57c4bbd00c22153d515f700f5df0b71687"
+      },
+      "changed": false,
+      "relative_path": "2024_01_23_Batch_7/barcode_platemap.csv"
+    },
+    {
+      "after_sha256": "60d8591317bc29522512ac21e41f8f498399ac5322c54f8b2a8de14e1ca76d92",
+      "before": {
+        "bytes": 43154,
+        "path": "before/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+        "sha256": "66bfeef164b36cf31cc50d2a3e96656ed46a54237eacc45c125ce10c6fde2337"
+      },
+      "changed": true,
+      "relative_path": "2024_01_23_Batch_7/platemap/B7A1R1_P1.txt"
+    },
+    {
+      "after_sha256": "23b6ec2c743b7dfcf6b016a87721346c73179063b743773e312f2869cc1d8f8b",
+      "before": {
+        "bytes": 44293,
+        "path": "before/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+        "sha256": "cdbf2a46eebf80a4d941908b33659f359a4576acebbc363514f93deb345874e9"
+      },
+      "changed": true,
+      "relative_path": "2024_01_23_Batch_7/platemap/B7A1R1_P2.txt"
+    },
+    {
+      "after_sha256": "cd71a6b45def8630bbd9a28cfbe28b1286d7ea29c270c78a9676c626791d9046",
+      "before": {
+        "bytes": 43466,
+        "path": "before/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+        "sha256": "634ecda1bd9cd076b0f53ccd9fec0029e1992df6ed43f97c6e2383950bcfd0ac"
+      },
+      "changed": true,
+      "relative_path": "2024_01_23_Batch_7/platemap/B7A1R1_P3.txt"
+    },
+    {
+      "after_sha256": "fd603baefd4636bc8984849b5b0d88633f8a68f1a233434e4bc523935e5cc910",
+      "before": {
+        "bytes": 36058,
+        "path": "before/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+        "sha256": "680214d5fd726cecf9b590e8a17263b9da6c6833bbcb533b0be6c7aaa3a0e4f5"
+      },
+      "changed": true,
+      "relative_path": "2024_01_23_Batch_7/platemap/B7A1R1_P4.txt"
+    },
+    {
+      "after_sha256": "1e46f53eea518fba2a389e57461f1294f03c64d5f402795f6fc9a82eff50bfb7",
+      "before": {
+        "bytes": 563,
+        "path": "before/2024_02_06_Batch_8/barcode_platemap.csv",
+        "sha256": "1e46f53eea518fba2a389e57461f1294f03c64d5f402795f6fc9a82eff50bfb7"
+      },
+      "changed": false,
+      "relative_path": "2024_02_06_Batch_8/barcode_platemap.csv"
+    },
+    {
+      "after_sha256": "79b62d52a7216bb953a8690b96652d365744ca21d22d2aac8db96957ea82df50",
+      "before": {
+        "bytes": 43154,
+        "path": "before/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+        "sha256": "99ea2463fee6b1d20ff0b666fe73eb0990dcbcea65853aec707d8487771f23ff"
+      },
+      "changed": true,
+      "relative_path": "2024_02_06_Batch_8/platemap/B8A1R2_P1.txt"
+    },
+    {
+      "after_sha256": "ddec4cad42d0235b841ca86539de601238835b4b53b814f49b4fa50b0e5cca1f",
+      "before": {
+        "bytes": 44293,
+        "path": "before/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+        "sha256": "736680207f717e6bb6fc1fa157897f38d57d38ad5d13eca261cca4fb6407b44c"
+      },
+      "changed": true,
+      "relative_path": "2024_02_06_Batch_8/platemap/B8A1R2_P2.txt"
+    },
+    {
+      "after_sha256": "a957a805fd542827b6e2d0637d1a275c3069b2ab11d0f00c000fa3da65802a36",
+      "before": {
+        "bytes": 43466,
+        "path": "before/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+        "sha256": "857d827be70c9859014d52031347f1bbb0e12acb64ea75216b39d6440ba5644c"
+      },
+      "changed": true,
+      "relative_path": "2024_02_06_Batch_8/platemap/B8A1R2_P3.txt"
+    },
+    {
+      "after_sha256": "377eaa4e1f3f138c4b78d82a93ced21783db3ed44f1cbc25c0f739c4c0eaa9fc",
+      "before": {
+        "bytes": 36058,
+        "path": "before/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+        "sha256": "5a8ad548def8338eda937955e2f9d4d7aee4d8478d932974c7b5733bb7ab2b35"
+      },
+      "changed": true,
+      "relative_path": "2024_02_06_Batch_8/platemap/B8A1R2_P4.txt"
+    },
+    {
+      "after_sha256": "45a547add5e800c68af967c5271f6b1b075ce05eca8f0a5d95100c04a8484957",
+      "before": {
+        "bytes": 106,
+        "path": "before/2024_12_09_Batch_11/barcode_platemap.csv",
+        "sha256": "45a547add5e800c68af967c5271f6b1b075ce05eca8f0a5d95100c04a8484957"
+      },
+      "changed": false,
+      "relative_path": "2024_12_09_Batch_11/barcode_platemap.csv"
+    },
+    {
+      "after_sha256": "d9223b01d93a19ae05c1bf55cbc6f4be7db8c8c5afd85593e011517f30a83a46",
+      "before": {
+        "bytes": 57945,
+        "path": "before/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+        "sha256": "710febe11e5452a5369bc4d15b8f5a15dd1a28f9bf265068eb2404ecda6abb57"
+      },
+      "changed": true,
+      "relative_path": "2024_12_09_Batch_11/platemap/B11A1R1_P1.txt"
+    },
+    {
+      "after_sha256": "6a61962dc35d266ffc2fc7e21bcb1dcbc64c867f2c191f6e249dd6e244906faa",
+      "before": {
+        "bytes": 106,
+        "path": "before/2024_12_09_Batch_12/barcode_platemap.csv",
+        "sha256": "6a61962dc35d266ffc2fc7e21bcb1dcbc64c867f2c191f6e249dd6e244906faa"
+      },
+      "changed": false,
+      "relative_path": "2024_12_09_Batch_12/barcode_platemap.csv"
+    },
+    {
+      "after_sha256": "132471cfa4e962fd4c39153d5f6fd2069cab26c46273b8dd658c213de7e694d4",
+      "before": {
+        "bytes": 57945,
+        "path": "before/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+        "sha256": "019ac5276b41ce22d92a1fc79ed2822fdde184b322cc2bb7d34b5bf7f1a040ea"
+      },
+      "changed": true,
+      "relative_path": "2024_12_09_Batch_12/platemap/B12A1R2_P1.txt"
+    },
+    {
+      "after_sha256": "24e4e78eb1310aa6843fcb87fc0992d53bb4b518801912353da64329d804686b",
+      "before": {
+        "bytes": 331,
+        "path": "before/2025_01_27_Batch_13/barcode_platemap.csv",
+        "sha256": "24e4e78eb1310aa6843fcb87fc0992d53bb4b518801912353da64329d804686b"
+      },
+      "changed": false,
+      "relative_path": "2025_01_27_Batch_13/barcode_platemap.csv"
+    },
+    {
+      "after_sha256": "f1edb86ab5502f799bd19cba248dc2de99292d7629f57ef99850ba4862644c27",
+      "before": {
+        "bytes": 56407,
+        "path": "before/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+        "sha256": "fef9b8e99ee85acc6293d4cd738f0e1815c895fb4cfd2847f31120ea3111745b"
+      },
+      "changed": true,
+      "relative_path": "2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt"
+    },
+    {
+      "after_sha256": "166b22a923e0df613ea240456c5b419acf62d89d7d3abc922c5e27cf21254005",
+      "before": {
+        "bytes": 46472,
+        "path": "before/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+        "sha256": "4cd6de4edb333364295942ca2462016c6eea4136d5103da3485567304ec28ba2"
+      },
+      "changed": true,
+      "relative_path": "2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt"
+    },
+    {
+      "after_sha256": "eb79a3abc3a4eb2c4a69484a15a2ffe30a1b618226d33c6846729ca46650d36b",
+      "before": {
+        "bytes": 331,
+        "path": "before/2025_01_28_Batch_14/barcode_platemap.csv",
+        "sha256": "eb79a3abc3a4eb2c4a69484a15a2ffe30a1b618226d33c6846729ca46650d36b"
+      },
+      "changed": false,
+      "relative_path": "2025_01_28_Batch_14/barcode_platemap.csv"
+    },
+    {
+      "after_sha256": "b999eb8cdd7ed94ea1208be50695a2807d1a9668f138a81e02f2ce89c59d5fb4",
+      "before": {
+        "bytes": 56407,
+        "path": "before/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+        "sha256": "a1223d9c407f404ec836ea439abeeb16a506b88e5b49f18563b46db5733b5289"
+      },
+      "changed": true,
+      "relative_path": "2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt"
+    },
+    {
+      "after_sha256": "e41f5e5c2ce87abb634ba1f761986cc77b433a8c870a606125296172597627ad",
+      "before": {
+        "bytes": 46472,
+        "path": "before/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+        "sha256": "19948ae557e6d4e88f878196a618b14fdec19c087aa143bf97cffe1a274a90c1"
+      },
+      "changed": true,
+      "relative_path": "2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt"
+    },
+    {
+      "after_sha256": "3b220f2b4bde1862d7b90b34bca2fd62403d2e6394442002cfd4355dacc187f3",
+      "before": {
+        "bytes": 182,
+        "path": "before/2025_03_17_Batch_15/barcode_platemap.csv",
+        "sha256": "3b220f2b4bde1862d7b90b34bca2fd62403d2e6394442002cfd4355dacc187f3"
+      },
+      "changed": false,
+      "relative_path": "2025_03_17_Batch_15/barcode_platemap.csv"
+    },
+    {
+      "after_sha256": "9a8cdf45dd800e64d9c34c8b756c4314727deaffdd6bffd27b355b64dd7d837a",
+      "before": {
+        "bytes": 44489,
+        "path": "before/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+        "sha256": "d6d145cd3b1610d95264acd67dfa27b0c400a048c79617b9170a8f07d1936ea6"
+      },
+      "changed": true,
+      "relative_path": "2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt"
+    },
+    {
+      "after_sha256": "f089f71378582ec1c7cc4b1a463137aa7876b8c4fa51cfdab609a4075d5d1a4a",
+      "before": {
+        "bytes": 182,
+        "path": "before/2025_03_17_Batch_16/barcode_platemap.csv",
+        "sha256": "f089f71378582ec1c7cc4b1a463137aa7876b8c4fa51cfdab609a4075d5d1a4a"
+      },
+      "changed": false,
+      "relative_path": "2025_03_17_Batch_16/barcode_platemap.csv"
+    },
+    {
+      "after_sha256": "f29b2c34d126f76a125cf1820834abea2970563adde55ec74742955ec09093e9",
+      "before": {
+        "bytes": 44489,
+        "path": "before/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+        "sha256": "1bf375283c9cf667b45c48718cd25c73a21f2025e7038020a9c68bf5be5c0aa0"
+      },
+      "changed": true,
+      "relative_path": "2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt"
+    }
+  ],
+  "mirror": "/work/oppy/datasets/cpg0020-varchamp/broad/workspace/metadata/platemaps",
+  "prior_audit_sha256": "4fdf985c72914fe2c3508e9274a50803c8d37c768b6c0ac6759c34b653d5a6ee",
+  "remote_directory": "/work/datasets/cpg0020-varchamp/broad/workspace/metadata/platemaps",
+  "remote_host": "oppy",
+  "s3_writes": false,
+  "scope": [
+    "2024_01_23_Batch_7/barcode_platemap.csv",
+    "2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+    "2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+    "2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+    "2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+    "2024_02_06_Batch_8/barcode_platemap.csv",
+    "2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+    "2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+    "2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+    "2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+    "2024_12_09_Batch_11/barcode_platemap.csv",
+    "2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+    "2024_12_09_Batch_12/barcode_platemap.csv",
+    "2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+    "2025_01_27_Batch_13/barcode_platemap.csv",
+    "2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+    "2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+    "2025_01_28_Batch_14/barcode_platemap.csv",
+    "2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+    "2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+    "2025_03_17_Batch_15/barcode_platemap.csv",
+    "2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+    "2025_03_17_Batch_16/barcode_platemap.csv",
+    "2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt"
+  ],
+  "status": "all_24_mirror_objects_verified",
+  "verified_utc": "2026-12-06T17:53:43.597415+00:00"
+}

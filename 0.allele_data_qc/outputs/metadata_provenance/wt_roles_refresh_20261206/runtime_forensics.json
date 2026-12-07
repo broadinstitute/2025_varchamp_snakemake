@@ -1,0 +1,723 @@
+{
+  "baseline_commit": "47809d8309d8932f93e4353c78ba2e5f9d09a40b",
+  "conclusion": "Recorded November jobs used changed working-tree configuration, not clean baseline configuration. Imported Python helper bytes at launch are not fully attested.",
+  "controls_policy": "Owner explicitly retained all other 68 role differences. They can affect consumer eligibility but are unchanged by this correction.",
+  "created_utc": "2026-12-07T03:52:50.820578+00:00",
+  "current_dirty_runtime_files_are_not_proof_of_historical_bytes": true,
+  "execution_mechanism": "Snakemake imports code from filesystem at process/import time; uncommitted edits are executable. Git HEAD is not a source snapshot. Different jobs can import at different times.",
+  "existing_code_commit_labels_mean": "Repository baseline only, not an exact hash of the uncommitted executed tree. Do not relabel old results as newly recomputed.",
+  "original_launch_manifest_present": false,
+  "recorded_job_examples": [
+    {
+      "batch": "2024_02_06_Batch_8",
+      "configuration_evidence": {
+        "TC": {
+          "committed_baseline": [
+            "EGFP"
+          ],
+          "current": [
+            "EGFP",
+            "eGFP"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        },
+        "cPC": {
+          "committed_baseline": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "WT PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK T1151M",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "current": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK_Thr1151Met",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        }
+      },
+      "ended_utc": "2026-11-28T06:53:07.726484+00:00",
+      "input_checksums": {},
+      "output": "outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record_sha256": "de08ec6a6878227d3be313e5611786bb37a357133c01d44f06c80f5e454e9624",
+      "started_utc": "2026-11-28T06:52:47.311483+00:00"
+    },
+    {
+      "batch": "2025_01_27_Batch_13",
+      "configuration_evidence": {
+        "TC": {
+          "committed_baseline": [
+            "EGFP"
+          ],
+          "current": [
+            "EGFP",
+            "eGFP"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        },
+        "cPC": {
+          "committed_baseline": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "WT PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK T1151M",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "current": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK_Thr1151Met",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        }
+      },
+      "ended_utc": "2026-11-28T06:42:08.521465+00:00",
+      "input_checksums": {},
+      "output": "outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record_sha256": "d78179ee881e083e78ba60e5aa561b03730d40e61415e945bf4beb2a3f9c2510",
+      "started_utc": "2026-11-28T06:41:38.255464+00:00"
+    },
+    {
+      "batch": "2025_01_28_Batch_14",
+      "configuration_evidence": {
+        "TC": {
+          "committed_baseline": [
+            "EGFP"
+          ],
+          "current": [
+            "EGFP",
+            "eGFP"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        },
+        "cPC": {
+          "committed_baseline": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "WT PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK T1151M",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "current": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK_Thr1151Met",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        }
+      },
+      "ended_utc": "2026-11-28T06:54:31.332486+00:00",
+      "input_checksums": {},
+      "output": "outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record_sha256": "346c92bcb42108cc5f35ff2f6d6cb2ee04233b694c59702f3824881d171dfc58",
+      "started_utc": "2026-11-28T06:54:00.249485+00:00"
+    },
+    {
+      "batch": "2025_03_17_Batch_15",
+      "configuration_evidence": {
+        "TC": {
+          "committed_baseline": [
+            "EGFP"
+          ],
+          "current": [
+            "EGFP",
+            "eGFP"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        },
+        "cPC": {
+          "committed_baseline": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "WT PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK T1151M",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "current": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK_Thr1151Met",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        }
+      },
+      "ended_utc": "2026-11-28T03:23:02.781124+00:00",
+      "input_checksums": {},
+      "output": "outputs/batch_profiles/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record_sha256": "ee39fd6bcf7b6af59ae6b904d6d0cfab41c86d5938b9ca80201cf625982352b2",
+      "started_utc": "2026-11-28T03:22:47.620123+00:00"
+    },
+    {
+      "batch": "2024_01_23_Batch_7",
+      "configuration_evidence": {
+        "TC": {
+          "committed_baseline": [
+            "EGFP"
+          ],
+          "current": [
+            "EGFP",
+            "eGFP"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        },
+        "cPC": {
+          "committed_baseline": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "WT PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK T1151M",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "current": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK_Thr1151Met",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        }
+      },
+      "ended_utc": "2026-11-28T08:22:29.806637+00:00",
+      "input_checksums": {},
+      "output": "outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record_sha256": "2edf093cfd4254b2af66bb75608a16cd6d33062909b8d408155eb4c460e389be",
+      "started_utc": "2026-11-28T08:21:48.972636+00:00"
+    },
+    {
+      "batch": "2025_06_10_Batch_19",
+      "configuration_evidence": {
+        "TC": {
+          "committed_baseline": [
+            "EGFP"
+          ],
+          "current": [
+            "EGFP",
+            "eGFP"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        },
+        "cPC": {
+          "committed_baseline": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "WT PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK T1151M",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "current": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK_Thr1151Met",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        }
+      },
+      "ended_utc": "2026-11-28T04:15:40.470214+00:00",
+      "input_checksums": {},
+      "output": "outputs/batch_profiles/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record_sha256": "37b47a53ffb1d43a31302e340382a6dff4fdb8ec88eb62ab884c1a806ab6de7a",
+      "started_utc": "2026-11-28T04:15:10.411213+00:00"
+    },
+    {
+      "batch": "2025_03_17_Batch_16",
+      "configuration_evidence": {
+        "TC": {
+          "committed_baseline": [
+            "EGFP"
+          ],
+          "current": [
+            "EGFP",
+            "eGFP"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        },
+        "cPC": {
+          "committed_baseline": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "WT PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK T1151M",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "current": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK_Thr1151Met",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        }
+      },
+      "ended_utc": "2026-11-28T03:22:03.268122+00:00",
+      "input_checksums": {},
+      "output": "outputs/batch_profiles/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record_sha256": "ad824c3e4804e2ec88f826bbd6620b35bb69dc2b9718b8dcfbff1bb1f009d210",
+      "started_utc": "2026-11-28T03:21:47.531121+00:00"
+    },
+    {
+      "batch": "2025_06_10_Batch_18",
+      "configuration_evidence": {
+        "TC": {
+          "committed_baseline": [
+            "EGFP"
+          ],
+          "current": [
+            "EGFP",
+            "eGFP"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        },
+        "cPC": {
+          "committed_baseline": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "WT PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK T1151M",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "current": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK_Thr1151Met",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        }
+      },
+      "ended_utc": "2026-11-28T04:12:45.481209+00:00",
+      "input_checksums": {},
+      "output": "outputs/batch_profiles/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record_sha256": "1a034e312632bda671a6db28245cc45a6635e31f9900ee55361b18d283a78606",
+      "started_utc": "2026-11-28T04:12:10.516208+00:00"
+    },
+    {
+      "batch": "2024_12_09_Batch_11",
+      "configuration_evidence": {
+        "TC": {
+          "committed_baseline": [
+            "EGFP"
+          ],
+          "current": [
+            "EGFP",
+            "eGFP"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        },
+        "cPC": {
+          "committed_baseline": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "WT PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK T1151M",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "current": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK_Thr1151Met",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        }
+      },
+      "ended_utc": "2026-11-28T00:27:33.186823+00:00",
+      "input_checksums": {},
+      "output": "outputs/batch_profiles/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record_sha256": "70e40cf1e600f9c9d038d91df4e86e421cb21681b21ade224e7d2f7025712837",
+      "started_utc": "2026-11-28T00:27:02.919822+00:00"
+    },
+    {
+      "batch": "2024_12_09_Batch_12",
+      "configuration_evidence": {
+        "TC": {
+          "committed_baseline": [
+            "EGFP"
+          ],
+          "current": [
+            "EGFP",
+            "eGFP"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        },
+        "cPC": {
+          "committed_baseline": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "WT PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK T1151M",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "current": [
+            "KRAS",
+            "PTK2B",
+            "GHSR",
+            "ABL1",
+            "BRD4",
+            "OPRM1",
+            "RB1",
+            "ADA",
+            "PMP22",
+            "LYN",
+            "TNF",
+            "CYP2A6",
+            "CSK",
+            "PAK1",
+            "ALDH2",
+            "CHRM3",
+            "KCNQ2",
+            "ALK_Thr1151Met",
+            "PRKCE",
+            "LPAR1",
+            "PLP1"
+          ],
+          "record_matches_baseline": false,
+          "record_matches_current": true
+        }
+      },
+      "ended_utc": "2026-11-28T02:22:18.047019+00:00",
+      "input_checksums": {},
+      "output": "outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record_sha256": "a7012d2952ebe3779fe28102f4e5c971ca32cf7ab8f3b9376ac98cd140b180cb",
+      "started_utc": "2026-11-28T02:21:48.749019+00:00"
+    }
+  ],
+  "refresh_plan": "Run only affected B13/14 from SQLite in an isolated frozen source tree, with no legacy outputs in the new destination. Hash data/code/metadata before execution and recheck afterward. Keep prior profiles/classifiers and downstream pinned inputs intact until new outputs pass checks."
+}

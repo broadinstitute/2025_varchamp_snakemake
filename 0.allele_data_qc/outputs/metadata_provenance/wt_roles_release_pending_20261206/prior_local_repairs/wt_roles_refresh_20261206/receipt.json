@@ -1,0 +1,3121 @@
+{
+  "created_utc": "2026-12-07T03:50:20.335188+00:00",
+  "files": [
+    {
+      "after": {
+        "bytes": 43049,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+        "sha256": "b608a9c936b978e4327c5a48bee41c61f8e7f78ac278568e96b08db67f418acb"
+      },
+      "before": {
+        "bytes": 43033,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+        "sha256": "f1edb86ab5502f799bd19cba248dc2de99292d7629f57ef99850ba4862644c27"
+      },
+      "changed_role_cells": 4,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt"
+    },
+    {
+      "after": {
+        "bytes": 43049,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+        "sha256": "b608a9c936b978e4327c5a48bee41c61f8e7f78ac278568e96b08db67f418acb"
+      },
+      "before": {
+        "bytes": 43033,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+        "sha256": "f1edb86ab5502f799bd19cba248dc2de99292d7629f57ef99850ba4862644c27"
+      },
+      "changed_role_cells": 4,
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt"
+    },
+    {
+      "after": {
+        "bytes": 35097,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+        "sha256": "a75f25cdc1d1780ee49b7b8545fb28e34c451e888f280a332ffb8c57f80e0a90"
+      },
+      "before": {
+        "bytes": 35093,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+        "sha256": "166b22a923e0df613ea240456c5b419acf62d89d7d3abc922c5e27cf21254005"
+      },
+      "changed_role_cells": 1,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt"
+    },
+    {
+      "after": {
+        "bytes": 35097,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+        "sha256": "a75f25cdc1d1780ee49b7b8545fb28e34c451e888f280a332ffb8c57f80e0a90"
+      },
+      "before": {
+        "bytes": 35093,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+        "sha256": "166b22a923e0df613ea240456c5b419acf62d89d7d3abc922c5e27cf21254005"
+      },
+      "changed_role_cells": 1,
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt"
+    },
+    {
+      "after": {
+        "bytes": 43049,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+        "sha256": "0ebf4943e3f48e23401b85dcd99d4133eed0e3e90e12dec6d365931c04c04c51"
+      },
+      "before": {
+        "bytes": 43033,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+        "sha256": "b999eb8cdd7ed94ea1208be50695a2807d1a9668f138a81e02f2ce89c59d5fb4"
+      },
+      "changed_role_cells": 4,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt"
+    },
+    {
+      "after": {
+        "bytes": 43049,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+        "sha256": "0ebf4943e3f48e23401b85dcd99d4133eed0e3e90e12dec6d365931c04c04c51"
+      },
+      "before": {
+        "bytes": 43033,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+        "sha256": "b999eb8cdd7ed94ea1208be50695a2807d1a9668f138a81e02f2ce89c59d5fb4"
+      },
+      "changed_role_cells": 4,
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt"
+    },
+    {
+      "after": {
+        "bytes": 35097,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+        "sha256": "5631083a42948284ad45308048a00d04f26b7bff82adde3ee7fa49d353d7a190"
+      },
+      "before": {
+        "bytes": 35093,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+        "sha256": "e41f5e5c2ce87abb634ba1f761986cc77b433a8c870a606125296172597627ad"
+      },
+      "changed_role_cells": 1,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt"
+    },
+    {
+      "after": {
+        "bytes": 35097,
+        "path": "after/0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+        "sha256": "5631083a42948284ad45308048a00d04f26b7bff82adde3ee7fa49d353d7a190"
+      },
+      "before": {
+        "bytes": 35093,
+        "path": "before/0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+        "sha256": "e41f5e5c2ce87abb634ba1f761986cc77b433a8c870a606125296172597627ad"
+      },
+      "changed_role_cells": 1,
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt"
+    },
+    {
+      "after": {
+        "bytes": 255332,
+        "path": "after/2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv",
+        "sha256": "4ad965ce2f505ed66b0d91c68e347f71360b39d87799ce4f1ac1a41ffae7bf8d"
+      },
+      "before": {
+        "bytes": 255292,
+        "path": "before/2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv",
+        "sha256": "59fc9b510b20d7258817a10cf636138ffe0b2002be7dbdde1eb73b6af796ceea"
+      },
+      "changed_role_cells": 10,
+      "path": "2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv"
+    },
+    {
+      "after": {
+        "bytes": 99549,
+        "path": "after/3.downstream_analyses/inputs/1.plate_well_qc_metrics/allele_meta_df.parquet",
+        "sha256": "d24d1ac8967c088b9546d50b5d5843057f43cc2b5b06e46a6764171092c543fe"
+      },
+      "before": {
+        "bytes": 99549,
+        "path": "before/3.downstream_analyses/inputs/1.plate_well_qc_metrics/allele_meta_df.parquet",
+        "sha256": "a0137cb391bd4e3853766be3378a5bed15796a68c842d889c023631b4215ae08"
+      },
+      "changed_role_cells": 10,
+      "path": "3.downstream_analyses/inputs/1.plate_well_qc_metrics/allele_meta_df.parquet"
+    },
+    {
+      "after": {
+        "bytes": 6296670,
+        "path": "after/3.downstream_analyses/outputs/0.img_metadata_qc/img_well_qc_sum_df.parquet",
+        "sha256": "eb72f8909c132aea2c7729153d505a8d611e59ca341653e222a3b21672d856a1"
+      },
+      "before": {
+        "bytes": 6296552,
+        "path": "before/3.downstream_analyses/outputs/0.img_metadata_qc/img_well_qc_sum_df.parquet",
+        "sha256": "8b475025b3b72e4939afa4247dc5d1ea6b8a4cccc55bd76ec1aa21bdb9eacfdc"
+      },
+      "changed_role_cells": 200,
+      "path": "3.downstream_analyses/outputs/0.img_metadata_qc/img_well_qc_sum_df.parquet"
+    }
+  ],
+  "git_before": "51dc1b50b0a48eb2eb5d452ab7f1a6a568693499",
+  "historical_snakemake_records": [
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_19/profiles_tcdropped_filtered_var.parquet",
+      "record": {
+        "bytes": 1031,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXIucGFycXVldA==",
+        "sha256": "ac728ff5be0d078a9851658f863a5c03d1aa2b15e5766e3d5b90de72530668b7"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTEvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2VfZ2ZwX2Fkai5jc3Y=",
+        "sha256": "7f020ae204ed5184c8a04fa96223fed73f4e8a7033ac7bce0984c38d10b44760"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTEvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2UuY3N2",
+        "sha256": "7f020ae204ed5184c8a04fa96223fed73f4e8a7033ac7bce0984c38d10b44760"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_23_B7A1R1_P4T2_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8yM19CN0ExUjFfUDRUMl9yYXcucGFycXVldA==",
+        "sha256": "d68c048b08da7e3863e497faa74c95cb0a4e0090da56e0c36f0a767c8955ab26"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTUvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9uc19nZnBfYWRqLnBhcnF1ZXQ=",
+        "sha256": "491a32e8f561f1c5d9d31808f2975d8e6fd90a2375875c638a0ae737f43c8486"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P1T3_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDFUM19yYXcucGFycXVldA==",
+        "sha256": "09eacf39dcecf802fe829716ee52ff9e5e09161874c34d9867e3e5d2e9feab3b"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_12_09_Batch_11/2024-12-09_B11A1R1_annotated.parquet",
+      "record": {
+        "bytes": 1198,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExLzIwMjQtMTItMDlfQjExQTFSMV9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "50763af7f367079165be3d5ebe257fe5f5879906d4bfa79c4cf0d365aeddf170"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P1T4_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDFUNF9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "51da931676e1be975a98e7a55cd6851678f324d9d7ff2018c184f0f54196c9c4"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_04_B19A8A10R1_P2T2_annotated.parquet",
+      "record": {
+        "bytes": 1207,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDRfQjE5QThBMTBSMV9QMlQyX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "5b7199d79ebb647d078d5cd81ecd821241df805f6d53fde88fa86ab430d9fa05"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_22_B7A1R1_P4T3_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8yMl9CN0ExUjFfUDRUM19hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "800067e08fc42136dc456093aa6c03bf5cf844dff1fbc18aea2f268bc4295a3e"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad.parquet",
+      "record": {
+        "bytes": 1006,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkLnBhcnF1ZXQ=",
+        "sha256": "4076ab7c166137d0027b66381a73c8b3f833a4f346ffa0af8fcdbdbb8f75d8c4"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P2_T4_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAyX1Q0X3Jhdy5wYXJxdWV0",
+        "sha256": "d90d6d78e3db20814eee7da0b30886477d4166a23c028d71053ce13b6ac26e6e"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_01_B8A1R2_P2T2_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMV9COEExUjJfUDJUMl9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "86515ffdd9e7014eef7bb285e0872aeb0f333bb3096557458d563acb05315d6f"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTEvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm8uY3N2",
+        "sha256": "7f020ae204ed5184c8a04fa96223fed73f4e8a7033ac7bce0984c38d10b44760"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "record": {
+        "bytes": 1153,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9tZXRyaWNzLmNzdg==",
+        "sha256": "86f0af27c05e98fc00f7ff30e18cedfcb540d7e7faa319814a26ef3b06f0dbc6"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad.parquet",
+      "record": {
+        "bytes": 1006,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkLnBhcnF1ZXQ=",
+        "sha256": "03bdfb5285ae427f4221e6b774df91853437d73df565d5764b3a8591f026b3b0"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_06_02_B18A8A10R1_P2T2_annotated.parquet",
+      "record": {
+        "bytes": 1206,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDZfMDJfQjE4QThBMTBSMV9QMlQyX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "220f47cb862ea6335ec40e54fecc7e2a24dd33315eab2b0e55cb425eb18a044c"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet",
+      "record": {
+        "bytes": 953,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdC5wYXJxdWV0",
+        "sha256": "1d13dc258d43edefd20439eb7ab14e132567f6f857e59df68e948f788c7cc734"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjdfQmF0Y2hfMTMvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2UuY3N2",
+        "sha256": "9fcf244ede4d1afcfef1a568510c7dac7eb6618e77c1d6e3298e0c34bf90d942"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv",
+      "record": {
+        "bytes": 1411,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTYvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2UuY3N2",
+        "sha256": "133ff6b8fc0e614b68e8904070c9bf4dea6d3da26e409b8e5f0bbd685041aa5a"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered.parquet",
+      "record": {
+        "bytes": 992,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZC5wYXJxdWV0",
+        "sha256": "da04fda2311c10c04de1b4fd7206e8b7db45376af3c126adee4b61384598341e"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjdfQmF0Y2hfMTMvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm8uY3N2",
+        "sha256": "9fcf244ede4d1afcfef1a568510c7dac7eb6618e77c1d6e3298e0c34bf90d942"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv",
+      "record": {
+        "bytes": 1411,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTYvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm8uY3N2",
+        "sha256": "133ff6b8fc0e614b68e8904070c9bf4dea6d3da26e409b8e5f0bbd685041aa5a"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_05_28_B18A8A10R1_P1T4_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDVfMjhfQjE4QThBMTBSMV9QMVQ0X3Jhdy5wYXJxdWV0",
+        "sha256": "63bf5478e030129448e408c5acf4401faeab2668283df48f343dd8e10b5a4906"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm9fZ2ZwX2Fkai5jc3Y=",
+        "sha256": "b7fcd481606484b54ac78582893ed6d4a0df50ceeb0700dd74c29568dc44ce3c"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P1T4_raw.parquet",
+      "record": {
+        "bytes": 996,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDFUNF9yYXcucGFycXVldA==",
+        "sha256": "dc914e951ab3a1e52ff045d936c00f3cfc9c1faf4cfde87c9c0f792d197a62e4"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet",
+      "record": {
+        "bytes": 1411,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTYvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9nZnBfYWRqX2ZpbHRlcmVkX2NlbGxzX3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "b9af671b2daf2ab24f2b6373f4353297bf3d8a08350f1a180e31cbbafadd7b35"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_27_Batch_13/profiles.parquet",
+      "record": {
+        "bytes": 1593,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "35adc30230985fed272a487d8363bad191ccf38a7cc4e316c92a5287def9e07d"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P2_T4_annotated.parquet",
+      "record": {
+        "bytes": 1203,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAyX1Q0X2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "b2a67d786bcf2ac6cdedc0aad0d5eb76e028e2024e6ce3c73e2ddfae94e995d2"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_28_Batch_14/plate_stats.parquet",
+      "record": {
+        "bytes": 949,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3BsYXRlX3N0YXRzLnBhcnF1ZXQ=",
+        "sha256": "4cc421ead447123341564eb7a41b2ef6cff193694d2d2a9620bb98868ce8157c"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_15/2025-03-17_B15A1A2_P1T2_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1LzIwMjUtMDMtMTdfQjE1QTFBMl9QMVQyX3Jhdy5wYXJxdWV0",
+        "sha256": "b7335fd0559a65251c9b9995f9d7374a34f55dc34b31087c8334352a71e8d563"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_11/profiles_tcdropped_filtered.parquet",
+      "record": {
+        "bytes": 991,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZC5wYXJxdWV0",
+        "sha256": "81e354e60a540356aab5cd116f5233cd92a0bf16e622ca681187539112816b16"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_15/profiles_tcdropped_filtered_var.parquet",
+      "record": {
+        "bytes": 1031,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXIucGFycXVldA==",
+        "sha256": "b25f57670535afae10914a331c0e669e5e8080c94694f8d469cfcc16bf9a05b3"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record": {
+        "bytes": 1315,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMucGFycXVldA==",
+        "sha256": "d78179ee881e083e78ba60e5aa561b03730d40e61415e945bf4beb2a3f9c2510"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_19/profiles.parquet",
+      "record": {
+        "bytes": 1617,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "41af30d8d8eeb33997fa895d30aceecf3200ee7619e898237888a29f1a357af6"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_05_B8A1R2_P4T4_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wNV9COEExUjJfUDRUNF9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "8efdd078dc4ed8f870abec4168da83994d4ba5e1b1faaec0e3b825729c56bc49"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_19_B7A1R1_P3T4_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xOV9CN0ExUjFfUDNUNF9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "05b1a267039231a7eda2675883b6f9a37c5ae24de668b9ab17e5f7f02539ee4d"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDFfMjNfQmF0Y2hfNy9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL2NsYXNzaWZpZXJfaW5mb19nZnBfYWRqLmNzdg==",
+        "sha256": "c2038459f40d2af3d93b13e264a412218d050b4498040927a98c2b8981a4cfb8"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_11/profiles_tcdropped.parquet",
+      "record": {
+        "bytes": 1042,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3Byb2ZpbGVzX3RjZHJvcHBlZC5wYXJxdWV0",
+        "sha256": "a68fd7188b8b15f99937a94085de3665c9202b7217a1ba1da44ab76bf655c9e6"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_23_B7A1R1_P4T2_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8yM19CN0ExUjFfUDRUMl9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "24c977e8105fafc1134bf69da5b590fb10992b5ebdbb78a3cb514ba419c18f2f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P1T1_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDFUMV9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "36033d4dbe887876558c209e7c09eef63bf97693c35a3549fd7898dc89a317ba"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered.parquet",
+      "record": {
+        "bytes": 990,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkLnBhcnF1ZXQ=",
+        "sha256": "bc9cbf42c63acbca83b32aab99c4a07cc8df77c6039cee367b692c038dcd5e56"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet",
+      "record": {
+        "bytes": 1411,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTEvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9uc19nZnBfYWRqLnBhcnF1ZXQ=",
+        "sha256": "2d1d5c519af5f5ac91350b1e7697f9e56d81e32ce3e30a4937bcdba1d061eeaf"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_01_31_B8A1R2_P1T3_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMV8zMV9COEExUjJfUDFUM19hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "85cede020552e03f3b05768a39cb625f275ac1cd3c94a6adba6b3cb92e6b6803"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTUvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2VfZ2ZwX2Fkai5jc3Y=",
+        "sha256": "562872527e99758b7c688cc42f52515e7cba21e151ad409b269fe1017cef7043"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2_annotated.parquet",
+      "record": {
+        "bytes": 1204,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAxX1QyX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "b33a4037ab108bde1ac9efc40798fcb3b2f8d5e34befc7b798d98bf5db8bdf62"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_27_Batch_13/plate_stats.parquet",
+      "record": {
+        "bytes": 948,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3BsYXRlX3N0YXRzLnBhcnF1ZXQ=",
+        "sha256": "6a777be90ead7897aea1be1ac3524ca87b86aaf85aa62b8c7cb9a7f0494dee0b"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4_raw.parquet",
+      "record": {
+        "bytes": 1000,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAxX1Q0X3Jhdy5wYXJxdWV0",
+        "sha256": "c2bb1148882025fd205fc6ad5e477a5411680f10b28b4f819dade9e5320e1cb1"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_28_Batch_14/profiles.parquet",
+      "record": {
+        "bytes": 1592,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "4b337b323eba802e789e1d8deed3680bb9e825e8fbd6c61c084a619873f517de"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_15/2025-03-17_B15A1A2_P1T2_annotated.parquet",
+      "record": {
+        "bytes": 1204,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1LzIwMjUtMDMtMTdfQjE1QTFBMl9QMVQyX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "4fdd7e34e7e9ed4002ed3adc8b1fc068ee3188bb26f269c941e5cc3ee76a7cf7"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_03_B19A8A10R1_P2T1_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDNfQjE5QThBMTBSMV9QMlQxX3Jhdy5wYXJxdWV0",
+        "sha256": "7876fb859bd96d3e3e71627b8b9928cdba8ecf141c737039e386f1f3a1ada367"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P1_T3_raw.parquet",
+      "record": {
+        "bytes": 1000,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAxX1QzX3Jhdy5wYXJxdWV0",
+        "sha256": "30650fc07ae1d52b340bd6b4bad00f1bda88babfc080ac2a012a7730b66f777d"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet",
+      "record": {
+        "bytes": 1413,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTkvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9uc19nZnBfYWRqLnBhcnF1ZXQ=",
+        "sha256": "429100cff0cb983808a8234821d4255ee79e57755947d728ea25f337b345d863"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_11/profiles.parquet",
+      "record": {
+        "bytes": 929,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "e22af9e1137d56001b6236f9e72887d85c82396374bdc4c2c35f3137a7bc0da8"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "record": {
+        "bytes": 1152,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9tZXRyaWNzLmNzdg==",
+        "sha256": "ebe25ed624b1505f21c487103ee09762ffdcbfcf48f45b2b3f704031daa7ac7e"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_01_23_Batch_7/plate_stats.parquet",
+      "record": {
+        "bytes": 948,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcGxhdGVfc3RhdHMucGFycXVldA==",
+        "sha256": "c5e5c9f86ba11dd252ce883ce5d80f11208f41633ae6567ef8459270b928884a"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P1_T2_annotated.parquet",
+      "record": {
+        "bytes": 1203,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAxX1QyX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "c0faf217dbe332567c8115eebff78273c76182b9adad84e1445aca54f1f5390d"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_18_B7A1R1_P3T1_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xOF9CN0ExUjFfUDNUMV9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "942fd7b1bded7857c3ba68d1685f52bec5e4848723dbed86692d2e20af9e7dae"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "record": {
+        "bytes": 970,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllci5wYXJxdWV0",
+        "sha256": "2e918a6e5d832d8417f22616f753a6449dcd2dbdc4bef65f90f6685ab728bfdb"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_16/2025-03-18_B16A1A2_P1T3_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2LzIwMjUtMDMtMThfQjE2QTFBMl9QMVQzX3Jhdy5wYXJxdWV0",
+        "sha256": "4ae7d2d7dc701edb22871a9cd5cc6d4b0c65390f482bec61b25c5ce85cda7cea"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_19_B7A1R1_P4T1_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xOV9CN0ExUjFfUDRUMV9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "25241e084576e81bd6c519c5391ec8352907a35722bed32c691bc9bb8acbbb06"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjdfQmF0Y2hfMTMvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm9fZ2ZwX2Fkai5jc3Y=",
+        "sha256": "1636af20eb51e99275869dd14c4a8dd074eb0b793cd1c3678a479f5a2311084f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAyX1Q0X2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "bdddb9f450f81b9f3771faaa6c393d81f859868a6e86736376ecdf3844cd070c"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_01_31_B8A1R2_P1T2_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMV8zMV9COEExUjJfUDFUMl9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "b7f26652e261e8fc377c88fa10cbe666ba7dbef7c61d976b08c4b3f1abbf9ad7"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "record": {
+        "bytes": 973,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXIucGFycXVldA==",
+        "sha256": "33e1236463dd0c08c65a5d3353d185ab2a466df1d607a814bd5fc31fba9e3fe3"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_16/2025-03-17_B16A1A2_P1T1_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2LzIwMjUtMDMtMTdfQjE2QTFBMl9QMVQxX3Jhdy5wYXJxdWV0",
+        "sha256": "ad786376af0629399e54760c86df320c3acfd39ba6d0fd0f4f58e27b31dbd5ce"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv",
+      "record": {
+        "bytes": 1411,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTYvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm9fZ2ZwX2Fkai5jc3Y=",
+        "sha256": "133ff6b8fc0e614b68e8904070c9bf4dea6d3da26e409b8e5f0bbd685041aa5a"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "record": {
+        "bytes": 1154,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljcy5jc3Y=",
+        "sha256": "b80e221b334faf94a0aecbbfe8948131010de237ca502ddf5095185a9571ea9c"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_03_B19A8A10R1_P1T4_annotated.parquet",
+      "record": {
+        "bytes": 1206,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDNfQjE5QThBMTBSMV9QMVQ0X2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "0e40f5a19cf1669f3b494bfeb384ed52eff4cf03bfb657d4f47c1236564b4940"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet",
+      "record": {
+        "bytes": 952,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdC5wYXJxdWV0",
+        "sha256": "a344d71a0d56808ce6eeb3978b844764a4a54b1e9d7722294ebc1faa4b821833"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDJfMDZfQmF0Y2hfOC9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL2dmcF9hZGpfZmlsdGVyZWRfY2VsbHNfcHJvZmlsZXMucGFycXVldA==",
+        "sha256": "fec3a08717c6671bf5f41130a4e4f2bb865f02cded719fc350f098a1c5122f0a"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_04_B19A8A10R1_P2T2_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDRfQjE5QThBMTBSMV9QMlQyX3Jhdy5wYXJxdWV0",
+        "sha256": "5d23259e178d81feaa26f70174bf0e29835189b1cba693f3c7fdb021b3a3f643"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_01_31_B8A1R2_P2T1_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMV8zMV9COEExUjJfUDJUMV9yYXcucGFycXVldA==",
+        "sha256": "d2ae2f0050b993bc162a1e1418c873e28504e7e02be44cb7151bad2e970741d0"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "record": {
+        "bytes": 1154,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljcy5jc3Y=",
+        "sha256": "ed7148a4247aa8cb4065b1fcf892274cefd9110ff7f52ffcf46987a81381ad6a"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad.parquet",
+      "record": {
+        "bytes": 1005,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWQucGFycXVldA==",
+        "sha256": "ded9730016024c8da63344ad7c2a4e3b21e58f1275c0bed2178eb95e8022a0cd"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_22_B7A1R1_P4T3_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8yMl9CN0ExUjFfUDRUM19yYXcucGFycXVldA==",
+        "sha256": "ffd51cb8737fecdc6eacb8dc1220dd9025675e04e6fd62a42a2ab97f12352666"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_03_B19A8A10R1_P1T2_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDNfQjE5QThBMTBSMV9QMVQyX3Jhdy5wYXJxdWV0",
+        "sha256": "8275d1da5eae8b051d777c1d189706e233b5e5fe3ee0acfdd9eac6034ee0a746"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv",
+      "record": {
+        "bytes": 1409,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDFfMjNfQmF0Y2hfNy9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL2ZlYXRfaW1wb3J0YW5jZS5jc3Y=",
+        "sha256": "bc02c175b6a0beb1dce556060dfe9591d06bedc4593b47795dbe6340d62f4afe"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_01_B8A1R2_P2T3_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMV9COEExUjJfUDJUM19hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "171e0aa63d5bb589cb5ff7276a913efa44a7f761bb6484a7100d67f83887fb85"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_05_28_B18A8A10R1_P1T4_annotated.parquet",
+      "record": {
+        "bytes": 1207,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDVfMjhfQjE4QThBMTBSMV9QMVQ0X2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "969d9e31596e1a7a9b7d1f4d41e4c83c101a2fc7a143ae0a608f5fb5d20ffcb4"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_18_B7A1R1_P3T1_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xOF9CN0ExUjFfUDNUMV9yYXcucGFycXVldA==",
+        "sha256": "446b8b22934e913915968b76a216c672eb0dff878671fa588baff6b2c27604d5"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTIvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm9fZ2ZwX2Fkai5jc3Y=",
+        "sha256": "98d8b499e3c51ab1a1b8fe8733d86587bd10b65d025fb4eb9732f2a34f8ca46c"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDJfMDZfQmF0Y2hfOC9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL2ZlYXRfaW1wb3J0YW5jZS5jc3Y=",
+        "sha256": "e348ce73225a717b92aa7bb613b5514db5ae381df5bb1c283bac270eaa956544"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv",
+      "record": {
+        "bytes": 1178,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljc19nZnBfYWRqLmNzdg==",
+        "sha256": "ceaf15450470c46ae77dda1cd57927fcfa7d383fa997c2f6e37afefa88d54d6f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_16/2025-03-18_B16A1A2_P1T4_annotated.parquet",
+      "record": {
+        "bytes": 1203,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2LzIwMjUtMDMtMThfQjE2QTFBMl9QMVQ0X2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "b6ab3069a51924b72ede377724d15f007a067b1945bc281f926ce1d50fd63631"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_12_09_Batch_12/2024-12-09_B12A1R2_raw.parquet",
+      "record": {
+        "bytes": 991,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyLzIwMjQtMTItMDlfQjEyQTFSMl9yYXcucGFycXVldA==",
+        "sha256": "e545fd66e8a617091e25cdd85ffe87cad9c1225bfb6f2be80f6aa155a7537184"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAyX1QzX3Jhdy5wYXJxdWV0",
+        "sha256": "7e73479c31bca4b96c1a9c232ab132ac97616582d7ba49b4f41c437416eb28d3"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_22_B7A1R1_P4T4_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8yMl9CN0ExUjFfUDRUNF9yYXcucGFycXVldA==",
+        "sha256": "a5f2ae7f18dbf9d96a95014d3a8aa2a7ef4b0ed9b5075118fc692cef784c6ea1"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet",
+      "record": {
+        "bytes": 1413,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTkvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9ucy5wYXJxdWV0",
+        "sha256": "35123c4784536c1d2c5ddc1156d1c7eeb63a12a71ab0f59f3cecb82b35d3e714"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv",
+      "record": {
+        "bytes": 1413,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTkvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2VfZ2ZwX2Fkai5jc3Y=",
+        "sha256": "429100cff0cb983808a8234821d4255ee79e57755947d728ea25f337b345d863"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet",
+      "record": {
+        "bytes": 1411,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTEvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9nZnBfYWRqX2ZpbHRlcmVkX2NlbGxzX3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "2d1d5c519af5f5ac91350b1e7697f9e56d81e32ce3e30a4937bcdba1d061eeaf"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped.parquet",
+      "record": {
+        "bytes": 1041,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcHJvZmlsZXNfdGNkcm9wcGVkLnBhcnF1ZXQ=",
+        "sha256": "4a21542b76e424d483998682c16cceea7ddc2d71c1ccc9b0227e2348ea5126b5"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_03_B19A8A10R1_P1T3_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDNfQjE5QThBMTBSMV9QMVQzX3Jhdy5wYXJxdWV0",
+        "sha256": "a78d821bce8050b27b2bace45e71e434a0d60fc43ef7c97367f910f035b3c4c1"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record": {
+        "bytes": 1316,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMucGFycXVldA==",
+        "sha256": "346c92bcb42108cc5f35ff2f6d6cb2ee04233b694c59702f3824881d171dfc58"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv",
+      "record": {
+        "bytes": 1175,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9tZXRyaWNzX2dmcF9hZGouY3N2",
+        "sha256": "9583bfd17fe3d84416b7681eb4b1279aaf5419da7cb6549413ffd3759ca2d847"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv",
+      "record": {
+        "bytes": 1392,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljc19nZnBfYWRqLmNzdg==",
+        "sha256": "b69379f6ba0f5b911d6878b273bb9caf4d246256f2350970c0be789168aaa599"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped.parquet",
+      "record": {
+        "bytes": 1043,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3Byb2ZpbGVzX3RjZHJvcHBlZC5wYXJxdWV0",
+        "sha256": "74f42df0ebbde89fa189d45fcf0b9b381d58aaf5cc40f164b2a2df92aa280842"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record": {
+        "bytes": 1316,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMucGFycXVldA==",
+        "sha256": "ee39fd6bcf7b6af59ae6b904d6d0cfab41c86d5938b9ca80201cf625982352b2"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P2_T1_annotated.parquet",
+      "record": {
+        "bytes": 1204,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAyX1QxX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "8c1a8bcc3b3306439e2b008626f4de1def24c44f57de008301c0b0438a89eefe"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_04_B19A8A10R1_P2T3_raw.parquet",
+      "record": {
+        "bytes": 1006,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDRfQjE5QThBMTBSMV9QMlQzX3Jhdy5wYXJxdWV0",
+        "sha256": "e05a1ec30ded798dcbf7f476981fa85e87b0a178fc4c0019a22db76743d372bf"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkLnBhcnF1ZXQ=",
+        "sha256": "7705d5d634001745da3f581f793b974ba5f30023394448ec2e74a99dbd2b02a3"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_19_B7A1R1_P3T3_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xOV9CN0ExUjFfUDNUM19yYXcucGFycXVldA==",
+        "sha256": "967424073dbf956d403f993361ef35e365a43213a82d8403d44eab3d0dd60234"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTkvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9nZnBfYWRqX2ZpbHRlcmVkX2NlbGxzX3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "c0496c1dcde282f0f149d6433df3742bb7e3852dfaa997d2c1308d473b1b8828"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv",
+      "record": {
+        "bytes": 1413,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjhfQmF0Y2hfMTQvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm8uY3N2",
+        "sha256": "6fa141cfef4d9aff49e854226a756b1c63e16fafb0ac6bd75411f9f55b5e3d4d"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P1_T3_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAxX1QzX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "d372ad3f7822f80ae88e4ebef7c036e0bbff007a962b5bccca5bd60bdf221611"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_19_B7A1R1_P3T4_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xOV9CN0ExUjFfUDNUNF9yYXcucGFycXVldA==",
+        "sha256": "d8920f07090cfa9282eef365e27ca53fbdbc947ec9b3270bd39f06104a0a0bcc"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered.parquet",
+      "record": {
+        "bytes": 990,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkLnBhcnF1ZXQ=",
+        "sha256": "435272124dcd1d3a8bfd711b902f189fa8f1a128d5d5b216e105089db06f26e9"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_12/plate_stats.parquet",
+      "record": {
+        "bytes": 949,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3BsYXRlX3N0YXRzLnBhcnF1ZXQ=",
+        "sha256": "59894535587bdd0386b8c19277aade158ef37a7eaea1d6cec168e3963fff8899"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv",
+      "record": {
+        "bytes": 1179,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljc19nZnBfYWRqLmNzdg==",
+        "sha256": "1520e1fb9c2c97160f299e929912ef1c9b249a639d761deadad8f467eccbfc7a"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjhfQmF0Y2hfMTQvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2VfZ2ZwX2Fkai5jc3Y=",
+        "sha256": "11114e935379e6e387ce204a059de326fd1c63764abd8f3799ed1e782845a65f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_15/2025-03-17_B15A1A2_P1T3_annotated.parquet",
+      "record": {
+        "bytes": 1204,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1LzIwMjUtMDMtMTdfQjE1QTFBMl9QMVQzX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "7ad153c71a5e41975de7145c61076441b12adc15982967e518f52b7f309717a4"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_01_31_B8A1R2_P1T1_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMV8zMV9COEExUjJfUDFUMV9yYXcucGFycXVldA==",
+        "sha256": "a1b151f2a387e9e11ce8a6ecf25ea530ad83843651adfa1ecedf504c7ada1fdc"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered.parquet",
+      "record": {
+        "bytes": 992,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZC5wYXJxdWV0",
+        "sha256": "34d76142a37321af1f54cc5ace4d69b23e1f541689d60fe75568366126bea13b"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P2T4_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDJUNF9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "49f6adb416732e20b71dbdecc540f2ad8942375a1bf60ca63db09352a75915d9"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2_raw.parquet",
+      "record": {
+        "bytes": 1000,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAyX1QyX3Jhdy5wYXJxdWV0",
+        "sha256": "77adab50db14a627968f875f7bb17223e1662947c6c6fb7ee081bba9b5e8f1cd"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv",
+      "record": {
+        "bytes": 1413,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjhfQmF0Y2hfMTQvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2UuY3N2",
+        "sha256": "6fa141cfef4d9aff49e854226a756b1c63e16fafb0ac6bd75411f9f55b5e3d4d"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_18/profiles_tcdropped_filtered_var.parquet",
+      "record": {
+        "bytes": 1031,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXIucGFycXVldA==",
+        "sha256": "b749f3077b43a624887aab2d3456896916ae2d87ff40af6c837ab10509e7a43f"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_15/plate_stats.parquet",
+      "record": {
+        "bytes": 949,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3BsYXRlX3N0YXRzLnBhcnF1ZXQ=",
+        "sha256": "e7aa189bd8f96b9814c628d58b1a11bdd27007d6a80af6fcfab0094850ffc10e"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_16/2025-03-18_B16A1A2_P1T2_raw.parquet",
+      "record": {
+        "bytes": 999,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2LzIwMjUtMDMtMThfQjE2QTFBMl9QMVQyX3Jhdy5wYXJxdWV0",
+        "sha256": "0a26cfc43a6460a9267a69a4f894c68694a5e3059128728a9d26c487ea6f7c14"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_06_02_B18A8A10R1_P2T4_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDZfMDJfQjE4QThBMTBSMV9QMlQ0X3Jhdy5wYXJxdWV0",
+        "sha256": "9ee09b452a7e7c117c0af345cb8d0dff98749501a107b2bd0273e4bb1abb622b"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_15/profiles_tcdropped.parquet",
+      "record": {
+        "bytes": 1042,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3Byb2ZpbGVzX3RjZHJvcHBlZC5wYXJxdWV0",
+        "sha256": "f567ebd4e3c807e3b730fd79c8a15d65c7fb3139b74cec59539063478e55918e"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped.parquet",
+      "record": {
+        "bytes": 1042,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcHJvZmlsZXNfdGNkcm9wcGVkLnBhcnF1ZXQ=",
+        "sha256": "a868ad9eeb19eedd0fd86c2ba76a95f86fa3220d57bc3120c0358b6199abd71f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P2T1_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDJUMV9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "d30a75406c995b6bd24f0a9517b1ae60035ee39ba8efe6496ab68c9649ee5611"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "record": {
+        "bytes": 972,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXIucGFycXVldA==",
+        "sha256": "15f8215a3709c579c1f56f08520a2a9766baf9bc469377e35456d68961f7aa87"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjhfQmF0Y2hfMTQvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9uc19nZnBfYWRqLnBhcnF1ZXQ=",
+        "sha256": "11114e935379e6e387ce204a059de326fd1c63764abd8f3799ed1e782845a65f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P1_T2_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAxX1QyX3Jhdy5wYXJxdWV0",
+        "sha256": "937bf77c0d0c8f163bb4321a1fdb7308ce4c94905002a689d57d5933eab72ec6"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered.parquet",
+      "record": {
+        "bytes": 991,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZC5wYXJxdWV0",
+        "sha256": "3609df362f409e1000cb3df4b952781b932f23793f6216b9fab47f15a1071504"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9ucy5wYXJxdWV0",
+        "sha256": "b7fcd481606484b54ac78582893ed6d4a0df50ceeb0700dd74c29568dc44ce3c"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDJfMDZfQmF0Y2hfOC9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL2NsYXNzaWZpZXJfaW5mb19nZnBfYWRqLmNzdg==",
+        "sha256": "fec3a08717c6671bf5f41130a4e4f2bb865f02cded719fc350f098a1c5122f0a"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_02_B8A1R2_P3T3_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMl9COEExUjJfUDNUM19hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "e0a5980039f872ee5529642f52b5f6914515464a8e367334cbae0f2157e63830"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record": {
+        "bytes": 1314,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMucGFycXVldA==",
+        "sha256": "37b47a53ffb1d43a31302e340382a6dff4fdb8ec88eb62ab884c1a806ab6de7a"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_18/plate_stats.parquet",
+      "record": {
+        "bytes": 949,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3BsYXRlX3N0YXRzLnBhcnF1ZXQ=",
+        "sha256": "940dcba7dd29bb1dbe12b26f929ed629c9bda90e1dd62f159830b0b6c94c7cc9"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTIvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm8uY3N2",
+        "sha256": "05875e80ccf3d0cbdd8bd581f0bdb643890e306b23477089f61dc7443770c348"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record": {
+        "bytes": 1315,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMucGFycXVldA==",
+        "sha256": "ad824c3e4804e2ec88f826bbd6620b35bb69dc2b9718b8dcfbff1bb1f009d210"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1_raw.parquet",
+      "record": {
+        "bytes": 1000,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAyX1QxX3Jhdy5wYXJxdWV0",
+        "sha256": "5524138d4e5003c788c3dc12b264c04966934a78c74986e1425683982e0c8238"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_05_28_B18A8A10R1_P1T1_annotated.parquet",
+      "record": {
+        "bytes": 1206,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDVfMjhfQjE4QThBMTBSMV9QMVQxX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "6814cb15a5338fad840a08df5d69c64e952da4b5f4f2218a1d90b2910e9a2742"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_15/2025-03-17_B15A1A2_P1T3_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1LzIwMjUtMDMtMTdfQjE1QTFBMl9QMVQzX3Jhdy5wYXJxdWV0",
+        "sha256": "bfdaa50fcd1a38fa5cd34a28ed878d82fc9a3aa022900c831c92083e01081c52"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_06_02_B18A8A10R1_P2T3_annotated.parquet",
+      "record": {
+        "bytes": 1207,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDZfMDJfQjE4QThBMTBSMV9QMlQzX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "c3f8203d91ee2c41a426b21291b0d71c5269616504023e243281866f223f70d0"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv",
+      "record": {
+        "bytes": 1177,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljc19nZnBfYWRqLmNzdg==",
+        "sha256": "73106626373dbe408ea5a1efdd29726cc5c5e5caf1aa1194b89e4ea7d028b92c"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "record": {
+        "bytes": 973,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXIucGFycXVldA==",
+        "sha256": "a210d3ed0ccc17959603c9f253c1cc1641dc77e560a6ce6d93a2457e042839ec"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "record": {
+        "bytes": 973,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXIucGFycXVldA==",
+        "sha256": "c0b0d2975ecc03018cc1e81d3fa9528e4b7cad1545b5c200e8df2a72b684f2a7"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTIvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2UuY3N2",
+        "sha256": "05875e80ccf3d0cbdd8bd581f0bdb643890e306b23477089f61dc7443770c348"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var.parquet",
+      "record": {
+        "bytes": 1031,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXIucGFycXVldA==",
+        "sha256": "d703d9c8b7f38f1fa7f7fa336c02bc84f1b881590451adfc48cf6e6ea4f95172"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_02_B19A8A10R1_P1T1_annotated.parquet",
+      "record": {
+        "bytes": 1207,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDJfQjE5QThBMTBSMV9QMVQxX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "8bf22a5b9a1990a4247d088fc4accca9a8166bbb138adc9df036432d979497d5"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_04_B19A8A10R1_P2T3_annotated.parquet",
+      "record": {
+        "bytes": 1207,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDRfQjE5QThBMTBSMV9QMlQzX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "67af69eb97c917eb664facaae8de2182e0ea7e4e93b56eaf163937a359938616"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDJfMDZfQmF0Y2hfOC9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL3ByZWRpY3Rpb25zLnBhcnF1ZXQ=",
+        "sha256": "fec3a08717c6671bf5f41130a4e4f2bb865f02cded719fc350f098a1c5122f0a"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet",
+      "record": {
+        "bytes": 1409,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDFfMjNfQmF0Y2hfNy9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL3ByZWRpY3Rpb25zLnBhcnF1ZXQ=",
+        "sha256": "bc02c175b6a0beb1dce556060dfe9591d06bedc4593b47795dbe6340d62f4afe"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTUvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm8uY3N2",
+        "sha256": "562872527e99758b7c688cc42f52515e7cba21e151ad409b269fe1017cef7043"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_05_B8A1R2_P4T2_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wNV9COEExUjJfUDRUMl9yYXcucGFycXVldA==",
+        "sha256": "4e31b72c5a5a36933b37d3608b05bac3ee834e0eed99917b4c7a1c056030db16"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv",
+      "record": {
+        "bytes": 1413,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTUvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2UuY3N2",
+        "sha256": "34838c796f90376692452824e82cac1ea2776f597094a4327121f137ea296451"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_02_B8A1R2_P3T2_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMl9COEExUjJfUDNUMl9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "071443bbedb146db866acdb09af8ae01213910273b06095e74694c60e888e402"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "record": {
+        "bytes": 972,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllci5wYXJxdWV0",
+        "sha256": "04d90f865f26ee4b08327b547361dbe5c91fe27af22c8b788d5d73e6b0d33024"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped.parquet",
+      "record": {
+        "bytes": 1041,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3Byb2ZpbGVzX3RjZHJvcHBlZC5wYXJxdWV0",
+        "sha256": "8ded0d5e8a5b337dd9f11e64218191d1b2e8dc3dba2f4863d19d636a63a8d02f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3_annotated.parquet",
+      "record": {
+        "bytes": 1203,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAxX1QzX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "4c85d34c87e9c4ae7ba857fe3fa8cb4d4bdf6ea9bfef4352560f6bdbe5d7c8eb"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_02_B8A1R2_P3T3_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMl9COEExUjJfUDNUM19yYXcucGFycXVldA==",
+        "sha256": "3bd9e17ed6fae4cfb6523f0c7a9a3fc0fc55c13a1f7e01df05a261655fddb913"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv",
+      "record": {
+        "bytes": 1388,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9tZXRyaWNzX2dmcF9hZGouY3N2",
+        "sha256": "45dbc53ac75279942faf2dc84c3491091bd7701aff10e59a2f3741accd99c78e"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P2T4_raw.parquet",
+      "record": {
+        "bytes": 995,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDJUNF9yYXcucGFycXVldA==",
+        "sha256": "494b5507f15034245bd0ebb640d1e1eb2ee62a8eaa641510aa908b9d820a31bc"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet",
+      "record": {
+        "bytes": 953,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdC5wYXJxdWV0",
+        "sha256": "7852afad8f0670524b41aedba252c48c13d946b01e915556636a71b46a4418e2"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_16/profiles_tcdropped_filtered.parquet",
+      "record": {
+        "bytes": 991,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZC5wYXJxdWV0",
+        "sha256": "8d6fadcb1efaa42f71e9493a18a3327c16ad084924d37d07b1372fc12a091218"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_01_31_B8A1R2_P1T2_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMV8zMV9COEExUjJfUDFUMl9yYXcucGFycXVldA==",
+        "sha256": "3eec59dd6e59249c9fb97010a3d2be02958d3a181807b448b2a0f3594320a3a6"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_01_B8A1R2_P2T3_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMV9COEExUjJfUDJUM19yYXcucGFycXVldA==",
+        "sha256": "c9633cc7597c9c6db57911ab20974e69d9addd7156c399f4593b5e9e91555753"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjhfQmF0Y2hfMTQvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9nZnBfYWRqX2ZpbHRlcmVkX2NlbGxzX3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "11114e935379e6e387ce204a059de326fd1c63764abd8f3799ed1e782845a65f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P1_T1_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAxX1QxX3Jhdy5wYXJxdWV0",
+        "sha256": "44654f99927f2ba452e072dd2c63a4f94995ceb43f4a56cbe110c1c173b2c781"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad.parquet",
+      "record": {
+        "bytes": 1005,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkLnBhcnF1ZXQ=",
+        "sha256": "25e11ff41d244da6aa4ddfa38fea3b02804635dc44fffb8056b3cbc3fc18bda4"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_01_B8A1R2_P2T4_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMV9COEExUjJfUDJUNF9yYXcucGFycXVldA==",
+        "sha256": "eba16c66e72c9d1694fc53bd59f1f4480be365a19cf91a51aac48bfe36d23f7e"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "record": {
+        "bytes": 973,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXIucGFycXVldA==",
+        "sha256": "17a2ae24f2cb47e524d02e62f8ae401fb104035c9a0c1cd83d42a858b914176e"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_02_B8A1R2_P3T4_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMl9COEExUjJfUDNUNF9yYXcucGFycXVldA==",
+        "sha256": "964fa4b593ed9b3718ca416b997c71c69ec911c03bbc8e549d2e30eee27f9280"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T1_annotated.parquet",
+      "record": {
+        "bytes": 1204,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAyX1QxX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "62547cf0e318b8278e2fa0e11b22b4cb46d0d9358ac12ef1afe25c684c9693e1"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped.parquet",
+      "record": {
+        "bytes": 1041,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3Byb2ZpbGVzX3RjZHJvcHBlZC5wYXJxdWV0",
+        "sha256": "edbcbf33b085546c4a09e84a8652be8a5b1e55be29bf1123f8f3ac18e0689d9d"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record": {
+        "bytes": 1315,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMucGFycXVldA==",
+        "sha256": "1a034e312632bda671a6db28245cc45a6635e31f9900ee55361b18d283a78606"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P2T3_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDJUM19yYXcucGFycXVldA==",
+        "sha256": "864d8cf7ca40ea9fa5ee3278287a6227ebb2b0410897ade1bd5c3f856282d85d"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_01_31_B8A1R2_P1T1_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMV8zMV9COEExUjJfUDFUMV9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "9e76d7ae81e91cb634fcf81e29656d94bd25b1f6620150874c0019ca213ba276"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_11/plate_stats.parquet",
+      "record": {
+        "bytes": 949,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3BsYXRlX3N0YXRzLnBhcnF1ZXQ=",
+        "sha256": "7a33ddcea795c91f5f5ec41639d2c856dd6bc4c6f395e488828c490c9f2a8289"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T3_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAxX1QzX3Jhdy5wYXJxdWV0",
+        "sha256": "0900bbd31532605c67fb9c8bc4c3df280ebdc5b1a121ff357a5dc05716ce585a"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet",
+      "record": {
+        "bytes": 951,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0LnBhcnF1ZXQ=",
+        "sha256": "f90e8787e38ea7616005261439f0e2b8dc67d412d99f372b54e4459ee4b1ff77"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet",
+      "record": {
+        "bytes": 1411,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTYvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9ucy5wYXJxdWV0",
+        "sha256": "133ff6b8fc0e614b68e8904070c9bf4dea6d3da26e409b8e5f0bbd685041aa5a"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjdfQmF0Y2hfMTMvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9ucy5wYXJxdWV0",
+        "sha256": "9fcf244ede4d1afcfef1a568510c7dac7eb6618e77c1d6e3298e0c34bf90d942"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_22_B7A1R1_P4T4_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8yMl9CN0ExUjFfUDRUNF9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "055ba1ef23916b719bbe4037e59f7164f7a2a63a813399e6807c46cdb1befd14"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P2_T3_annotated.parquet",
+      "record": {
+        "bytes": 1203,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAyX1QzX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "4146baf79ecc3181c9ab84cf41dd70e8aae995a229918b35704957974fd6146c"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "record": {
+        "bytes": 1154,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljcy5jc3Y=",
+        "sha256": "6912b13e6b3723a28f8609db564171a5064243b49f9ed5f458a1984febbb5611"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P1T3_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDFUM19hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "ae00ff0b7797474193dea2bb1d6da8d36a1a3247f7e4176d4e6710842810081c"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTUvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm9fZ2ZwX2Fkai5jc3Y=",
+        "sha256": "491a32e8f561f1c5d9d31808f2975d8e6fd90a2375875c638a0ae737f43c8486"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9nZnBfYWRqX2ZpbHRlcmVkX2NlbGxzX3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "386a364a886312936ec19a287ce127d37975e9ee83eb92fe6acf1920304e663f"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDJfMDZfQmF0Y2hfOC9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL2ZlYXRfaW1wb3J0YW5jZV9nZnBfYWRqLmNzdg==",
+        "sha256": "fec3a08717c6671bf5f41130a4e4f2bb865f02cded719fc350f098a1c5122f0a"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv",
+      "record": {
+        "bytes": 1179,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljc19nZnBfYWRqLmNzdg==",
+        "sha256": "8a1674ca2730c8279f0f3e3b6aa8accda63491192bf5db186ad4c28c0ccfaf36"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad.parquet",
+      "record": {
+        "bytes": 1006,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkLnBhcnF1ZXQ=",
+        "sha256": "f2c86987aa7b436bb48461c17b6dddb93b9749dd34de23ccbb0fd78a183c6774"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkLnBhcnF1ZXQ=",
+        "sha256": "d5cb942064801c52a83e17c14743be216defa8f27cc7f2eebe2dc27cb44d5929"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTEvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9ucy5wYXJxdWV0",
+        "sha256": "7f020ae204ed5184c8a04fa96223fed73f4e8a7033ac7bce0984c38d10b44760"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_19/profiles_tcdropped_filtered.parquet",
+      "record": {
+        "bytes": 992,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZC5wYXJxdWV0",
+        "sha256": "bc8a8ca5d66aa5a992f4f7cf336863d5c4902568c7d9a41d8462bd2f173786c2"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9uc19nZnBfYWRqLnBhcnF1ZXQ=",
+        "sha256": "b7fcd481606484b54ac78582893ed6d4a0df50ceeb0700dd74c29568dc44ce3c"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_15/2025-03-17_B15A1A2_P1T1_annotated.parquet",
+      "record": {
+        "bytes": 1203,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1LzIwMjUtMDMtMTdfQjE1QTFBMl9QMVQxX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "5cfd6f1263e5e8ad84e95b82685de36138c01f1b2472091bffa0f24bf45b1cb3"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record": {
+        "bytes": 1314,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMucGFycXVldA==",
+        "sha256": "70e40cf1e600f9c9d038d91df4e86e421cb21681b21ade224e7d2f7025712837"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_12/profiles.parquet",
+      "record": {
+        "bytes": 929,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "d59a516eaf14fe6ae89a48aae6c9b398d2a645248c580762cbe2d7d1f9b56c4c"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P1T1_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDFUMV9yYXcucGFycXVldA==",
+        "sha256": "f57e5dbd675a996f0eca824d12f9dc2a3fe079f6f22aefdc5d093d05f4eea225"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P1_T1_annotated.parquet",
+      "record": {
+        "bytes": 1204,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAxX1QxX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "671298cce64e01083d16782c78740686acffffcda3f4d4cc3f9baef121fe22de"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_05_B8A1R2_P4T3_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wNV9COEExUjJfUDRUM19hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "e5ec24b88708cc63f1dd8c15e3021db66d74df4b7c71044b3646f39896a97be9"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_11/profiles_tcdropped_filtered_var.parquet",
+      "record": {
+        "bytes": 1031,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXIucGFycXVldA==",
+        "sha256": "d067ddf5c87e9b357bfcda4c8d76c428ffdd30cd839ccd290888b25a4c5bbe07"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_02_06_Batch_8/profiles.parquet",
+      "record": {
+        "bytes": 2312,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcHJvZmlsZXMucGFycXVldA==",
+        "sha256": "36db8a5158570c6c896c21dbcdf3a461e1ac6d74bbd3b599ff53ff4985208ab1"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var.parquet",
+      "record": {
+        "bytes": 1029,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhci5wYXJxdWV0",
+        "sha256": "b7799ce9c08e239652db56b23d334edbb8d78266d03f8a218bac30bc9a09f1a8"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_05_28_B18A8A10R1_P1T3_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDVfMjhfQjE4QThBMTBSMV9QMVQzX3Jhdy5wYXJxdWV0",
+        "sha256": "4628eb79cc230f9f6addc4626afb443d17750c3ca3b239a61e2b988c47cc10cb"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2VfZ2ZwX2Fkai5jc3Y=",
+        "sha256": "b7fcd481606484b54ac78582893ed6d4a0df50ceeb0700dd74c29568dc44ce3c"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record": {
+        "bytes": 1316,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMucGFycXVldA==",
+        "sha256": "a7012d2952ebe3779fe28102f4e5c971ca32cf7ab8f3b9376ac98cd140b180cb"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_06_02_B18A8A10R1_P2T1_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDZfMDJfQjE4QThBMTBSMV9QMlQxX3Jhdy5wYXJxdWV0",
+        "sha256": "f17e842960ea0d723003738cbcec802161a3c63496f8772832d5e844aa4affd2"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet",
+      "record": {
+        "bytes": 951,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0LnBhcnF1ZXQ=",
+        "sha256": "1ade35c94c6daab67bf91756d460709c312c87be92f0a46e64ec25893aed4ccd"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_19_B7A1R1_P4T1_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xOV9CN0ExUjFfUDRUMV9yYXcucGFycXVldA==",
+        "sha256": "7b4711ca27e9ab6a4cb2d182c8d4a03ddbd5674b76966271549787d7d1934fe5"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P2_T3_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAyX1QzX3Jhdy5wYXJxdWV0",
+        "sha256": "045b8c8696d969603ce7c11511097c6e0d357890b65254357f380d57ab9438b1"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "record": {
+        "bytes": 973,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXIucGFycXVldA==",
+        "sha256": "8161e4e4653f406b2a08382b0cee74e42d93c8f60ad925fda6d1fe1de442edcc"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDJfMDZfQmF0Y2hfOC9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL3ByZWRpY3Rpb25zX2dmcF9hZGoucGFycXVldA==",
+        "sha256": "fec3a08717c6671bf5f41130a4e4f2bb865f02cded719fc350f098a1c5122f0a"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_01_31_B8A1R2_P1T4_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMV8zMV9COEExUjJfUDFUNF9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "3e13538a7ff823477df34791f5b405af8adc12545858cbf6b59a35a09c8d3fe8"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_16/plate_stats.parquet",
+      "record": {
+        "bytes": 948,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3BsYXRlX3N0YXRzLnBhcnF1ZXQ=",
+        "sha256": "e6d3d25ce587dc6238e9ee19e4bad03785cdaf716e7faf1f92fe151d95ebbe1b"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_19_B7A1R1_P3T3_annotated.parquet",
+      "record": {
+        "bytes": 1199,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xOV9CN0ExUjFfUDNUM19hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "0615b2b048b212d6a98708fedfe4771f014faf2648e1c793b164c9e220e92dfa"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv",
+      "record": {
+        "bytes": 1411,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTEvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm9fZ2ZwX2Fkai5jc3Y=",
+        "sha256": "2d1d5c519af5f5ac91350b1e7697f9e56d81e32ce3e30a4937bcdba1d061eeaf"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_02_B8A1R2_P4T1_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMl9COEExUjJfUDRUMV9yYXcucGFycXVldA==",
+        "sha256": "56ebd98dc0c229e3cd7ed9acd5176943e54b8e614110cb563c59d6c2cb4495d9"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_06_02_B18A8A10R1_P2T1_annotated.parquet",
+      "record": {
+        "bytes": 1207,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDZfMDJfQjE4QThBMTBSMV9QMlQxX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "674ecf9f623372f1d4989dc21e8304ce78acb2b8d44bd47edd859ef2e5ab078f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_05_B8A1R2_P4T2_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wNV9COEExUjJfUDRUMl9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "87ba9ed278ec61e0764ff0ccb4aab2e1690704065ad1cdd9d78c9c440c4e2a30"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_02_06_Batch_8/plate_stats.parquet",
+      "record": {
+        "bytes": 948,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcGxhdGVfc3RhdHMucGFycXVldA==",
+        "sha256": "eb59602906758a731bb480fcf4df2e31a38ddc8adc2c01e465271f3018af081d"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv",
+      "record": {
+        "bytes": 1391,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljc19nZnBfYWRqLmNzdg==",
+        "sha256": "14184d0a234ec0b8e1abaeb9a7540bc511547d62e6b6fe792d62db979750d147"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv",
+      "record": {
+        "bytes": 1413,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTkvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm9fZ2ZwX2Fkai5jc3Y=",
+        "sha256": "429100cff0cb983808a8234821d4255ee79e57755947d728ea25f337b345d863"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_05_28_B18A8A10R1_P1T3_annotated.parquet",
+      "record": {
+        "bytes": 1206,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDVfMjhfQjE4QThBMTBSMV9QMVQzX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "0b74fd9836043cdb9d17b326b0eec869b26a81a26e0b06274d1612069e318e7b"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_01_23_Batch_7/profiles.parquet",
+      "record": {
+        "bytes": 2312,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcHJvZmlsZXMucGFycXVldA==",
+        "sha256": "2e416ffd01380505315b42bf2f810a12402169f69afa887acf3d69eea2549d5a"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered_var.parquet",
+      "record": {
+        "bytes": 1030,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhci5wYXJxdWV0",
+        "sha256": "b7350129ce1a3207f2f474d993a82cbd20600f896872456872f11634630aed1c"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T4_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAyX1Q0X3Jhdy5wYXJxdWV0",
+        "sha256": "ba09f558eb1e303146c755ad0799ddf41e9d0136e1539a6c0e98443d50685f5d"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_12_09_Batch_12/2024-12-09_B12A1R2_annotated.parquet",
+      "record": {
+        "bytes": 1199,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyLzIwMjQtMTItMDlfQjEyQTFSMl9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "a5d0e4e6f702a1a0ac0cfc68a3a01b1de7ba197f44e64fb78b8d315fa295d19a"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_02_B19A8A10R1_P1T1_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDJfQjE5QThBMTBSMV9QMVQxX3Jhdy5wYXJxdWV0",
+        "sha256": "3cc5d34e060a4d241eeb2f045f50d335cfa651c938883380076c65f02d5d1586"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record": {
+        "bytes": 1315,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy5wYXJxdWV0",
+        "sha256": "de08ec6a6878227d3be313e5611786bb37a357133c01d44f06c80f5e454e9624"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTIvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2VfZ2ZwX2Fkai5jc3Y=",
+        "sha256": "98d8b499e3c51ab1a1b8fe8733d86587bd10b65d025fb4eb9732f2a34f8ca46c"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_19/plate_stats.parquet",
+      "record": {
+        "bytes": 947,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3BsYXRlX3N0YXRzLnBhcnF1ZXQ=",
+        "sha256": "1a4ef67ee6734b54c43d5c46d3833278a0198d253dcf692d376acc5ef9294ca2"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_15/profiles.parquet",
+      "record": {
+        "bytes": 1216,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "41cf5aeb25ab258fb3d881ac5b34ab4603283a346d3d57fda9c9aab106cfbee3"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_16/2025-03-18_B16A1A2_P1T3_annotated.parquet",
+      "record": {
+        "bytes": 1203,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2LzIwMjUtMDMtMThfQjE2QTFBMl9QMVQzX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "2cee1575b071cbbb17c36dedc57a22790779e3dde33353657acb96f7f40e3687"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet",
+      "record": {
+        "bytes": 1411,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTYvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9uc19nZnBfYWRqLnBhcnF1ZXQ=",
+        "sha256": "b9af671b2daf2ab24f2b6373f4353297bf3d8a08350f1a180e31cbbafadd7b35"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_19_B7A1R1_P3T2_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xOV9CN0ExUjFfUDNUMl9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "d94022eb1c91e44486cb3c689f0733c43d09c27ac5bb064fdbbbe8f1ce4cfb60"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_15/profiles_tcdropped_filtered.parquet",
+      "record": {
+        "bytes": 990,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZC5wYXJxdWV0",
+        "sha256": "1a81f65c953ca82ffcfe8b59e8beecaace2c89a38493ab5a759606f8e3a264b7"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjdfQmF0Y2hfMTMvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9uc19nZnBfYWRqLnBhcnF1ZXQ=",
+        "sha256": "1636af20eb51e99275869dd14c4a8dd074eb0b793cd1c3678a479f5a2311084f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P1T2_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDFUMl9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "e9104d6c0420b308e08ffaa839a874d7d375a1b03fd92466995a3b3721b4f535"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTIvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9uc19nZnBfYWRqLnBhcnF1ZXQ=",
+        "sha256": "98d8b499e3c51ab1a1b8fe8733d86587bd10b65d025fb4eb9732f2a34f8ca46c"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_01_B8A1R2_P2T4_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMV9COEExUjJfUDJUNF9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "d2d59f0bf5df94ebc9f3c66fdf3eb81d4d2706cf4f3fb7272665bb8a8626104b"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTkvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2UuY3N2",
+        "sha256": "694c729ed8ad07053be73aaea61917dfdc8e154f3484a1eabc8e6bf225ccffef"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv",
+      "record": {
+        "bytes": 1411,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTYvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2VfZ2ZwX2Fkai5jc3Y=",
+        "sha256": "133ff6b8fc0e614b68e8904070c9bf4dea6d3da26e409b8e5f0bbd685041aa5a"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTkvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm8uY3N2",
+        "sha256": "694c729ed8ad07053be73aaea61917dfdc8e154f3484a1eabc8e6bf225ccffef"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjdfQmF0Y2hfMTMvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2VfZ2ZwX2Fkai5jc3Y=",
+        "sha256": "9fcf244ede4d1afcfef1a568510c7dac7eb6618e77c1d6e3298e0c34bf90d942"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAxX1QxX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "6bda5b6cad83696e14baa416a301c64b7ab32f5057040444e521366f5ee4980f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P1T2_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDFUMl9yYXcucGFycXVldA==",
+        "sha256": "72ec97f1ff95b8407b862eb6e3bbb29ffb5f4013e1de678f74a945acb56c0893"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_06_02_B18A8A10R1_P2T2_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDZfMDJfQjE4QThBMTBSMV9QMlQyX3Jhdy5wYXJxdWV0",
+        "sha256": "690c001aec3240e36f03d95ea48ae3dcb43bf96a2f83fa3e57e110836d7cc720"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_16/2025-03-18_B16A1A2_P1T4_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2LzIwMjUtMDMtMThfQjE2QTFBMl9QMVQ0X3Jhdy5wYXJxdWV0",
+        "sha256": "076cc4bcd84ac7103d98fd70aacee5fd1929e8fd31f1602e3257256285ecc1c4"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet",
+      "record": {
+        "bytes": 952,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdC5wYXJxdWV0",
+        "sha256": "e422a2462dcaa0f87a6b1e84608c95e67ca8662b4ef2b808789bb7334c552814"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T3_annotated.parquet",
+      "record": {
+        "bytes": 1204,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAyX1QzX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "c8c0e4203c4b42ea2a9004b2a45cd338a6763bf781a6dce8bed700e4f40eb667"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P1_T4_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAxX1Q0X3Jhdy5wYXJxdWV0",
+        "sha256": "37e7e3dac25416f447112fa576ce98ab0623589baeb00085c47754cd69e252b7"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var.parquet",
+      "record": {
+        "bytes": 1030,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXIucGFycXVldA==",
+        "sha256": "ff60078e7d0034eb51f3e4cd890c39443446afdb02a03a620720199dfd441f8f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_03_B19A8A10R1_P1T3_annotated.parquet",
+      "record": {
+        "bytes": 1207,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDNfQjE5QThBMTBSMV9QMVQzX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "7d8dc0e1774f196e0c6708a2c5cf033cf97a72785f546ab3cc80d7bc1c0e8338"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_18/profiles_tcdropped.parquet",
+      "record": {
+        "bytes": 1043,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3Byb2ZpbGVzX3RjZHJvcHBlZC5wYXJxdWV0",
+        "sha256": "0172cc3050639bdad2c1cdad0059bc1111198c0e1e430928707e9425d35e75b6"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_18/profiles.parquet",
+      "record": {
+        "bytes": 1617,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "a90cdaa99435bfe3703d59784b087ed4ab860af9ce9fe01d82b727b8fef6c683"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered_var.parquet",
+      "record": {
+        "bytes": 1032,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXIucGFycXVldA==",
+        "sha256": "782bdda5041b01f0af754c580cf7dbcd0cb24b9c5036da4a296bcb237c0ab060"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P2_T1_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAyX1QxX3Jhdy5wYXJxdWV0",
+        "sha256": "2064e4911617fd81d806dec5d91ee0d3b5ba966cea8afdb7dbb22036b1ae2dfd"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_18/profiles_tcdropped_filtered.parquet",
+      "record": {
+        "bytes": 992,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZC5wYXJxdWV0",
+        "sha256": "9cc0127a355e52d85a4b7027d2705823c89525df3bf7960eacf8c8012f53c150"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_01_31_B8A1R2_P1T3_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMV8zMV9COEExUjJfUDFUM19yYXcucGFycXVldA==",
+        "sha256": "acff38186b37763c41f3bb2bb0b6aebc16a925d8c984f913cdf78bd7ca0924d9"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_01_B8A1R2_P2T2_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMV9COEExUjJfUDJUMl9yYXcucGFycXVldA==",
+        "sha256": "890ee4ae779c72ef4da07207bab3d282bc70f3e2bbaa129b22c8bfa5466363ac"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance_gfp_adj.csv",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDFfMjNfQmF0Y2hfNy9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL2ZlYXRfaW1wb3J0YW5jZV9nZnBfYWRqLmNzdg==",
+        "sha256": "c2038459f40d2af3d93b13e264a412218d050b4498040927a98c2b8981a4cfb8"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_02_B8A1R2_P3T2_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMl9COEExUjJfUDNUMl9yYXcucGFycXVldA==",
+        "sha256": "378d84e98a3224d512f6f286f8b985383a7ddcfb30348e52deda75495d4c991a"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_02_B8A1R2_P3T1_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMl9COEExUjJfUDNUMV9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "7725108c1a123a28580bcd48121b80437ef4ecf4a31f621278bb23f6d240f553"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "record": {
+        "bytes": 1155,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljcy5jc3Y=",
+        "sha256": "9815425d4bffa72efc9e0866f0ce7ff83dd65baf4d66bf6622deff2263aaa211"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjhfQmF0Y2hfMTQvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9ucy5wYXJxdWV0",
+        "sha256": "11114e935379e6e387ce204a059de326fd1c63764abd8f3799ed1e782845a65f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_16/2025-03-18_B16A1A2_P1T2_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2LzIwMjUtMDMtMThfQjE2QTFBMl9QMVQyX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "95597015c79c874754419d7d2958fe8c22d5fd9a21b14651f5cbdf7c412c8459"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_16/profiles.parquet",
+      "record": {
+        "bytes": 1216,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "b4f15ef5f80ddba672a1aa15c606fa9cd0c528811a2594c0698aa1a87a14b8d5"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_05_28_B18A8A10R1_P1T1_raw.parquet",
+      "record": {
+        "bytes": 1006,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDVfMjhfQjE4QThBMTBSMV9QMVQxX3Jhdy5wYXJxdWV0",
+        "sha256": "8b05915f0662b90590195c2a7f4768dc5b8c298cd4bfe9791df47649f555b21d"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P2T3_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDJUM19hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "50106774456ea96b2632c70c608fe8c43d81c3f4dcc42a3c69519049f369e2b1"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_05_28_B18A8A10R1_P1T2_annotated.parquet",
+      "record": {
+        "bytes": 1206,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDVfMjhfQjE4QThBMTBSMV9QMVQyX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "a3cb8af31feda2833a3576ad6a5df10969f167b2de96263b79f9a1a83c039489"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "record": {
+        "bytes": 972,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXIucGFycXVldA==",
+        "sha256": "a51e464c8a396001d5975cfc069fd147d869f9f48740aee539874bbae27382c9"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_01_31_B8A1R2_P2T1_annotated.parquet",
+      "record": {
+        "bytes": 1201,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMV8zMV9COEExUjJfUDJUMV9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "78db6e28b21889c1616f77d677d2c49a50b180ff901edcd2c20fe247e69434e0"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P2T2_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDJUMl9yYXcucGFycXVldA==",
+        "sha256": "91c1d29288171c7976270904820ac0db6d36dc5e851f915b1f142db7af1538a4"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_06_02_B18A8A10R1_P2T3_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDZfMDJfQjE4QThBMTBSMV9QMlQzX3Jhdy5wYXJxdWV0",
+        "sha256": "cccb51eecf418eb9766a71239944b7ac51aa5a7e7d2d3f281dc9e8b0eaabbe48"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_01_31_B8A1R2_P1T4_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMV8zMV9COEExUjJfUDFUNF9yYXcucGFycXVldA==",
+        "sha256": "409666fdd94e902f0ed25fd7dfdeb7ea180e9e5e458cc3d1fcd69e4798b07c89"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_03_B19A8A10R1_P1T2_annotated.parquet",
+      "record": {
+        "bytes": 1206,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDNfQjE5QThBMTBSMV9QMVQyX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "d715114385b12d5af4c543035273ae65d0cc9a318afd643862e113838e7dc2a9"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_16/2025-03-17_B16A1A2_P1T1_annotated.parquet",
+      "record": {
+        "bytes": 1203,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2LzIwMjUtMDMtMTdfQjE2QTFBMl9QMVQxX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "7c0424359dd622e7e97e1eefded25175e2d97281a488e41ebc05d69eb6b676d6"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad.parquet",
+      "record": {
+        "bytes": 1004,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWQucGFycXVldA==",
+        "sha256": "f4c7b0b052bb65c0f207e4ee45e934f970f60688fd479b2ad8635124cebdd005"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkLnBhcnF1ZXQ=",
+        "sha256": "e119fdec05be45c28a420f37e42fd8a97f36d322899e2c5f3b90e9185337eee7"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm8uY3N2",
+        "sha256": "b7fcd481606484b54ac78582893ed6d4a0df50ceeb0700dd74c29568dc44ce3c"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info_gfp_adj.csv",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjhfQmF0Y2hfMTQvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9jbGFzc2lmaWVyX2luZm9fZ2ZwX2Fkai5jc3Y=",
+        "sha256": "11114e935379e6e387ce204a059de326fd1c63764abd8f3799ed1e782845a65f"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "record": {
+        "bytes": 973,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXIucGFycXVldA==",
+        "sha256": "aa78d82c3d015e3fd661ac1d6a28b9fa8f437c1acf0fcc0db4416af82a88a410"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_03_B19A8A10R1_P2T1_annotated.parquet",
+      "record": {
+        "bytes": 1207,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDNfQjE5QThBMTBSMV9QMlQxX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "b063fc98568d67c36526500ebb170bd2119c86144fe9ec6f599d7c5dcff3451e"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkLnBhcnF1ZXQ=",
+        "sha256": "aed5b7f81453ea6cd990b3a224658f2cfd8c5fe68231780416d450a879012536"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_05_B8A1R2_P4T4_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wNV9COEExUjJfUDRUNF9yYXcucGFycXVldA==",
+        "sha256": "6ce09db3a5bbe8b8c3674deb5284e1b93db93644dd014feba00d8d8f274150cb"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/feat_importance.csv",
+      "record": {
+        "bytes": 1413,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDZfMTBfQmF0Y2hfMTgvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9mZWF0X2ltcG9ydGFuY2UuY3N2",
+        "sha256": "75ae64bbc5c73d50fca8f743b621e73d1f8d6cc7cc20426aebac0ac299f384e8"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P2_T2_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAyX1QyX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "9843526801bdd9121fc40d6099f5b7eafc5966ea165bbd114d732f5ca7bfd451"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_19/profiles_tcdropped.parquet",
+      "record": {
+        "bytes": 1043,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5L3Byb2ZpbGVzX3RjZHJvcHBlZC5wYXJxdWV0",
+        "sha256": "70f08f3e2a5b28d65ae97a8efc5a8badadd3fe4299dfb827111a9602065d12ab"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "record": {
+        "bytes": 1154,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljcy5jc3Y=",
+        "sha256": "dbfb8b72de07059bc26185d60e478af895542f1d195c824f221676d5474099db"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_02_B8A1R2_P3T4_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMl9COEExUjJfUDNUNF9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "41583a69612227ff606b97595c9aae76e31c19141fb5405c71b27cc9a9e82035"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_05_B8A1R2_P4T3_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wNV9COEExUjJfUDRUM19yYXcucGFycXVldA==",
+        "sha256": "55cd158fcf68a935543ceac9b65c8a38e512acc48360f64e797b61e10dc9b7cb"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "record": {
+        "bytes": 1155,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljcy5jc3Y=",
+        "sha256": "3a8a600d3cfbc284e0b09e5c68d26efef9c3855028d425bb167f63776ead0b0b"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDFfMjdfQmF0Y2hfMTMvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9nZnBfYWRqX2ZpbHRlcmVkX2NlbGxzX3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "1636af20eb51e99275869dd14c4a8dd074eb0b793cd1c3678a479f5a2311084f"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions_gfp_adj.parquet",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDFfMjNfQmF0Y2hfNy9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL3ByZWRpY3Rpb25zX2dmcF9hZGoucGFycXVldA==",
+        "sha256": "c2038459f40d2af3d93b13e264a412218d050b4498040927a98c2b8981a4cfb8"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P1_T4_annotated.parquet",
+      "record": {
+        "bytes": 1203,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAxX1Q0X2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "ef29147ba5701e7c4f3904fa0feceb6d8a8d5e31cb84af8eae3d7b227f44c66f"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_04_B19A8A10R1_P2T4_raw.parquet",
+      "record": {
+        "bytes": 1006,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDRfQjE5QThBMTBSMV9QMlQ0X3Jhdy5wYXJxdWV0",
+        "sha256": "3195375809a1fb8ec50ac66bba286cbe11337efc8afe85f088da599b6e86c341"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T1_raw.parquet",
+      "record": {
+        "bytes": 1000,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAxX1QxX3Jhdy5wYXJxdWV0",
+        "sha256": "96f7e7594a2e7d32670cef55142c98a577d3cc123a9932c3944247fae5006bb8"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTUvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9nZnBfYWRqX2ZpbHRlcmVkX2NlbGxzX3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "491a32e8f561f1c5d9d31808f2975d8e6fd90a2375875c638a0ae737f43c8486"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_15/2025-03-17_B15A1A2_P1T4_annotated.parquet",
+      "record": {
+        "bytes": 1204,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1LzIwMjUtMDMtMTdfQjE1QTFBMl9QMVQ0X2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "4ef32abb105f5f23044fc914bd5a298f50fd9e69f235159b012db82d7b7bef69"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_03_B19A8A10R1_P1T4_raw.parquet",
+      "record": {
+        "bytes": 1006,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDNfQjE5QThBMTBSMV9QMVQ0X3Jhdy5wYXJxdWV0",
+        "sha256": "6fa7fd9d7ae8853c73abdd886294212f5fa3aa6b983886356f455486c1dc41b2"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDFfMjNfQmF0Y2hfNy9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL2dmcF9hZGpfZmlsdGVyZWRfY2VsbHNfcHJvZmlsZXMucGFycXVldA==",
+        "sha256": "c2038459f40d2af3d93b13e264a412218d050b4498040927a98c2b8981a4cfb8"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "record": {
+        "bytes": 1155,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljcy5jc3Y=",
+        "sha256": "21123625a5c205481d76bdab95c320d8930cda6f7b1d391a2c82c92bbad29f53"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv",
+      "record": {
+        "bytes": 1391,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljc19nZnBfYWRqLmNzdg==",
+        "sha256": "9821ae955e2012c9f37b7f5908979202d455e7f72dc44487b1d5e4da8e8d5558"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T4_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAxX1Q0X2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "effacbda97ec1fb64cdfb962e021c90d40292947b09e3466e2701e66fcc53f37"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_16/profiles_tcdropped_filtered_var.parquet",
+      "record": {
+        "bytes": 1032,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXIucGFycXVldA==",
+        "sha256": "e3399c292ad56ba2999695820b71f64d2378f67bad65d0e140928f981a86f636"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet",
+      "record": {
+        "bytes": 953,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdC5wYXJxdWV0",
+        "sha256": "5a8d4bbadef423ed0cb59c98292947d09a976f5e89473fa9da38c0d9fd0f622e"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_05_28_B18A8A10R1_P1T2_raw.parquet",
+      "record": {
+        "bytes": 1007,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDVfMjhfQjE4QThBMTBSMV9QMVQyX3Jhdy5wYXJxdWV0",
+        "sha256": "4dfbd21a5c8ecb2066b60381aa6268c1c19286707b291e630e8187bec5174eb6"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjVfMDNfMTdfQmF0Y2hfMTUvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9ucy5wYXJxdWV0",
+        "sha256": "562872527e99758b7c688cc42f52515e7cba21e151ad409b269fe1017cef7043"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet",
+      "record": {
+        "bytes": 952,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdC5wYXJxdWV0",
+        "sha256": "eab53caa053c1222fb3232f6a0e6580be1221c7d4a018f1799474cc14f978355"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_02_B8A1R2_P4T1_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMl9COEExUjJfUDRUMV9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "10738dbdb600322f604dd71f1a461ca134d4b95b585efe094ad9092429cfb057"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv",
+      "record": {
+        "bytes": 1410,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDJfMDZfQmF0Y2hfOC9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL2NsYXNzaWZpZXJfaW5mby5jc3Y=",
+        "sha256": "e348ce73225a717b92aa7bb613b5514db5ae381df5bb1c283bac270eaa956544"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/classifier_info.csv",
+      "record": {
+        "bytes": 1409,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMDFfMjNfQmF0Y2hfNy9wcm9maWxlc190Y2Ryb3BwZWRfZmlsdGVyZWRfdmFyX21hZF9vdXRsaWVyX2ZlYXRzZWxlY3RfZmlsdGNlbGxzL2NsYXNzaWZpZXJfaW5mby5jc3Y=",
+        "sha256": "bc02c175b6a0beb1dce556060dfe9591d06bedc4593b47795dbe6340d62f4afe"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "record": {
+        "bytes": 1315,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy5wYXJxdWV0",
+        "sha256": "2edf093cfd4254b2af66bb75608a16cd6d33062909b8d408155eb4c460e389be"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P2_T2_raw.parquet",
+      "record": {
+        "bytes": 1001,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAyX1QyX3Jhdy5wYXJxdWV0",
+        "sha256": "3e2cef3bd87a4b304ac584dc5145abb567364568df73f3bd120ae765733ff2e3"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_28_Batch_14/2025_01_28_B14A7A8P2_T2_annotated.parquet",
+      "record": {
+        "bytes": 1204,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0LzIwMjVfMDFfMjhfQjE0QTdBOFAyX1QyX2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "08c14fe6c4ba848992a53dcbe75f26e402ad4c96fe3d244e8d8e26f64f9472b4"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/predictions.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTIvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9wcmVkaWN0aW9ucy5wYXJxdWV0",
+        "sha256": "05875e80ccf3d0cbdd8bd581f0bdb643890e306b23477089f61dc7443770c348"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_12_09_Batch_11/2024-12-09_B11A1R1_raw.parquet",
+      "record": {
+        "bytes": 991,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzEyXzA5X0JhdGNoXzExLzIwMjQtMTItMDlfQjExQTFSMV9yYXcucGFycXVldA==",
+        "sha256": "03be5447e39724ac93b9cffa9efd1afb5166a51f07f5bc3e8cc938006997e869"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet",
+      "record": {
+        "bytes": 952,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI4X0JhdGNoXzE0L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdC5wYXJxdWV0",
+        "sha256": "66ec83e51784f1f790db99782e438142fcc0c2df3b1d71171ba3d178e3f82564"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_19_B7A1R1_P3T2_raw.parquet",
+      "record": {
+        "bytes": 998,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xOV9CN0ExUjFfUDNUMl9yYXcucGFycXVldA==",
+        "sha256": "b360e699c19894229a52beef3d3d062cf13b109a6ce1e1175a2733c7f6762ccb"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P2T1_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDJUMV9yYXcucGFycXVldA==",
+        "sha256": "551d6d897bae2dbe3a705f7575167c17124a0baf5eed79186e4a6c2b341e9c3f"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics_gfp_adj.csv",
+      "record": {
+        "bytes": 1392,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI0XzEyXzA5X0JhdGNoXzEyL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljc19nZnBfYWRqLmNzdg==",
+        "sha256": "30ad5ce8e112862d5c72b92ca80c072d811300b7bb67e6c30312f5e284e0641e"
+      }
+    },
+    {
+      "output": "outputs/classification_results/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/gfp_adj_filtered_cells_profiles.parquet",
+      "record": {
+        "bytes": 1412,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9yZXN1bHRzLzIwMjRfMTJfMDlfQmF0Y2hfMTIvcHJvZmlsZXNfdGNkcm9wcGVkX2ZpbHRlcmVkX3Zhcl9tYWRfb3V0bGllcl9mZWF0c2VsZWN0X2ZpbHRjZWxscy9nZnBfYWRqX2ZpbHRlcmVkX2NlbGxzX3Byb2ZpbGVzLnBhcnF1ZXQ=",
+        "sha256": "98d8b499e3c51ab1a1b8fe8733d86587bd10b65d025fb4eb9732f2a34f8ca46c"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_01_27_Batch_13/2025_01_27_B13A7A8P1_T2_raw.parquet",
+      "record": {
+        "bytes": 1000,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzLzIwMjVfMDFfMjdfQjEzQTdBOFAxX1QyX3Jhdy5wYXJxdWV0",
+        "sha256": "5260fb3b48d92349d56543327002c03f2a0782a56e8aefb7f81c176f75168b37"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_18/2025_06_02_B18A8A10R1_P2T4_annotated.parquet",
+      "record": {
+        "bytes": 1207,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE4LzIwMjVfMDZfMDJfQjE4QThBMTBSMV9QMlQ0X2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "169a3d42188c5139613253d1cee2261d1e234195641d2ad67c062a6c2c0c0c87"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect.parquet",
+      "record": {
+        "bytes": 952,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAxXzI3X0JhdGNoXzEzL3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdC5wYXJxdWV0",
+        "sha256": "9a6457c2db8e62152a3245bf103ac509bc0ef63d391b7cb479d5bea7b483dc1a"
+      }
+    },
+    {
+      "output": "outputs/batch_profiles/2025_03_17_Batch_16/profiles_tcdropped.parquet",
+      "record": {
+        "bytes": 1042,
+        "path": "historical_snakemake_records/b3V0cHV0cy9iYXRjaF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3Byb2ZpbGVzX3RjZHJvcHBlZC5wYXJxdWV0",
+        "sha256": "83d0136cf862031820e91da5eb28bd4ff68cd81b18f8e1a7d3df07a2058f64fa"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_06_10_Batch_19/2025_06_04_B19A8A10R1_P2T4_annotated.parquet",
+      "record": {
+        "bytes": 1207,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzA2XzEwX0JhdGNoXzE5LzIwMjVfMDZfMDRfQjE5QThBMTBSMV9QMlQ0X2Fubm90YXRlZC5wYXJxdWV0",
+        "sha256": "78f78021cab3d8d3c535080a674a08f191c1db96e17af0e04b878de9567ba183"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_01_23_Batch_7/2024_01_17_B7A1R1_P2T2_annotated.parquet",
+      "record": {
+        "bytes": 1202,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAxXzIzX0JhdGNoXzcvMjAyNF8wMV8xN19CN0ExUjFfUDJUMl9hbm5vdGF0ZWQucGFycXVldA==",
+        "sha256": "8920d67d53b77ea19e4e44e0fd77cd1ce62b5458a30cc5fbc711c93a87271e9d"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2025_03_17_Batch_15/2025-03-17_B15A1A2_P1T4_raw.parquet",
+      "record": {
+        "bytes": 1000,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI1XzAzXzE3X0JhdGNoXzE1LzIwMjUtMDMtMTdfQjE1QTFBMl9QMVQ0X3Jhdy5wYXJxdWV0",
+        "sha256": "5b4f2a8d6bf7ffc65e85a20a79f4a83c291fc17cd0699141b518b01011b3cafd"
+      }
+    },
+    {
+      "output": "outputs/single_cell_profiles/2024_02_06_Batch_8/2024_02_02_B8A1R2_P3T1_raw.parquet",
+      "record": {
+        "bytes": 997,
+        "path": "historical_snakemake_records/b3V0cHV0cy9zaW5nbGVfY2VsbF9wcm9maWxlcy8yMDI0XzAyXzA2X0JhdGNoXzgvMjAyNF8wMl8wMl9COEExUjJfUDNUMV9yYXcucGFycXVldA==",
+        "sha256": "4607580624e0dc598e9f5ff5db4850e9496d62aa7760e7ec5ca81c89c87bf8f4"
+      }
+    },
+    {
+      "output": "outputs/classification_analyses/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "record": {
+        "bytes": 1154,
+        "path": "historical_snakemake_records/b3V0cHV0cy9jbGFzc2lmaWNhdGlvbl9hbmFseXNlcy8yMDI1XzAzXzE3X0JhdGNoXzE2L3Byb2ZpbGVzX3RjZHJvcHBlZF9maWx0ZXJlZF92YXJfbWFkX291dGxpZXJfZmVhdHNlbGVjdF9maWx0Y2VsbHMvbWV0cmljcy5jc3Y=",
+        "sha256": "ea994442a2d59ef7f0af7e83d7e7fd0ccd5af3d78035593ccb175489223aab4c"
+      }
+    }
+  ],
+  "original_launch_time_file_hashes_available": false,
+  "other_68_role_differences_unchanged": true,
+  "platemap_changes": [
+    {
+      "after": "disease_wt",
+      "before": "allele",
+      "column": "node_type",
+      "file": "2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "key": {
+        "well_position": "A06"
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "disease_wt",
+      "before": "allele",
+      "column": "node_type",
+      "file": "2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "key": {
+        "well_position": "B23"
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "disease_wt",
+      "before": "allele",
+      "column": "node_type",
+      "file": "2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "key": {
+        "well_position": "C06"
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "disease_wt",
+      "before": "allele",
+      "column": "node_type",
+      "file": "2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "key": {
+        "well_position": "N17"
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "disease_wt",
+      "before": "allele",
+      "column": "node_type",
+      "file": "2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+      "key": {
+        "well_position": "O05"
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "disease_wt",
+      "before": "allele",
+      "column": "node_type",
+      "file": "2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "key": {
+        "well_position": "A06"
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "disease_wt",
+      "before": "allele",
+      "column": "node_type",
+      "file": "2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "key": {
+        "well_position": "B23"
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "disease_wt",
+      "before": "allele",
+      "column": "node_type",
+      "file": "2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "key": {
+        "well_position": "C06"
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "disease_wt",
+      "before": "allele",
+      "column": "node_type",
+      "file": "2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "key": {
+        "well_position": "N17"
+      },
+      "operation": "change_cell"
+    },
+    {
+      "after": "disease_wt",
+      "before": "allele",
+      "column": "node_type",
+      "file": "2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+      "key": {
+        "well_position": "O05"
+      },
+      "operation": "change_cell"
+    }
+  ],
+  "scope": "Only ten B13/14 WT role corrections; no gene/allele identity or control-policy changes. Metadata-cache annotations only; no image measurements recomputed.",
+  "status": "local_metadata_refreshed_profiles_not_recomputed",
+  "uncommitted_runtime": [
+    {
+      "git_before": "/data/users/shenrunx/igvf/varchamp/2021_09_01_VarChAMP_imgs/",
+      "path": "1.image_preprocess_qc/inputs/cpg_imgs",
+      "working_symlink": "/work/oppy/datasets/cpg0020-varchamp/broad/images"
+    },
+    {
+      "committed_sha256": "3db05b7a1ae942703f3d5e0760ad2a2b3098dae5fca6f05114e89f0f9a83196b",
+      "committed_snapshot": {
+        "bytes": 2650,
+        "path": "runtime_committed/2.snakemake_pipeline/classification/RUN_CONTROL_GFP_CLASSIFICATION.sh",
+        "sha256": "3db05b7a1ae942703f3d5e0760ad2a2b3098dae5fca6f05114e89f0f9a83196b"
+      },
+      "path": "2.snakemake_pipeline/classification/RUN_CONTROL_GFP_CLASSIFICATION.sh",
+      "working_sha256": "1d4ec7cf5bec862937a613c98d29d52b479a1b447f046e50b0f1ef13f5a0fd92",
+      "working_snapshot": {
+        "bytes": 2889,
+        "path": "runtime_current/2.snakemake_pipeline/classification/RUN_CONTROL_GFP_CLASSIFICATION.sh",
+        "sha256": "1d4ec7cf5bec862937a613c98d29d52b479a1b447f046e50b0f1ef13f5a0fd92"
+      }
+    },
+    {
+      "committed_sha256": "65bdc11f31e04171702ae1f5bec85c382efef9790f6b1e5d760c90641488414d",
+      "committed_snapshot": {
+        "bytes": 63898,
+        "path": "runtime_committed/2.snakemake_pipeline/classification/classify_gfp_filter_func.py",
+        "sha256": "65bdc11f31e04171702ae1f5bec85c382efef9790f6b1e5d760c90641488414d"
+      },
+      "path": "2.snakemake_pipeline/classification/classify_gfp_filter_func.py",
+      "working_sha256": "8f349e32115c62f20095c4e261d814b5acc4ed2495e0f09a83f4c6d22d17fd65",
+      "working_snapshot": {
+        "bytes": 64017,
+        "path": "runtime_current/2.snakemake_pipeline/classification/classify_gfp_filter_func.py",
+        "sha256": "8f349e32115c62f20095c4e261d814b5acc4ed2495e0f09a83f4c6d22d17fd65"
+      }
+    },
+    {
+      "committed_sha256": "9180fc16cd9e67932cb34368f1e01422669da5d1874b5c02ff34f6559594e5bf",
+      "committed_snapshot": {
+        "bytes": 14133,
+        "path": "runtime_committed/2.snakemake_pipeline/classification/classify_helper_func.py",
+        "sha256": "9180fc16cd9e67932cb34368f1e01422669da5d1874b5c02ff34f6559594e5bf"
+      },
+      "path": "2.snakemake_pipeline/classification/classify_helper_func.py",
+      "working_sha256": "33782d8c65a5b642a1379661809d9384b2b8b3e8cb4fd99e3e31cbfe3b84edac",
+      "working_snapshot": {
+        "bytes": 9491,
+        "path": "runtime_current/2.snakemake_pipeline/classification/classify_helper_func.py",
+        "sha256": "33782d8c65a5b642a1379661809d9384b2b8b3e8cb4fd99e3e31cbfe3b84edac"
+      }
+    },
+    {
+      "committed_sha256": "0b8581b91d11198e174e7d7078dae74d16d5c22bda497c7d85491c838d5a13d2",
+      "committed_snapshot": {
+        "bytes": 13338,
+        "path": "runtime_committed/2.snakemake_pipeline/classification/classify_single_rep_per_plate.py",
+        "sha256": "0b8581b91d11198e174e7d7078dae74d16d5c22bda497c7d85491c838d5a13d2"
+      },
+      "path": "2.snakemake_pipeline/classification/classify_single_rep_per_plate.py",
+      "working_sha256": "d39a92cd3f635ff77094023826e1213e7d2957c48a1675815da2811f7dacecc2",
+      "working_snapshot": {
+        "bytes": 13457,
+        "path": "runtime_current/2.snakemake_pipeline/classification/classify_single_rep_per_plate.py",
+        "sha256": "d39a92cd3f635ff77094023826e1213e7d2957c48a1675815da2811f7dacecc2"
+      }
+    },
+    {
+      "committed_sha256": "7c91fc8b82bcdc20a4abbba44f45872088a70f9a61afac6ace0e4f0fe8d23002",
+      "committed_snapshot": {
+        "bytes": 903,
+        "path": "runtime_committed/2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17.json",
+        "sha256": "7c91fc8b82bcdc20a4abbba44f45872088a70f9a61afac6ace0e4f0fe8d23002"
+      },
+      "path": "2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17.json",
+      "working_sha256": "ebc005fd66d26c3408d9be8db1214199045375d8a6efcdd1490037eaaba66b56",
+      "working_snapshot": {
+        "bytes": 1190,
+        "path": "runtime_current/2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17.json",
+        "sha256": "ebc005fd66d26c3408d9be8db1214199045375d8a6efcdd1490037eaaba66b56"
+      }
+    },
+    {
+      "committed_sha256": "825f4a5f79598565b17c50ad0c6f3625b68267cfbb3e346a523560e6790ad814",
+      "committed_snapshot": {
+        "bytes": 916,
+        "path": "runtime_committed/2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17_mc.json",
+        "sha256": "825f4a5f79598565b17c50ad0c6f3625b68267cfbb3e346a523560e6790ad814"
+      },
+      "path": "2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17_mc.json",
+      "working_sha256": "98770541c039e69c8fcc8403256a449ff37fff11a2a8428ed233fceb4d75f30d",
+      "working_snapshot": {
+        "bytes": 1203,
+        "path": "runtime_current/2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17_mc.json",
+        "sha256": "98770541c039e69c8fcc8403256a449ff37fff11a2a8428ed233fceb4d75f30d"
+      }
+    },
+    {
+      "committed_sha256": "6c43c43763448f87c6a015ad11f66ad5a2fde3e210144fcae536b128c3eee5e8",
+      "committed_snapshot": {
+        "bytes": 756,
+        "path": "runtime_committed/2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_18.json",
+        "sha256": "6c43c43763448f87c6a015ad11f66ad5a2fde3e210144fcae536b128c3eee5e8"
+      },
+      "path": "2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_18.json",
+      "working_sha256": "f2f19c65c7c4c5c04b8b37e40106ea8c985724da0733cc2f105303990ad981c1",
+      "working_snapshot": {
+        "bytes": 1043,
+        "path": "runtime_current/2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_18.json",
+        "sha256": "f2f19c65c7c4c5c04b8b37e40106ea8c985724da0733cc2f105303990ad981c1"
+      }
+    },
+    {
+      "committed_sha256": "d3349b5321a026aa9a5cf0890cbe1ee034350f355a11cc590bb122fbbcd1d17e",
+      "committed_snapshot": {
+        "bytes": 756,
+        "path": "runtime_committed/2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_19.json",
+        "sha256": "d3349b5321a026aa9a5cf0890cbe1ee034350f355a11cc590bb122fbbcd1d17e"
+      },
+      "path": "2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_19.json",
+      "working_sha256": "1827a0c97bf18339889608cb5a07410729600ddb1a53379048b4821ff973f023",
+      "working_snapshot": {
+        "bytes": 1043,
+        "path": "runtime_current/2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_19.json",
+        "sha256": "1827a0c97bf18339889608cb5a07410729600ddb1a53379048b4821ff973f023"
+      }
+    },
+    {
+      "git_before": "/data/users/shenrunx/igvf/varchamp/2021_09_01_VarChAMP/8.updated_snakemake_pipeline/inputs/single_cell_profiles/",
+      "path": "2.snakemake_pipeline/inputs/single_cell_profiles",
+      "working_symlink": "/work/oppy/datasets/cpg0020-varchamp/broad/workspace/backend"
+    },
+    {
+      "committed_sha256": "af831b2df30dcfa4c772b9ca0c1d0a016c412e8ab3da36f55c6c479cd6691420",
+      "committed_snapshot": {
+        "bytes": 4408,
+        "path": "runtime_committed/2.snakemake_pipeline/preprocess/annotate.py",
+        "sha256": "af831b2df30dcfa4c772b9ca0c1d0a016c412e8ab3da36f55c6c479cd6691420"
+      },
+      "path": "2.snakemake_pipeline/preprocess/annotate.py",
+      "working_sha256": "ccb254a38192285a06f1634f0c095be75408d4c2681339f70e3f1610c0048a93",
+      "working_snapshot": {
+        "bytes": 4308,
+        "path": "runtime_current/2.snakemake_pipeline/preprocess/annotate.py",
+        "sha256": "ccb254a38192285a06f1634f0c095be75408d4c2681339f70e3f1610c0048a93"
+      }
+    },
+    {
+      "committed_sha256": "46a4f0d9c56df292b3f194087da9c4c453f1ec2aa38ef70ad67c07440ea29fb8",
+      "committed_snapshot": {
+        "bytes": 3014,
+        "path": "runtime_committed/2.snakemake_pipeline/preprocess/clean.py",
+        "sha256": "46a4f0d9c56df292b3f194087da9c4c453f1ec2aa38ef70ad67c07440ea29fb8"
+      },
+      "path": "2.snakemake_pipeline/preprocess/clean.py",
+      "working_sha256": "be44267624d3afa1211f68b03b317dfa0aef95349c6f3344d57929e8872f7812",
+      "working_snapshot": {
+        "bytes": 2952,
+        "path": "runtime_current/2.snakemake_pipeline/preprocess/clean.py",
+        "sha256": "be44267624d3afa1211f68b03b317dfa0aef95349c6f3344d57929e8872f7812"
+      }
+    },
+    {
+      "committed_sha256": "f72a4bc58da4bb2fe9cb2201a7f65f61e0f92df03f01b2e443a5f4c2e92eb7ce",
+      "committed_snapshot": {
+        "bytes": 3400,
+        "path": "runtime_committed/2.snakemake_pipeline/preprocess/filter.py",
+        "sha256": "f72a4bc58da4bb2fe9cb2201a7f65f61e0f92df03f01b2e443a5f4c2e92eb7ce"
+      },
+      "path": "2.snakemake_pipeline/preprocess/filter.py",
+      "working_sha256": "702c2fba38832cc543f8d7a36acd2f19aab06eea5ab8ebeb5102c7b9effe96e4",
+      "working_snapshot": {
+        "bytes": 3380,
+        "path": "runtime_current/2.snakemake_pipeline/preprocess/filter.py",
+        "sha256": "702c2fba38832cc543f8d7a36acd2f19aab06eea5ab8ebeb5102c7b9effe96e4"
+      }
+    },
+    {
+      "committed_sha256": "bc61880c0f32f279c4899d50b4d4f07a59f88f08de025b4cb1c544d1806364c4",
+      "committed_snapshot": {
+        "bytes": 9016,
+        "path": "runtime_committed/2.snakemake_pipeline/preprocess/normalize.py",
+        "sha256": "bc61880c0f32f279c4899d50b4d4f07a59f88f08de025b4cb1c544d1806364c4"
+      },
+      "path": "2.snakemake_pipeline/preprocess/normalize.py",
+      "working_sha256": "9235ffd71809adc1ea1adf9d9e1cee8aef1277e7e5a95810bf7805b9c2747a89",
+      "working_snapshot": {
+        "bytes": 8954,
+        "path": "runtime_current/2.snakemake_pipeline/preprocess/normalize.py",
+        "sha256": "9235ffd71809adc1ea1adf9d9e1cee8aef1277e7e5a95810bf7805b9c2747a89"
+      }
+    },
+    {
+      "committed_sha256": "169121591d2ae4e8228110ff8e88c8e87f566c1ed2de489ac16abe695de38cb7",
+      "committed_snapshot": {
+        "bytes": 2507,
+        "path": "runtime_committed/2.snakemake_pipeline/preprocess/to_parquet.py",
+        "sha256": "169121591d2ae4e8228110ff8e88c8e87f566c1ed2de489ac16abe695de38cb7"
+      },
+      "path": "2.snakemake_pipeline/preprocess/to_parquet.py",
+      "working_sha256": "ca8c03bfd087d56e3fceb370b46f6aaa891ea8ee1345813ca6b8d97a6ff222ff",
+      "working_snapshot": {
+        "bytes": 2985,
+        "path": "runtime_current/2.snakemake_pipeline/preprocess/to_parquet.py",
+        "sha256": "ca8c03bfd087d56e3fceb370b46f6aaa891ea8ee1345813ca6b8d97a6ff222ff"
+      }
+    },
+    {
+      "committed_sha256": "657008c9f89de1186545dd2bfb5dd662904940575d6fcce9f562fc3a5b0f56cb",
+      "committed_snapshot": {
+        "bytes": 1556,
+        "path": "runtime_committed/2.snakemake_pipeline/rules/common.smk",
+        "sha256": "657008c9f89de1186545dd2bfb5dd662904940575d6fcce9f562fc3a5b0f56cb"
+      },
+      "path": "2.snakemake_pipeline/rules/common.smk",
+      "working_sha256": "251bf6c0549b489f5276697bb559ee1eff1a15d2deac98aae48796529ed7efd7",
+      "working_snapshot": {
+        "bytes": 2177,
+        "path": "runtime_current/2.snakemake_pipeline/rules/common.smk",
+        "sha256": "251bf6c0549b489f5276697bb559ee1eff1a15d2deac98aae48796529ed7efd7"
+      }
+    },
+    {
+      "committed_sha256": "7a8db436e06ae00376c51ed1e560cf1f8b62dd19317c9bf74ce0439e78433f60",
+      "committed_snapshot": {
+        "bytes": 6565,
+        "path": "runtime_committed/2.snakemake_pipeline/run_snakemake_pipeline.sh",
+        "sha256": "7a8db436e06ae00376c51ed1e560cf1f8b62dd19317c9bf74ce0439e78433f60"
+      },
+      "path": "2.snakemake_pipeline/run_snakemake_pipeline.sh",
+      "working_sha256": "3abfc52d8381dc65e644085f69d38b676e84861654e33b1ea0c0015f8f574be1",
+      "working_snapshot": {
+        "bytes": 6688,
+        "path": "runtime_current/2.snakemake_pipeline/run_snakemake_pipeline.sh",
+        "sha256": "3abfc52d8381dc65e644085f69d38b676e84861654e33b1ea0c0015f8f574be1"
+      }
+    }
+  ]
+}
