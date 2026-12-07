@@ -1,6 +1,7 @@
 import sys
 import os
 import itertools
+import json
 import numpy as np
 import pandas as pd
 import cupy as cp
@@ -123,6 +124,33 @@ def get_classifier_features(dframe: pd.DataFrame, feat_type: str):
 
     dframe = pd.concat([dframe[meta_col], dframe[feat_col]], axis=1)
     return dframe
+
+
+def baseline_fold_issue(train, test, target="Label"):
+    """The existing training support policy, plus requiring both held-out classes."""
+    for frame, label in [(train, "training"), (test, "test")]:
+        if not frame[target].isin([0, 1]).all():
+            raise ValueError("Nonbinary classifier labels")
+        if any(not frame[target].eq(value).any() for value in [0, 1]):
+            return f"missing_{label}_class"
+    ratio = train[target].eq(0).sum() / train[target].eq(1).sum()
+    if ratio > 100 or ratio < 0.01:
+        return "extreme_training_imbalance"
+    return None
+
+
+def record_baseline_fold(result, log, feature, comparison, control):
+    """Record every attempted strict-mode fold, including expected support exclusions."""
+    fold, values = next(iter(result.items()))
+    issue = values[3] if len(values) == 4 else None
+    if issue is None and (values[1] is None or values[2] is None):
+        raise RuntimeError("Supported fold returned no classifier or predictions")
+    log.write("BASELINE_FOLD " + json.dumps({
+        "Metadata_Feature_Type": feature, "comparison": comparison, "fold": str(fold),
+        "Metadata_Control": control, "status": "unsupported" if issue else "completed",
+        "reason": issue, "Classifier_ID": None if issue else str(values[1].Classifier_ID.iloc[0]),
+    }) + "\n")
+    return issue is None
 
 
 """

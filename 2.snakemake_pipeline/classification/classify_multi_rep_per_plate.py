@@ -10,7 +10,7 @@ from functools import partial
 warnings.filterwarnings("ignore")
 sys.path.append("..")
 from utils import find_feat_cols, find_meta_cols, remove_nan_infs_columns
-from .classify_helper_func import get_classifier_features, classifier
+from .classify_helper_func import get_classifier_features, classifier, baseline_fold_issue, record_baseline_fold
 
 """
     Set up classification workflow with plate_layout of multiple replicates (multi_rep) per plate
@@ -115,6 +115,9 @@ def control_group_runner_fewer_rep(
                 def classify_by_well_pair_helper(df_sampled: pd.DataFrame, well_pair: tuple, log_file=err_logger):
                     """Helper func to run classifiers in parallel"""
                     df_train, df_test = stratify_by_well_pair_ctrl(df_sampled, well_pair)
+                    issue = baseline_fold_issue(df_train, df_test) if strict else None
+                    if issue:
+                        return {f"trn_{well_pair[0]}_{well_pair[1]}": [None, None, None, issue]}
                     feat_importances, classifier_info, predictions = classifier(
                         df_train, df_test, log_file
                     )
@@ -125,6 +128,8 @@ def control_group_runner_fewer_rep(
                 result = thread_map(classify_by_well_pair_bound, sampled_pairs)
                 pred_list = []
                 for res in result:
+                    if strict and not record_baseline_fold(res, err_logger, feat_type, f"{key}_{key_two}", True):
+                        continue
                     if list(res.values())[-1] is not None:
                         feat_list.append(list(res.values())[0][0])
                         group_list.append(key)
@@ -139,6 +144,8 @@ def control_group_runner_fewer_rep(
                         pair_list.append(list(res.keys())[0])
                         info_list.append([None] * 10)
 
+                if strict and not pred_list:
+                    continue
                 cell_preds = pd.concat(pred_list, axis=0)
                 cell_preds["Metadata_Feature_Type"] = feat_type
                 cell_preds["Metadata_Control"] = True
@@ -258,6 +265,9 @@ def experimental_runner_plate_rep(
                 def classify_by_well_pair_exp_helper(df_sampled: pd.DataFrame, well_pair_list: list, log_file=err_logger):
                     """Helper func to run classifiers in parallel for var-ref alleles"""
                     df_train, df_test = stratify_by_well_pair_exp(df_sampled, well_pair_list)
+                    issue = baseline_fold_issue(df_train, df_test) if strict else None
+                    if issue:
+                        return {f"test_{well_pair_list[0][0]}_{well_pair_list[0][1]}": [None, None, None, issue]}
                     feat_importances, classifier_info, predictions = classifier(
                         df_train, df_test, log_file
                     )
@@ -270,6 +280,8 @@ def experimental_runner_plate_rep(
                 
                 pred_list = []
                 for res in result:
+                    if strict and not record_baseline_fold(res, err_logger, feat_type, f"{key}_{subkey}", False):
+                        continue
                     if list(res.values())[-1] is not None:
                         feat_list.append(list(res.values())[0][0])
                         group_list.append(key)
@@ -284,6 +296,8 @@ def experimental_runner_plate_rep(
                         pair_list.append(f"{key}_{subkey}")
                         info_list.append([None] * 10)
 
+                if strict and not pred_list:
+                    continue
                 cell_preds = pd.concat(pred_list, axis=0)
                 cell_preds["Metadata_Feature_Type"] = feat_type
                 cell_preds["Metadata_Control"] = False

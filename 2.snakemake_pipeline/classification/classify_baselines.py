@@ -96,9 +96,25 @@ def run_baselines(input_path, input_path_orig, output_dir, plate_layout, cc_thre
                     raise ValueError(f"No baseline comparisons for {feature}")
                 importance.append(feats)
                 infos.append(info)
+    with (output_dir / "classify_baselines.log").open() as log:
+        folds = pd.DataFrame([json.loads(line.removeprefix("BASELINE_FOLD "))
+                              for line in log if line.startswith("BASELINE_FOLD ")])
+    folds.to_csv(output_dir / "fold_eligibility.csv", index=False)
+    groups = folds.groupby(["comparison", "fold", "Metadata_Control"])
+    if (not groups.Metadata_Feature_Type.agg(set).map(lambda x: x == set(BASELINE_FEATURES)).all()
+            or not groups.size().eq(len(BASELINE_FEATURES)).all()
+            or not groups.status.nunique().eq(1).all()
+            or not groups.reason.nunique(dropna=False).eq(1).all()):
+        raise ValueError("Baseline feature sets attempted different folds or support exclusions")
     pd.concat(importance, ignore_index=True).to_csv(output_dir / "feat_importance_baselines.csv", index=False)
     pd.concat(infos, ignore_index=True).drop_duplicates().to_csv(info_path, index=False)
     metrics = calculate_class_metrics(str(info_path), str(pred_path), str(output_dir / "metrics_baselines.csv")).to_pandas()
+    if metrics.empty or not np.isfinite(metrics.AUROC).all():
+        raise ValueError("Empty or nonfinite baseline metrics")
+    completed = folds.loc[folds.status.eq("completed")]
+    keys = ["Classifier_ID", "Metadata_Feature_Type", "Metadata_Control"]
+    if len(completed) != len(metrics) or set(map(tuple, completed[keys].values)) != set(map(tuple, metrics[keys].values)):
+        raise ValueError("Metrics do not cover every completed baseline fold")
     support = metrics.groupby(["Classifier_ID", "Metadata_Control"]).Metadata_Feature_Type.agg(set)
     if not support.map(lambda features: features == set(BASELINE_FEATURES)).all():
         raise ValueError("Baseline feature sets produced different classifier coverage")
@@ -110,6 +126,8 @@ def run_baselines(input_path, input_path_orig, output_dir, plate_layout, cc_thre
         "batch": batch, "plate_layout": plate_layout, "cc_threshold": cc_threshold,
         "input_cells": n_input, "eligible_cells": len(cells), "rescued_columns": rescued,
         "features": BASELINE_FEATURES, "metric_rows": len(metrics),
+        "unsupported_fold_rows": int(folds.status.eq("unsupported").sum()),
+        "eligibility": "Both train and test classes required; existing training imbalance bounds 0.01 to 100 retained; see fold_eligibility.csv",
         "count_definition": "Post-QC cells per imaging site, broadcast per cell; zero-cell sites absent",
         "folds": "Existing held-out plates (single_rep) or held-out wells (multi_rep)",
         "summary": "Unweighted mean of classifier AUROCs within batch/allele pair/control status; no hit calls",

@@ -9,7 +9,7 @@ from itertools import combinations
 warnings.filterwarnings("ignore")
 sys.path.append("..")
 from utils import find_feat_cols, find_meta_cols, remove_nan_infs_columns
-from .classify_helper_func import get_classifier_features, classifier
+from .classify_helper_func import get_classifier_features, classifier, baseline_fold_issue, record_baseline_fold
 
 """
     Utils functions for setting up trn/test sets for classifier training and testing
@@ -128,6 +128,9 @@ def experimental_runner(
                 ## Define the func. for thread_map the plate on the same df_sampled
                 def classify_by_plate_helper(plate):
                     df_train, df_test = stratify_by_plate(df_sampled, plate)
+                    issue = baseline_fold_issue(df_train, df_test) if strict else None
+                    if issue:
+                        return {plate: [None, None, None, issue]}
                     feat_importances, classifier_info, predictions = classifier(
                         df_train, df_test, log_file
                     )
@@ -136,6 +139,8 @@ def experimental_runner(
                     result = thread_map(classify_by_plate_helper, plate_list)
                     pred_list = []
                     for res in result:
+                        if strict and not record_baseline_fold(res, log_file, feat_type, f"{key}_{subkey}_{ref_var[0]}_{ref_var[1]}", False):
+                            continue
                         if list(res.values())[-1] is not None:
                             feat_list.append(list(res.values())[0][0])
                             group_list.append(key)
@@ -150,6 +155,8 @@ def experimental_runner(
                             pair_list.append(f"{key}_{subkey}")
                             info_list.append([None] * 10)
 
+                    if strict and not pred_list:
+                        continue
                     cell_preds = pd.concat(pred_list, axis=0)
                     cell_preds["Metadata_Feature_Type"] = feat_type
                     cell_preds["Metadata_Control"] = False
@@ -251,6 +258,9 @@ def control_group_runner(
 
                     def classify_by_plate_helper(plate):
                         df_train, df_test = stratify_by_plate(df_sampled, plate)
+                        issue = baseline_fold_issue(df_train, df_test) if strict else None
+                        if issue:
+                            return {plate: [None, None, None, issue]}
                         feat_importances, classifier_info, predictions = classifier(
                             df_train, df_test, log_file
                         )
@@ -260,6 +270,8 @@ def control_group_runner(
 
                     pred_list = []
                     for res in result:
+                        if strict and not record_baseline_fold(res, log_file, feat_type, f"{key}_{key_two}_{idx1}_{idx2}", True):
+                            continue
                         if list(res.values())[-1] is not None:
                             feat_list.append(list(res.values())[0][0])
                             group_list.append(key)
@@ -274,6 +286,8 @@ def control_group_runner(
                             pair_list.append(f"{idx1}_{idx2}")
                             info_list.append([None] * 10)
 
+                    if strict and not pred_list:
+                        continue
                     cell_preds = pd.concat(pred_list, axis=0)
                     cell_preds["Metadata_Feature_Type"] = feat_type
                     cell_preds["Metadata_Control"] = True

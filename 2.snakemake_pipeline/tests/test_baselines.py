@@ -146,6 +146,46 @@ class BaselineTests(unittest.TestCase):
                 run_baselines(self.final, self.full, destination, "multi_rep" if is_multi else "single_rep")
             self.assertFalse((destination / self.final.parent.name / "baseline_summary.json").exists())
 
+    def test_support_policy_requires_both_classes_and_preserves_imbalance_bounds(self):
+        both = pd.DataFrame({"Label": [0, 1]})
+        self.assertIsNone(helper.baseline_fold_issue(both, both))
+        self.assertEqual(helper.baseline_fold_issue(both.iloc[:1], both), "missing_training_class")
+        self.assertEqual(helper.baseline_fold_issue(both, both.iloc[:1]), "missing_test_class")
+        self.assertIsNone(helper.baseline_fold_issue(pd.DataFrame({"Label": [0] * 100 + [1]}), both))
+        self.assertEqual(helper.baseline_fold_issue(pd.DataFrame({"Label": [0] * 101 + [1]}), both), "extreme_training_imbalance")
+        with self.assertRaisesRegex(ValueError, "Nonbinary"):
+            helper.baseline_fold_issue(pd.DataFrame({"Label": [2, 1]}), both)
+
+    def test_expected_unsupported_folds_are_reported_in_both_layouts(self):
+        for multi in [False, True]:
+            frame = fixture(multi)
+            if multi:
+                frame = frame.loc[frame.Metadata_Plate.eq("P1")].copy()
+            extra = frame.loc[frame.Metadata_symbol.eq("G")].copy()
+            extra["Metadata_symbol"] = "H"
+            extra["Metadata_gene_allele"] = extra.Metadata_gene_allele.str.replace("G", "H", regex=False)
+            for column in ["Metadata_Well", "Metadata_well_position"]:
+                extra[column] = "H" + extra[column]
+            extra["Metadata_ImageNumber"] += 1000
+            if multi:
+                wt = pd.concat([extra.loc[extra.Metadata_node_type.eq("disease_wt")]] * 101, ignore_index=True)
+                wt["Metadata_ObjectNumber"] = np.arange(len(wt))
+                extra = pd.concat([wt, extra.loc[extra.Metadata_node_type.eq("allele")]], ignore_index=True)
+                reason = "extreme_training_imbalance"
+            else:
+                extra = extra.loc[extra.Metadata_node_type.ne("allele") | extra.Metadata_Plate.eq("P1")]
+                reason = "missing_training_class"
+            self.save(pd.concat([frame, extra], ignore_index=True))
+            root = self.root / f"unsupported-{multi}"
+            with patch.object(helper, "get_available_gpu", return_value=None):
+                metrics = run_baselines(self.final, self.full, root, "multi_rep" if multi else "single_rep")
+            folds = pd.read_csv(root / self.final.parent.name / "fold_eligibility.csv")
+            unsupported = folds.loc[folds.status.eq("unsupported")]
+            self.assertEqual(set(unsupported.reason), {reason})
+            self.assertEqual(set(unsupported.Metadata_Feature_Type), set(helper.BASELINE_FEATURES))
+            self.assertEqual(len(folds.loc[folds.status.eq("completed")]), len(metrics))
+            self.assertFalse(metrics.loc[~metrics.Metadata_Control].allele_0.str.startswith("H_").any())
+
     def test_shuffle_uses_shuffled_labels(self):
         frame = fixture().loc[lambda x: x.Metadata_symbol.eq("G")].copy()
         frame["Label"] = frame.Metadata_node_type.eq("disease_wt").astype(int)
