@@ -1,0 +1,121 @@
+{
+  "base_main_commit": "47809d8309d8932f93e4353c78ba2e5f9d09a40b",
+  "checksum_file_sha256": "8b87047e6828180a2c2b78201b60ea28b4b009010468da43afe8cb0ef57c5bb1",
+  "coverage": {
+    "all_report_rows_map_to_metadata_in_reported_batch_pair_after_documented_aliases": true,
+    "batch20_21_result_rows_in_global_all_report": 0,
+    "early_metadata_alleles": 1345,
+    "early_metadata_alleles_absent_from_unified_preexisting": 372,
+    "early_metadata_alleles_present_in_unified": 973,
+    "historical_reports_or_unified_table_modified": false,
+    "report_rows": {
+      "all_csv": 1327,
+      "batch20_21_separate": 214,
+      "historical_imported_imaging": 794,
+      "one_perc_csv": 846
+    },
+    "unified_measured_gfp_adjusted_variants_retained": 736,
+    "unified_measured_imaging_variants_retained": 756,
+    "universal_membership_requirement_satisfied": false
+  },
+  "coverage_sha256": "3a2c8e79e47809f049d68bc4f6edf56ebf5466256393a907dc12efe2e0c1676e",
+  "final_review_sha256": "c15f45d5c32393632b7b12a85c8b80a6d0ce40e57687ad3c570aa289fe8b126e",
+  "future_logging": "After separately authorized publication or failure, preserve prior events and append a new receipt/provenance commit recording exact payload/manifest approval, conditional-write results, resulting versions/ETags and independent readback. Do not amend historical evidence.",
+  "handoff_branch": "metadata/cpg-maintainer-handoff-20261207",
+  "handoff_readme": "https://github.com/broadinstitute/2025_varchamp_snakemake/blob/7dbf449bf9929cdc2259ab780f63d15bf66c761b/CPG_METADATA_UPDATE/README.md",
+  "limits": [
+    "The payload carries the previous explicit MVK QC exclusion; no-new-loss is relative to already-reviewed source metadata, not all historical CPG labels.",
+    "GBA case normalization changes genotype grouping; current queued results use frozen pre-handoff source/profile labels and do not establish new-group scientific results.",
+    "USP10 and other construct-specific legacy discrepancies require independent sequence evidence before reassignment.",
+    "B20/B21 legacy both_batches flags can include single-batch evidence; no hit calls repaired here.",
+    "Original analysis worktree, frozen running inputs, raw images/measurements and historical outputs were not modified by this handoff.",
+    "Existing full-release audit/profile-path and downstream regeneration requirements remain separate."
+  ],
+  "main_change_scope": "This provenance record only. No metadata payload, branch-only instructions, executable code or analysis PRs merged onto main.",
+  "manifest_sha256": "379a264288c109979652033b4456ec3cf43b8ad1ed21f8a54f9660fb7540769c",
+  "metadata_summary": {
+    "current_source_allele_role_well_entries_preserved": 4726,
+    "gba_case_collision_groups": 14,
+    "mapped_rows": 7274,
+    "new_gba_case_edits": 134,
+    "old_eight_batch_source_files_byte_identical": true,
+    "owner_retained_policy_differences_preserved": 68,
+    "previously_reviewed_retained_cell_edits_carried_forward": 86,
+    "unassigned_source_records_quarantined_with_full_recovery": 4,
+    "usp10_finalized_labels_unchanged_but_physical_identity_unresolved": true
+  },
+  "objects": {
+    "barcode_maps": 12,
+    "platemaps": 22,
+    "proposed_replacements": 23,
+    "sealed_files": 120,
+    "total": 34,
+    "unchanged_do_not_write": 11
+  },
+  "payload_commit": "84ddcd2f222e34a64e860128ef37b25dd5c81f93",
+  "publication": {
+    "matching_authorized_dry_run_performed": false,
+    "new_manifest_approved": false,
+    "new_s3_writes_attempted": 0,
+    "prior_write_attempt": "Earlier administrator PutObject returned AccessDenied; not retried. Earlier approval superseded.",
+    "publication_complete": false,
+    "requirements": "New exact-manifest owner/maintainer approval, fresh logged dry-run and remote-state verification, conditional writes, independent all-34-object readback."
+  },
+  "readme_and_final_review_commit": "7dbf449bf9929cdc2259ab780f63d15bf66c761b",
+  "readme_sha256": "c86e167bba3338ed6cfa10f9ad426f1e8a09d99068ed891f86ad4a941dc9397a",
+  "recorded_utc": "2026-12-07T14:42:04.092611+00:00",
+  "schema_version": 1,
+  "scope": [
+    7,
+    8,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21
+  ],
+  "source_commits": {
+    "/tmp/varchamp-b20-b21-audit": "253755110d92b2a83302f1eb726377a1520e32f6",
+    "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake": "aafd05468ca8045f8845a05bbe93d3e92d610ccc"
+  },
+  "status": "git_handoff_delivered_not_approved_or_published_to_cpg",
+  "validation": {
+    "all_standard_reruns_complete_at_snapshot": false,
+    "baseline_batches_completed_and_verified": [
+      7,
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19
+    ],
+    "earlier_isolated_batch13_batch14_exit_codes": [
+      0,
+      0
+    ],
+    "independent_final_review": "No findings; checksum P2 resolved",
+    "run_artifacts_independently_hash_checked": 100,
+    "run_verification_snapshot_utc": "2026-12-07T14:21:55.400858+00:00",
+    "scientific_numerical_or_hit_call_equivalence_claimed": false,
+    "semantic_validator_errors": 0,
+    "standard_rerun_batches_completed_and_verified_at_snapshot": [
+      8,
+      12
+    ],
+    "unchanged_inherited_warnings": {
+      "excluded_well_retains_type": 650,
+      "missing_symbol_on_EGFP_TC": 34
+    },
+    "unit_and_real_payload_tests_passed": 5
+  },
+  "verified_remote_delivery_head": "7dbf449bf9929cdc2259ab780f63d15bf66c761b"
+}
