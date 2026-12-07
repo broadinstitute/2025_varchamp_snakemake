@@ -265,6 +265,7 @@ Action: **replace after approval**. Rows: 323 → 323.
 
 - Remove retired columns: `orf_id_wt`, `nt_change_cdna`, `aa_change`, `ccsb_mutation_id`.
 - `node_type`: `allele` → `PC` at `I09`, `I10`, `J09`, `J10`.
+- `imaging_plate_R2`: `B16A1A2P1_R2` → `B16A1A2P1_R1` in all 323 rows; filenames, barcode links and identities unchanged.
 
 ## B16: `barcode_platemap.csv`
 
@@ -286,6 +287,7 @@ Action: **replace after approval**. Rows: 323 → 323.
 
 - Remove retired columns: `orf_id_wt`, `nt_change_cdna`, `aa_change`, `ccsb_mutation_id`.
 - `node_type`: `allele` → `PC` at `I09`, `I10`, `J09`, `J10`.
+- `imaging_plate_R2`: `B16A1A2P1_R2` → `B16A1A2P1_R1` in all 323 rows; filenames, barcode links and identities unchanged.
 
 ## B18: `barcode_platemap.csv`
 

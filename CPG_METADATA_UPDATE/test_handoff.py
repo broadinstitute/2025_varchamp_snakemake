@@ -32,6 +32,19 @@ class HandoffTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             clean(raw.replace(b'PIGN_GREGOR_Y2H_P03', b'unknown_plate'), 20)
 
+    def test_b16_auxiliary_alias_only_and_idempotent(self):
+        raw = b'plate_map_name\twell_position\tsymbol\tgene_allele\tnode_type\timaging_plate_R2\nP\tA01\tG\tG\tdisease_wt\tB16A1A2P1_R2\n'
+        for batch in (15, 16):
+            output, removed, changes, quarantine = clean(raw, batch)
+            self.assertEqual(output, raw.replace(b'B16A1A2P1_R2', b'B16A1A2P1_R1'))
+            self.assertEqual(removed, [])
+            self.assertEqual(quarantine, [])
+            self.assertEqual([c['column'] for c in changes], ['imaging_plate_R2'])
+            self.assertEqual(clean(output, batch)[0], output)
+            with self.assertRaises(ValueError):
+                clean(raw.replace(b'B16A1A2P1_R2', b'unknown'), batch)
+        self.assertEqual(clean(raw, 18)[0], raw)
+
     def test_sealed_real_payload(self):
         root = Path(__file__).resolve().parents[1]
         manifest_path = root / 'CPG_METADATA_UPDATE/manifest.json'
@@ -64,13 +77,19 @@ class HandoffTests(unittest.TestCase):
                 diff = obj['remote_diff']
                 for field in ['removed_columns', 'added_columns', 'changed_retained_cells', 'removed_rows', 'added_rows']:
                     self.assertEqual(diff[field], [])
-            if obj['batch'] < 18:
+            if obj['batch'] in (15, 16) and obj['path'].endswith('.txt'):
+                self.assertEqual(data, source.replace(b'B16A1A2P1_R2', b'B16A1A2P1_R1'))
+                self.assertEqual(len(obj['source_cell_changes']), 323)
+            elif obj['batch'] < 18:
                 self.assertEqual(data, source, 'Previously reviewed metadata/policy must not change')
         self.assertEqual(row_count, 7274)
         self.assertEqual(len(barcode_ids), len(set(barcode_ids)))
         self.assertEqual(sum(x['action'] == 'replace_after_maintainer_approval' for x in objects), 23)
         self.assertEqual(sum(len(x['unassigned_source_rows']) for x in objects), 4)
-        self.assertEqual(sum(len(x['source_cell_changes']) for x in objects), 134)
+        changes = [c for obj in objects for c in obj['source_cell_changes']]
+        self.assertEqual(sum(c['column'] == 'gene_allele' for c in changes), 134)
+        self.assertEqual(sum(c['column'] == 'imaging_plate_R2' for c in changes), 646)
+        self.assertEqual(len(changes), 780)
 
     def test_reference_errors_and_duplicates_fail(self):
         raw = b'plate_map_name\twell_position\tsymbol\tgene_allele\tnode_type\nP\tA01\tG\tG\tallele\n'

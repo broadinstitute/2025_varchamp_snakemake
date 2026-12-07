@@ -41,7 +41,7 @@ def audit(root, source, unified_repo, feature_source):
             records.append({**row, 'batch': obj['batch'], 'bio_batch': GROUP[obj['batch']], 'file': obj['path']})
         for row in before:
             source_records.append({**row, 'batch': obj['batch'], 'bio_batch': GROUP[obj['batch']]})
-        aliases += [{'batch': obj['batch'], 'file': obj['path'], **change} for change in obj['source_cell_changes']]
+        aliases += [{'batch': obj['batch'], 'file': obj['path'], **change} for change in obj['source_cell_changes'] if change['column'] == 'gene_allele']
     metadata, before = pd.DataFrame(records), pd.DataFrame(source_records)
     variants = metadata.loc[metadata.node_type.eq('allele') & metadata.gene_allele.ne('')].copy()
     before_variants = before.loc[before.node_type.eq('allele') & before.gene_allele.ne('')].copy()

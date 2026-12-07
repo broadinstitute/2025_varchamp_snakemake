@@ -57,9 +57,14 @@ def clean(data, number):
         new = {k: row[k] for k in keep}
         if number in (18, 19) and row['symbol'] == 'GBA':
             new['gene_allele'] = canonical_case(row['gene_allele'])
+        if number in (15, 16):
+            if new['imaging_plate_R2'] not in {'B16A1A2P1_R2', 'B16A1A2P1_R1'}:
+                raise ValueError('Unexpected B16 paired-plate identifier')
+            new['imaging_plate_R2'] = 'B16A1A2P1_R1'
         for k in keep:
             if row[k] != new[k]:
-                changes.append({'well': row['well_position'], 'column': k, 'before': row[k], 'after': new[k], 'reason': 'GBA amino-acid token case only'})
+                reason = 'GBA amino-acid token case only' if k == 'gene_allele' else 'Align auxiliary B16 identifier with its filename and barcode map'
+                changes.append({'well': row['well_position'], 'column': k, 'before': row[k], 'after': new[k], 'reason': reason})
         output.append(new)
     if unassigned and sorted((r['dest_plate'], r['dest_well']) for r in unassigned) != [('PIGN_GREGOR_Y2H_P02', 'F06'), ('PIGN_GREGOR_Y2H_P03', 'F06')]:
         raise ValueError('Unexpected placeholder count')

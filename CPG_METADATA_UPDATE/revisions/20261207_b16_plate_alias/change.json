@@ -1,0 +1,63 @@
+{
+  "coverage_evidence_unchanged": true,
+  "created_utc": "2026-12-07T17:13:25.094965+00:00",
+  "main_metadata_changes": [
+    {
+      "after_sha256": "c207e0f578ff74ed3e865964d648c283024001d465e331479a1073ad23b65623",
+      "before_sha256": "f9dd96a2a7f77f60ec9cda4f507ced5eaf725f27205b760598962a27550f07c6",
+      "cells": 323,
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt"
+    },
+    {
+      "after_sha256": "c70b5a87f48a6c8c9a7f1230c331cfa1ff5d8de8578a880142a06663ff0013d3",
+      "before_sha256": "f71fdb9cf6cab27ffc2dc5747344e5380bf1a7923e3f8774350768468d446039",
+      "cells": 323,
+      "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt"
+    },
+    {
+      "after_sha256": "bcd0a3bc1d601bb2f32b64625cf9de3e0fa55d6d53758ba3fc1dd414ad146fb4",
+      "before_sha256": "466a2fe21892bc23870876305a95493e90e61c1149b7894503317e9975a25491",
+      "cells": 646,
+      "path": "2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv"
+    },
+    {
+      "after_sha256": "c207e0f578ff74ed3e865964d648c283024001d465e331479a1073ad23b65623",
+      "before_sha256": "f9dd96a2a7f77f60ec9cda4f507ced5eaf725f27205b760598962a27550f07c6",
+      "cells": 323,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt"
+    },
+    {
+      "after_sha256": "c70b5a87f48a6c8c9a7f1230c331cfa1ff5d8de8578a880142a06663ff0013d3",
+      "before_sha256": "f71fdb9cf6cab27ffc2dc5747344e5380bf1a7923e3f8774350768468d446039",
+      "cells": 323,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt"
+    }
+  ],
+  "main_metadata_commit": "0ef5f5c83ea81f06ac935acfe37555f6fa50a190",
+  "main_scope": "Alias-only correction in canonical maps, corrected-map exports, combined metadata, and the exporter; regression tests. No other handoff changes or analysis PRs merged.",
+  "manifest_sha256": "f58a543dde69bb87928d614fc22ff2b7643705bf340d9ef41e2151a43556a505",
+  "original_sources_and_running_inputs_modified": false,
+  "payload_changes": [
+    {
+      "after_sha256": "0a6edea4ce75bfb1546fde20e159218bbda823878bede9c88756dfddd4f4dae2",
+      "before_sha256": "9a8cdf45dd800e64d9c34c8b756c4314727deaffdd6bffd27b355b64dd7d837a",
+      "cells": 323,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt"
+    },
+    {
+      "after_sha256": "e77921c493dc973df380aca833763f398284ee4052d4edde3d51869a79aadbe4",
+      "before_sha256": "f29b2c34d126f76a125cf1820834abea2970563adde55ec74742955ec09093e9",
+      "cells": 323,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt"
+    }
+  ],
+  "previous_delivery_head": "718fa8ca458b91287331764709f3447e7ad1159f",
+  "previous_manifest_sha256": "379a264288c109979652033b4456ec3cf43b8ad1ed21f8a54f9660fb7540769c",
+  "previous_payload_commit": "84ddcd2f222e34a64e860128ef37b25dd5c81f93",
+  "prior_seal_verification": "Use the original payload commit for the archived checksum list. Current CHECKSUMS.sha256 seals this revision; archived source/remote snapshots and original scientific reviews remain historical.",
+  "profile_or_result_regeneration_performed": false,
+  "publication_approved": false,
+  "remote_state_refreshed": false,
+  "s3_operations_performed": false,
+  "scope": "Only imaging_plate_R2: B16A1A2P1_R2 -> B16A1A2P1_R1 in B15/B16. No filename, barcode, well, identity or role changes."
+}

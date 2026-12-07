@@ -1,0 +1,51 @@
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.113s
+
+OK
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.043s
+
+OK
+{
+  "early_variants": 1345,
+  "early_missing_unified": 372,
+  "variant_well_rows_preserved": 4726,
+  "reports": {
+    "one_perc_csv": {
+      "rows": 846,
+      "missing_after_documented_aliases": [],
+      "missing_in_reported_batch_pair_after_aliases": []
+    },
+    "all_csv": {
+      "rows": 1327,
+      "missing_after_documented_aliases": [],
+      "missing_in_reported_batch_pair_after_aliases": []
+    },
+    "historical_794": {
+      "rows": 794,
+      "missing_after_documented_aliases": [],
+      "missing_in_reported_batch_pair_after_aliases": []
+    },
+    "batch20_21_separate": {
+      "rows": 214,
+      "missing_after_documented_aliases": [],
+      "missing_in_reported_batch_pair_after_aliases": []
+    }
+  },
+  "unified_measured_coverage": {
+    "img_pheno_score": {
+      "count": 756,
+      "missing_from_early_metadata": []
+    },
+    "img_misloc_score": {
+      "count": 736,
+      "missing_from_early_metadata": []
+    }
+  },
+  "batch20_21_missing_in_all": 211
+}
+PASS: all five regenerated cohort-audit files byte-identical to prior evidence, including exactly 134 gene aliases.
+PASS: exactly seven previously sealed files intentionally revised; remaining 113 sealed files unchanged.
+PASS: 34 objects remain 23 proposed replacements and 11 unchanged; no S3 operations performed.
