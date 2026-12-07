@@ -1,6 +1,6 @@
 {
   "base_main_commit": "47809d8309d8932f93e4353c78ba2e5f9d09a40b",
-  "checksum_file_sha256": "8b87047e6828180a2c2b78201b60ea28b4b009010468da43afe8cb0ef57c5bb1",
+  "checksum_file_sha256": "5b6ebd3b9177f2166d7419ae65db9c6558ddbf612bf1bc6511498f72c6b7446a",
   "coverage": {
     "all_report_rows_map_to_metadata_in_reported_batch_pair_after_documented_aliases": true,
     "batch20_21_result_rows_in_global_all_report": 0,
@@ -19,40 +19,43 @@
     "universal_membership_requirement_satisfied": false
   },
   "coverage_sha256": "3a2c8e79e47809f049d68bc4f6edf56ebf5466256393a907dc12efe2e0c1676e",
-  "final_review_sha256": "c15f45d5c32393632b7b12a85c8b80a6d0ce40e57687ad3c570aa289fe8b126e",
+  "final_review_sha256": "a55659314938d516816dd079995999a31b57d748e07e21a39d8f878417170719",
   "future_logging": "After separately authorized publication or failure, preserve prior events and append a new receipt/provenance commit recording exact payload/manifest approval, conditional-write results, resulting versions/ETags and independent readback. Do not amend historical evidence.",
   "handoff_branch": "metadata/cpg-maintainer-handoff-20261207",
-  "handoff_readme": "https://github.com/broadinstitute/2025_varchamp_snakemake/blob/7dbf449bf9929cdc2259ab780f63d15bf66c761b/CPG_METADATA_UPDATE/README.md",
+  "handoff_readme": "https://github.com/broadinstitute/2025_varchamp_snakemake/blob/83fb814a4dd5b340354cd4b5c8fa6e82215c7c8e/CPG_METADATA_UPDATE/README.md",
   "limits": [
     "The payload carries the previous explicit MVK QC exclusion; no-new-loss is relative to already-reviewed source metadata, not all historical CPG labels.",
     "GBA case normalization changes genotype grouping; current queued results use frozen pre-handoff source/profile labels and do not establish new-group scientific results.",
     "USP10 and other construct-specific legacy discrepancies require independent sequence evidence before reassignment.",
     "B20/B21 legacy both_batches flags can include single-batch evidence; no hit calls repaired here.",
     "Original analysis worktree, frozen running inputs, raw images/measurements and historical outputs were not modified by this handoff.",
-    "Existing full-release audit/profile-path and downstream regeneration requirements remain separate."
+    "Existing full-release audit/profile-path and downstream regeneration requirements remain separate.",
+    "This alias-only revision does not resolve other inherited formatting or biological-identity questions. Historical profiles/results retain their original annotations."
   ],
-  "main_change_scope": "This provenance record only. No metadata payload, branch-only instructions, executable code or analysis PRs merged onto main.",
-  "manifest_sha256": "379a264288c109979652033b4456ec3cf43b8ad1ed21f8a54f9660fb7540769c",
+  "main_change_scope": "Initially provenance-only. The B16 alias revision also corrects only imaging_plate_R2 in five main metadata tables (canonical maps, corrected exports and combined metadata), updates the exporter and adds regression tests. The full handoff cleanup and analysis PRs remain unmerged.",
+  "manifest_sha256": "f58a543dde69bb87928d614fc22ff2b7643705bf340d9ef41e2151a43556a505",
   "metadata_summary": {
     "current_source_allele_role_well_entries_preserved": 4726,
     "gba_case_collision_groups": 14,
     "mapped_rows": 7274,
     "new_gba_case_edits": 134,
-    "old_eight_batch_source_files_byte_identical": true,
+    "old_eight_batch_source_files_byte_identical": false,
     "owner_retained_policy_differences_preserved": 68,
     "previously_reviewed_retained_cell_edits_carried_forward": 86,
     "unassigned_source_records_quarantined_with_full_recovery": 4,
-    "usp10_finalized_labels_unchanged_but_physical_identity_unresolved": true
+    "usp10_finalized_labels_unchanged_but_physical_identity_unresolved": true,
+    "auxiliary_b16_plate_id_cells_corrected": 646,
+    "early_batch_non_alias_bytes_unchanged": true
   },
   "objects": {
     "barcode_maps": 12,
     "platemaps": 22,
     "proposed_replacements": 23,
-    "sealed_files": 120,
+    "sealed_files": 124,
     "total": 34,
     "unchanged_do_not_write": 11
   },
-  "payload_commit": "84ddcd2f222e34a64e860128ef37b25dd5c81f93",
+  "payload_commit": "51d58e2114c4679e21103c5b10169268868755b6",
   "publication": {
     "matching_authorized_dry_run_performed": false,
     "new_manifest_approved": false,
@@ -61,9 +64,9 @@
     "publication_complete": false,
     "requirements": "New exact-manifest owner/maintainer approval, fresh logged dry-run and remote-state verification, conditional writes, independent all-34-object readback."
   },
-  "readme_and_final_review_commit": "7dbf449bf9929cdc2259ab780f63d15bf66c761b",
-  "readme_sha256": "c86e167bba3338ed6cfa10f9ad426f1e8a09d99068ed891f86ad4a941dc9397a",
-  "recorded_utc": "2026-12-07T14:42:04.092611+00:00",
+  "readme_and_final_review_commit": "83fb814a4dd5b340354cd4b5c8fa6e82215c7c8e",
+  "readme_sha256": "655d27d96db88f44ee655eeeea8a1caae44a23f36199865a39225f64eb74806a",
+  "recorded_utc": "2026-12-07T17:23:37.596029+00:00",
   "schema_version": 1,
   "scope": [
     7,
@@ -102,7 +105,7 @@
       0,
       0
     ],
-    "independent_final_review": "No findings; checksum P2 resolved",
+    "independent_final_review": "No findings; initial P3 audit-file count corrected and seal rechecked (124 files, 34 objects).",
     "run_artifacts_independently_hash_checked": 100,
     "run_verification_snapshot_utc": "2026-12-07T14:21:55.400858+00:00",
     "scientific_numerical_or_hit_call_equivalence_claimed": false,
@@ -115,9 +118,72 @@
       "excluded_well_retains_type": 650,
       "missing_symbol_on_EGFP_TC": 34
     },
-    "unit_and_real_payload_tests_passed": 5
+    "unit_and_real_payload_tests_passed": 6,
+    "main_alias_regression_tests_passed": 2,
+    "regenerated_cohort_audit_files_byte_identical": 5
   },
-  "verified_remote_delivery_head": "7dbf449bf9929cdc2259ab780f63d15bf66c761b",
+  "verified_remote_delivery_head": "83fb814a4dd5b340354cd4b5c8fa6e82215c7c8e",
+  "metadata_revisions": [
+    {
+      "name": "20261207_b16_plate_alias",
+      "recorded_utc": "2026-12-07T17:23:37.596029+00:00",
+      "previous_main_record_commit": "33501c0f8774afc940a4b834040b61ac7d1b1ce5",
+      "previous_payload_commit": "84ddcd2f222e34a64e860128ef37b25dd5c81f93",
+      "previous_manifest_sha256": "379a264288c109979652033b4456ec3cf43b8ad1ed21f8a54f9660fb7540769c",
+      "previous_checksum_file_sha256": "8b87047e6828180a2c2b78201b60ea28b4b009010468da43afe8cb0ef57c5bb1",
+      "previous_delivery_head": "718fa8ca458b91287331764709f3447e7ad1159f",
+      "payload_commit": "51d58e2114c4679e21103c5b10169268868755b6",
+      "delivery_commit": "83fb814a4dd5b340354cd4b5c8fa6e82215c7c8e",
+      "main_metadata_commit": "0ef5f5c83ea81f06ac935acfe37555f6fa50a190",
+      "change": "Only imaging_plate_R2 B16A1A2P1_R2 -> B16A1A2P1_R1; no filenames, barcodes, wells, identities or roles changed.",
+      "handoff_cells_changed": 646,
+      "handoff_files_changed": 2,
+      "main_cells_changed_including_repeated_exports": 1938,
+      "main_metadata_changes": [
+        {
+          "after_sha256": "c207e0f578ff74ed3e865964d648c283024001d465e331479a1073ad23b65623",
+          "before_sha256": "f9dd96a2a7f77f60ec9cda4f507ced5eaf725f27205b760598962a27550f07c6",
+          "cells": 323,
+          "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt"
+        },
+        {
+          "after_sha256": "c70b5a87f48a6c8c9a7f1230c331cfa1ff5d8de8578a880142a06663ff0013d3",
+          "before_sha256": "f71fdb9cf6cab27ffc2dc5747344e5380bf1a7923e3f8774350768468d446039",
+          "cells": 323,
+          "path": "0.allele_data_qc/outputs/corrected_platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt"
+        },
+        {
+          "after_sha256": "bcd0a3bc1d601bb2f32b64625cf9de3e0fa55d6d53758ba3fc1dd414ad146fb4",
+          "before_sha256": "466a2fe21892bc23870876305a95493e90e61c1149b7894503317e9975a25491",
+          "cells": 646,
+          "path": "2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv"
+        },
+        {
+          "after_sha256": "c207e0f578ff74ed3e865964d648c283024001d465e331479a1073ad23b65623",
+          "before_sha256": "f9dd96a2a7f77f60ec9cda4f507ced5eaf725f27205b760598962a27550f07c6",
+          "cells": 323,
+          "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt"
+        },
+        {
+          "after_sha256": "c70b5a87f48a6c8c9a7f1230c331cfa1ff5d8de8578a880142a06663ff0013d3",
+          "before_sha256": "f71fdb9cf6cab27ffc2dc5747344e5380bf1a7923e3f8774350768468d446039",
+          "cells": 323,
+          "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt"
+        }
+      ],
+      "revision_directory": "CPG_METADATA_UPDATE/revisions/20261207_b16_plate_alias",
+      "change_record_sha256": "2455d437be5773851a599e4d176d8499280d4dc2bc2bcce02cb0e69eba2edc59",
+      "verification_sha256": "92bedf246641c3c768b99df6dc13e060f1486f800dbdc99fc18d56044a6ab7d2",
+      "initial_review_sha256": "fe43e2e59558acead5564b2ef1da731be1a5abaf71731c4f877aa277cb0232ad",
+      "passed_review_sha256": "a55659314938d516816dd079995999a31b57d748e07e21a39d8f878417170719",
+      "review_documents_bound_by_delivery_commit_not_payload_seal": true,
+      "handoff_remote_head_verified": true,
+      "original_source_maps_and_frozen_running_inputs_unchanged": true,
+      "existing_profiles_and_results_unchanged": true,
+      "s3_operations_performed": false,
+      "revised_publication_approval_required": true
+    }
+  ],
   "documentation_updates": [
     {
       "commit": "718fa8ca458b91287331764709f3447e7ad1159f",
