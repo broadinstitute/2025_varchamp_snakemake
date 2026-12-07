@@ -1,0 +1,20 @@
+**No findings. The sole P2 is resolved.**
+
+- `sha256sum -c CPG_METADATA_UPDATE/CHECKSUMS.sha256` passes for all **120 unique files**.
+- Coverage is complete: **34 payload objects + 86 scripts/evidence files**, with the three documented exclusions accepted.
+- No payload/code/evidence drift detected against the initial review transcript, pinned source blobs, and recorded hashes. All **five tests pass**.
+- README changes are documentation-only. The payload-commit placeholder and subsequent passed-review file remain intentionally pending.
+
+Exact SHA256 hashes:
+
+```text
+CHECKSUMS.sha256
+8b87047e6828180a2c2b78201b60ea28b4b009010468da43afe8cb0ef57c5bb1
+
+manifest.json
+379a264288c109979652033b4456ec3cf43b8ad1ed21f8a54f9660fb7540769c
+```
+
+Verification limits: no package-wide checksum existed before this seal; historical drift checks rely on the available review records. Future delivery/main binding, live CPG state, physical construct identity, and scientific recomputation were not verified.
+
+No regeneration, file writes, network/AWS operations, jobs, commits, or pushes performed.
