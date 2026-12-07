@@ -117,5 +117,17 @@
     },
     "unit_and_real_payload_tests_passed": 5
   },
-  "verified_remote_delivery_head": "7dbf449bf9929cdc2259ab780f63d15bf66c761b"
+  "verified_remote_delivery_head": "7dbf449bf9929cdc2259ab780f63d15bf66c761b",
+  "documentation_updates": [
+    {
+      "commit": "718fa8ca458b91287331764709f3447e7ad1159f",
+      "readme": "https://github.com/broadinstitute/2025_varchamp_snakemake/blob/718fa8ca458b91287331764709f3447e7ad1159f/CPG_METADATA_UPDATE/README.md",
+      "readme_sha256": "2174e4cfe3d9a42a49657e3e12fc228b4920ccc0c031674bba5e7e61b8b1fb0d",
+      "change": "Replace the long internal-review README with Erin's numbered 23-file replacement checklist, source links, destination paths and concise publishing safeguards.",
+      "verification": "All 23 source links and destination paths match the sealed replacement manifest; all 120 sealed files remain unchanged.",
+      "metadata_payload_and_audit_evidence_unchanged": true,
+      "remote_branch_head_verified": true,
+      "s3_writes_performed": false
+    }
+  ]
 }
