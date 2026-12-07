@@ -76,6 +76,7 @@ def experimental_runner(
     group_key_one="Metadata_symbol",
     group_key_two="Metadata_gene_allele",
     threshold_key="Metadata_node_type",
+    strict=False,
 ):
     """
     Run Reference v.s. Variant experiments
@@ -155,6 +156,8 @@ def experimental_runner(
                     table = pa.Table.from_pandas(cell_preds, preserve_index=False)
                     pq_writer.write_table(table)
                 except Exception as e:
+                    if strict:
+                        raise
                     print(e)
                     log_file.write(f"{key}, {subkey} error: {e}\n")
         #     break
@@ -185,7 +188,8 @@ def control_group_runner(
     group_key_one="Metadata_gene_allele",
     group_key_two="Metadata_plate_map_name",
     group_key_three="Metadata_well_position",
-    threshold_key="Metadata_well_position"
+    threshold_key="Metadata_well_position",
+    strict=False,
 ):
     """
     Run null control experiments.
@@ -276,6 +280,8 @@ def control_group_runner(
                     table = pa.Table.from_pandas(cell_preds, preserve_index=False)
                     pq_writer.write_table(table)
                 except Exception as e:
+                    if strict:
+                        raise
                     print(e)
                     log_file.write(f"{key}, {key_two} error: {e}, wells per ctrl: {sub_sub_groups}\n")
             #     break

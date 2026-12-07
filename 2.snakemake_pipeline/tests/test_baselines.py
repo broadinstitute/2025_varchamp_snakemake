@@ -122,6 +122,30 @@ class BaselineTests(unittest.TestCase):
                 with self.assertRaises(FileExistsError):
                     run_baselines(self.final, self.full, root, "single_rep")
 
+    def test_comparison_failure_cannot_silently_remove_an_entire_gene(self):
+        import classification.classify_single_rep_per_plate as single
+        import classification.classify_multi_rep_per_plate as multi_module
+        for is_multi in [False, True]:
+            frame = fixture(is_multi)
+            extra = frame.loc[frame.Metadata_symbol.eq("G")].copy()
+            extra["Metadata_symbol"] = "H"
+            extra["Metadata_gene_allele"] = extra.Metadata_gene_allele.str.replace("G", "H", regex=False)
+            for column in ["Metadata_Well", "Metadata_well_position"]:
+                extra[column] = "H" + extra[column]
+            extra["Metadata_ImageNumber"] += 1000
+            self.save(pd.concat([frame, extra], ignore_index=True))
+            module = multi_module if is_multi else single
+            def injected(train, test, log):
+                if train.Metadata_symbol.eq("H").any():
+                    raise RuntimeError("injected comparison failure")
+                return helper.classifier(train, test, log)
+            destination = self.root / f"failed-{is_multi}"
+            with patch.object(helper, "get_available_gpu", return_value=None), \
+                 patch.object(module, "classifier", side_effect=injected), \
+                 self.assertRaisesRegex(RuntimeError, "injected comparison failure"):
+                run_baselines(self.final, self.full, destination, "multi_rep" if is_multi else "single_rep")
+            self.assertFalse((destination / self.final.parent.name / "baseline_summary.json").exists())
+
     def test_shuffle_uses_shuffled_labels(self):
         frame = fixture().loc[lambda x: x.Metadata_symbol.eq("G")].copy()
         frame["Label"] = frame.Metadata_node_type.eq("disease_wt").astype(int)

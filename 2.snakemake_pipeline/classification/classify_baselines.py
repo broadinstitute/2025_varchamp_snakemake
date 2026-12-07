@@ -20,6 +20,7 @@ import pyarrow.parquet as pq
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from utils import find_meta_cols
+from launch_provenance import digest_file
 from classification.classify_helper_func import (
     BASELINE_FEATURES, INTENSITY_COLUMNS, add_control_annot, drop_low_cc_wells,
 )
@@ -82,13 +83,13 @@ def run_baselines(input_path, input_path_orig, output_dir, plate_layout, cc_thre
         for feature in BASELINE_FEATURES:
             if plate_layout == "single_rep":
                 results = [
-                    control_group_runner(controls, writer, log, feature),
-                    experimental_runner(experimental, writer, log, feature),
+                    control_group_runner(controls, writer, log, feature, strict=True),
+                    experimental_runner(experimental, writer, log, feature, strict=True),
                 ]
             else:
                 results = [
-                    control_group_runner_fewer_rep(controls, writer, log, feature),
-                    experimental_runner_plate_rep(experimental, writer, log, feature),
+                    control_group_runner_fewer_rep(controls, writer, log, feature, strict=True),
+                    experimental_runner_plate_rep(experimental, writer, log, feature, strict=True),
                 ]
             for feats, info in results:
                 if info.empty:
@@ -112,6 +113,7 @@ def run_baselines(input_path, input_path_orig, output_dir, plate_layout, cc_thre
         "count_definition": "Post-QC cells per imaging site, broadcast per cell; zero-cell sites absent",
         "folds": "Existing held-out plates (single_rep) or held-out wells (multi_rep)",
         "summary": "Unweighted mean of classifier AUROCs within batch/allele pair/control status; no hit calls",
+        "artifacts": {p.name: digest_file(p) for p in sorted(output_dir.iterdir()) if p.is_file()},
     }, indent=2) + "\n")
     return metrics
 

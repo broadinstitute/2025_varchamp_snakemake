@@ -60,7 +60,8 @@ def control_group_runner_fewer_rep(
     group_key_two="Metadata_plate_map_name",
     group_key_three="Metadata_well_position",
     threshold_key="Metadata_well_position",
-    well_count_min=None
+    well_count_min=None,
+    strict=False,
 ):
     """
     Run classifiers on control alleles.
@@ -144,6 +145,8 @@ def control_group_runner_fewer_rep(
                 table = pa.Table.from_pandas(cell_preds, preserve_index=False)
                 pq_writer.write_table(table)
             except Exception as e:
+                if strict:
+                    raise
                 print(e)
                 err_logger.write(f"{key}, {key_two} error: {e}, wells per ctrl: {sub_sub_groups}\n")
 
@@ -193,6 +196,7 @@ def experimental_runner_plate_rep(
     group_key_one="Metadata_symbol",
     group_key_two="Metadata_gene_allele",
     threshold_key="Metadata_node_type",
+    strict=False,
 ):
     """
     Run Reference v.s. Variant experiments run on the same plate without tech. dups
@@ -286,6 +290,8 @@ def experimental_runner_plate_rep(
                 table = pa.Table.from_pandas(cell_preds, preserve_index=False)
                 pq_writer.write_table(table)
             except Exception as e:
+                if strict:
+                    raise
                 print(e)
                 err_logger.write(f"{key}, {subkey} error: {e}")
 
