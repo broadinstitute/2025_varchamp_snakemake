@@ -103,6 +103,8 @@ def run(batch, command):
     started = datetime.now(timezone.utc).isoformat()
     records = []
     try:
+        git = subprocess.run(["git", "rev-parse", "HEAD"], cwd=PIPELINE, capture_output=True, text=True, check=True)
+        source_commit = git.stdout.strip()
         for path in sorted(files | large_inputs):
             identity = digest_file(path)
             record = {"path": str(path.absolute()), "kind": "data" if path in large_inputs else "metadata_or_code", **identity}
@@ -110,7 +112,14 @@ def run(batch, command):
                 relative = path.relative_to(PIPELINE.parent)
                 snapshot = evidence / "snapshots" / relative
                 snapshot.parent.mkdir(parents=True, exist_ok=True)
-                snapshot.write_bytes(path.read_bytes())
+                source_bytes = path.read_bytes()
+                committed = subprocess.run(
+                    ["git", "show", f"{source_commit}:{relative.as_posix()}"],
+                    cwd=PIPELINE, capture_output=True,
+                )
+                if committed.returncode or committed.stdout != source_bytes:
+                    raise RuntimeError(f"Uncommitted execution input; commit before launching: {path}")
+                snapshot.write_bytes(source_bytes)
                 if digest_file(snapshot)["sha256"] != identity["sha256"]:
                     raise RuntimeError(f"Input changed during snapshot: {path}")
                 record["snapshot"] = str(snapshot.relative_to(evidence))
@@ -120,11 +129,10 @@ def run(batch, command):
             raise RuntimeError("Configuration or barcode selection changed during input recording")
         if backend is not None and select_sqlite(backend, valid) != selected:
             raise RuntimeError("SQLite plate inventory changed before launch")
-        git = subprocess.run(["git", "rev-parse", "HEAD"], cwd=PIPELINE, capture_output=True, text=True)
-        launch = {"schema_version": 1, "recording_started_utc": started,
+        launch = {"schema_version": 2, "recording_started_utc": started,
                   "launch_ready_utc": datetime.now(timezone.utc).isoformat(),
                   "batch": batch_name, "command": command, "cwd": str(PIPELINE),
-                  "git_commit": git.stdout.strip() if git.returncode == 0 else None,
+                  "git_commit": source_commit, "execution_inputs_match_commit": True,
                   "python": sys.version, "files": records,
                   "preexisting_outputs": existing,
                   "legacy_output_lineage_verified": False,

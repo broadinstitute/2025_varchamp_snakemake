@@ -9,7 +9,8 @@
 
 # Use pixi environment from repo root
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-export CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES:-0,1,2}"
+export CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES-0,1,2}"
+# CORES is the total budget, shared across concurrent batches (maximum 256).
 CORES="${CORES:-256}"
 
 # Memory monitoring function
@@ -55,10 +56,9 @@ run_batch_with_monitoring() {
     echo "Starting batch $batch_num at $(date)"
 
     # Refuse execution unless input hashes and metadata/code snapshots are recorded first.
-    nohup pixi run --manifest-path "$REPO_ROOT/pyproject.toml" python launch_provenance.py \
+    nohup pixi run --locked --manifest-path "$REPO_ROOT/pyproject.toml" python launch_provenance.py \
         --batch "$batch_num" -- snakemake \
         --snakefile "$snakefile" \
-        --nolock \
         --rerun-incomplete \
         --cores "$CORES" < /dev/null > "$log_file" 2>&1 &
 
@@ -116,6 +116,25 @@ fi
 
 # Collect batch numbers
 BATCHES=("$@")
+if ! [[ "$CORES" =~ ^[1-9][0-9]*$ ]] || [ "$CORES" -gt 256 ] || [ "${#BATCHES[@]}" -eq 0 ]; then
+    echo "Require at least one batch and an integer total CORES budget from 1 to 256" >&2
+    exit 1
+fi
+declare -A SEEN_BATCHES=()
+for batch in "${BATCHES[@]}"; do
+    if [[ -n "${SEEN_BATCHES[$batch]:-}" ]]; then
+        echo "Duplicate batch: $batch" >&2
+        exit 1
+    fi
+    SEEN_BATCHES[$batch]=1
+done
+if [ "$MODE" = "parallel" ]; then
+    CORES=$((CORES / ${#BATCHES[@]}))
+    if [ "$CORES" -lt 1 ]; then
+        echo "Not enough cores for the requested concurrent batches" >&2
+        exit 1
+    fi
+fi
 
 # Validate batch numbers
 for batch in "${BATCHES[@]}"; do

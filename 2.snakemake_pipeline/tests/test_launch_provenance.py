@@ -14,6 +14,10 @@ import launch_provenance as provenance
 
 
 class LaunchProvenanceTests(unittest.TestCase):
+    def commit_fixture(self, root):
+        for command in [["init", "-q"], ["add", "."], ["-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "fixture"]]:
+            subprocess.run(["git", *command], cwd=root, check=True, capture_output=True)
+
     def fixture(self, root):
         pipeline = root / "pipeline"
         config = pipeline / "inputs/configs/test_Batch_7.json"
@@ -40,6 +44,7 @@ if '--mutate' in sys.argv:
 if '--fail' in sys.argv:
     sys.exit(9)
 """)
+        self.commit_fixture(root)
         return pipeline, profile, job
 
     def test_manifest_precedes_child_and_hashes_match(self):
@@ -55,6 +60,7 @@ if '--fail' in sys.argv:
             data = [r for r in record["files"] if r["kind"] == "data"][0]
             self.assertEqual(data["sha256"], hashlib.sha256(profile.read_bytes()).hexdigest())
             self.assertFalse(record["legacy_output_lineage_verified"])
+            self.assertTrue(record["execution_inputs_match_commit"])
             self.assertEqual(json.loads((evidence / "completion.json").read_text())["status"], "completed_input_hash_checks")
 
     def test_platemap_content_change_invalidates_annotation_with_preserved_mtime(self):
@@ -99,6 +105,7 @@ if '--fail' in sys.argv:
             binary.parent.mkdir()
             binary.write_text(f"#!{sys.executable}\nfrom pathlib import Path\nassert list(Path('outputs/launch_provenance').rglob('launch.json'))\n")
             binary.chmod(0o755)
+            self.commit_fixture(Path(tmp))
             with patch.object(provenance, "PIPELINE", pipeline), patch.dict(os.environ, {"PATH": str(binary.parent) + os.pathsep + os.environ["PATH"]}):
                 self.assertEqual(provenance.run("7", ["snakemake"]), 0)
             evidence = next((pipeline / "outputs/launch_provenance/test_Batch_7").iterdir())
@@ -106,6 +113,16 @@ if '--fail' in sys.argv:
             data = [r for r in records if r["kind"] == "data"]
             self.assertEqual(len(data), 1)
             self.assertTrue(data[0]["path"].endswith("/p1/p1.sqlite"))
+
+    def test_dirty_or_untracked_execution_code_prevents_child(self):
+        for untracked in [False, True]:
+            with self.subTest(untracked=untracked), tempfile.TemporaryDirectory() as tmp:
+                pipeline, profile, job = self.fixture(Path(tmp))
+                target = pipeline / "extra.py" if untracked else job
+                target.write_text("raise RuntimeError('must never execute')\n")
+                with patch.object(provenance, "PIPELINE", pipeline), self.assertRaisesRegex(RuntimeError, "Uncommitted execution input"):
+                    provenance.run("7", [sys.executable, str(job), "--input_path", str(profile)])
+                self.assertFalse((pipeline / "child_executed").exists())
 
     def test_changed_input_invalidates_run(self):
         with tempfile.TemporaryDirectory() as tmp:

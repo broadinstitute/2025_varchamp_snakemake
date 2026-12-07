@@ -3,6 +3,12 @@ from cytotable import convert
 from parsl.config import Config
 from parsl.executors import ThreadPoolExecutor
 import random
+import multiprocessing as mp
+from multiprocessing.connection import wait
+import os
+from pathlib import Path
+import tempfile
+import threading
 
 COLUMNS = (
     "TableNumber",
@@ -45,7 +51,14 @@ COMMANDS =  """
 
 
 
+def _stop_when_parent_exits():
+    # SIGTERM/parent death bypasses the parent's finally block.
+    wait([mp.parent_process().sentinel])
+    os._exit(1)
+
+
 def _convert_worker(input_file, output_file, cols, chunk_size, joins, thread):
+    threading.Thread(target=_stop_when_parent_exits, daemon=True).start()
     hash_str = str(random.getrandbits(128))
     parsl_config = Config(
         executors=[
@@ -77,16 +90,22 @@ def convert_parquet(
     thread=2,
 ):
     """Convert sqlite profiles to parquet in an isolated process to avoid Parsl singleton conflicts."""
-    import multiprocessing as mp
-    import os
-    if os.path.exists(output_file):
-        os.remove(output_file)
-    ctx = mp.get_context("spawn")
-    proc = ctx.Process(
-        target=_convert_worker,
-        args=(input_file, output_file, cols, chunk_size, joins, int(thread)),
-    )
-    proc.start()
-    proc.join()
-    if proc.exitcode != 0:
-        raise RuntimeError(f"convert_parquet failed for {input_file} with exit code {proc.exitcode}")
+    destination = Path(output_file)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    # Publish only a completed conversion; failed/cancelled jobs retain the old file.
+    with tempfile.TemporaryDirectory(prefix=f".{destination.name}.", dir=destination.parent) as temporary:
+        staged = str(Path(temporary) / destination.name)
+        proc = mp.get_context("spawn").Process(
+            target=_convert_worker,
+            args=(input_file, staged, cols, chunk_size, joins, int(thread)),
+        )
+        try:
+            proc.start()
+            proc.join()
+            if proc.exitcode != 0:
+                raise RuntimeError(f"convert_parquet failed for {input_file} with exit code {proc.exitcode}")
+            os.replace(staged, destination)
+        finally:
+            if proc.is_alive():
+                proc.terminate()
+                proc.join()

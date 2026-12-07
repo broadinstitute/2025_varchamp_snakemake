@@ -17,7 +17,7 @@ set -euo pipefail
 # Navigate to pipeline directory
 cd "$(dirname "$0")/.."
 REPO_ROOT="$(cd .. && pwd)"
-export CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES:-0,1,2}"
+export CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES-0,1,2}"
 
 # Define batches with single-rep layout
 SINGLE_REP_BATCHES=(
@@ -41,7 +41,7 @@ MULTI_REP_BATCHES=(
 for batch in "${SINGLE_REP_BATCHES[@]}"; do
     batch_num=$(echo "$batch" | grep -o "Batch_[0-9]*" | grep -o "[0-9]*")
     echo "Running Batch $batch_num (single_rep): $batch"
-    pixi run --manifest-path "$REPO_ROOT/pyproject.toml" python launch_provenance.py \
+    pixi run --locked --manifest-path "$REPO_ROOT/pyproject.toml" python launch_provenance.py \
         --batch "$batch" -- python classification/classify_gfp_filtered_control_cmd.py \
         --input_path outputs/batch_profiles/$batch/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet \
         --input_path_orig outputs/batch_profiles/$batch/profiles_tcdropped_filtered_var_mad_outlier.parquet \
@@ -56,7 +56,7 @@ done
 for batch in "${MULTI_REP_BATCHES[@]}"; do
     batch_num=$(echo "$batch" | grep -o "Batch_[0-9]*" | grep -o "[0-9]*")
     echo "Running Batch $batch_num (multi_rep): $batch"
-    pixi run --manifest-path "$REPO_ROOT/pyproject.toml" python launch_provenance.py \
+    pixi run --locked --manifest-path "$REPO_ROOT/pyproject.toml" python launch_provenance.py \
         --batch "$batch" -- python classification/classify_gfp_filtered_control_cmd.py \
         --input_path outputs/batch_profiles/$batch/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet \
         --input_path_orig outputs/batch_profiles/$batch/profiles_tcdropped_filtered_var_mad_outlier.parquet \

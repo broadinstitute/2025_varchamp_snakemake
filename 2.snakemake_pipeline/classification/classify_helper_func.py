@@ -11,6 +11,13 @@ from utils import find_feat_cols, find_meta_cols
 
 # Constants
 FEAT_TYPE_SET = ["GFP", "DNA", "AGP", "Mito", "Morph"] ##, "DNA", "AGP", "Mito", "Morph", temporarily disable other channels
+INTENSITY_COLUMNS = {c: f"Cells_Intensity_MeanIntensity_{c}" for c in ["GFP", "DNA", "AGP", "Mito"]}
+BASELINE_FEATURES = {
+    "CellCount": ["Cells_Count_PerSite"],
+    **{f"Intensity_{c}": [column] for c, column in INTENSITY_COLUMNS.items()},
+    "Intensity_Morph": [INTENSITY_COLUMNS[c] for c in ["DNA", "AGP", "Mito"]],
+    "Intensity_ALL": list(INTENSITY_COLUMNS.values()),
+}
 _GPU_CYCLE = itertools.count()
 
 # GPU Management
@@ -86,6 +93,9 @@ def drop_low_cc_wells(dframe, cc_thresh, log_file):
 
 def get_classifier_features(dframe: pd.DataFrame, feat_type: str):
     """Helper function to get dframe containing protein or non-protein features"""
+    if feat_type in BASELINE_FEATURES:
+        # Exact allowlists keep rescued intensities out of the standard feature sets.
+        return dframe[find_meta_cols(dframe) + BASELINE_FEATURES[feat_type]].copy()
     assert feat_type in FEAT_TYPE_SET, f"ONLY features in {FEAT_TYPE_SET} are allowed"
     feat_col = find_feat_cols(dframe)
     meta_col = find_meta_cols(dframe)
@@ -174,6 +184,7 @@ def classifier_gpu(df_train, df_test, log_file, target="Label", shuffle=False):
                     "n_estimators": 150,
                     "tree_method": "hist",
                     "device": f"cuda:{gpu_id}",
+                    "n_jobs": 2,
                     "learning_rate": 0.05,
                     "scale_pos_weight": scale_pos_weight,
                 }
