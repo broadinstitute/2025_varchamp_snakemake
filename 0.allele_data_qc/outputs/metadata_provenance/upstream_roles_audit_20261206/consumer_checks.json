@@ -1,0 +1,1317 @@
+{
+  "source_inventory": [
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/0_data_download.sh",
+      "sha256": "acdab7c9d6561f564b8ca027a9759cb5ef7d41bcf771928fa00fd631d5e0a4bc"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/1_allele_seq_confirmation.ipynb",
+      "sha256": "49b719a3685fa05d57139bead1f73e6c41c5194bbf1a74f928f47698ad8f646e"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/2_data_upload.sh",
+      "sha256": "d1062c234705862e3f3b96b5ecf795a8ad883029c922ba581fb1676ba5f8e9f2"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/3_metadata_provenance.ipynb",
+      "sha256": "88f68365f5ee0ae027cfcc9f69da6a52252b6bc0b4cf3454800ada08284b02d1"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/audit_metadata.py",
+      "sha256": "238dbc022dbc40cadbcae0041057acadbbc96ab339b73e93c55d7af11d6ef353"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/drop_deprecated_metadata.py",
+      "sha256": "4dca99cc75596f01d44e3b78369385df3a6696c5352584e33ce50c4f914cadbf"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/inspect_deprecated_columns.py",
+      "sha256": "cad724e1e68994f9d64d9795546502871966b735c9af2ef0abd4cedf083f4b89"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/inspect_metadata_sources.py",
+      "sha256": "ff21c28179cfc7cd26c822841e3bba50c12c39660974d767a411aa8c0215a692"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/publish_metadata.py",
+      "sha256": "703a1db125910045da8094b64a09f5dae3a07312e4a5ba4055ea73f70f393984"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/test_metadata_provenance.py",
+      "sha256": "c8bc3a77df1dd21322700dbf0ba0448a4e43920bd8b6570548f64bd036bc87c6"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/test_validate_metadata.py",
+      "sha256": "b196aaacb1667fc8752a119ae3189b825210f899008979e5e34e02949e25c1b8"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/validate_metadata.py",
+      "sha256": "bc57f24e7a18010b705a4d144d0ffdea652690ec5173a497f70efbdb003d75a9"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "1.image_preprocess_qc/scripts/1_calc_plate_bg.py",
+      "sha256": "6468a446d99aee17a584b54dcd8cd9be92e2d90f89eddcd7f576ec9b9f62a0c1"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/RUN_CONTROL_GFP_CLASSIFICATION.sh",
+      "sha256": "1d4ec7cf5bec862937a613c98d29d52b479a1b447f046e50b0f1ef13f5a0fd92"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/__init__.py",
+      "sha256": "7cc8b7077f8ff05ead1a516062aaf40a45f6c3e61b4c9665bdd30e000b538851"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/analysis.py",
+      "sha256": "566f133260d38ad6130e03d57b2bae00e1e0e2f9b7d40fec21d3e8cdf549718f"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify.py",
+      "sha256": "8d54b9433852a605fce91ad4e8e5cca4db576ae1365717ca8a78e0679fb374ec"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_backup.py",
+      "sha256": "f45f98e182094b8d05c29eab495f1aec9c86e0c7b772589e35d1c15714978f0c"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_debug.ipynb",
+      "sha256": "88e83dd721c71dc1ccbb265b0ae4c6298b10791b46c7f9a321ca7f982c2c6a96"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_gfp_filter_func.py",
+      "sha256": "8f349e32115c62f20095c4e261d814b5acc4ed2495e0f09a83f4c6d22d17fd65"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_gfp_filtered_cmd.py",
+      "sha256": "53ce268d3a7265b4ed0fcbff33102c73f097ac53b4630c25f39d33423028bd8a"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_gfp_filtered_control_cmd.py",
+      "sha256": "b2c442ad13560486dbcaf4dfa3a6f7d1b5e63a48b0eae9f07c9966035bc1d28d"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_helper_func.py",
+      "sha256": "33782d8c65a5b642a1379661809d9384b2b8b3e8cb4fd99e3e31cbfe3b84edac"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_multi_rep_per_plate.py",
+      "sha256": "d590698e65ab32a8736734c10bba54a9d8b94b76f049322e616ed31b67eb8e9f"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_single_rep_per_plate.py",
+      "sha256": "d39a92cd3f635ff77094023826e1213e7d2957c48a1675815da2811f7dacecc2"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/test.ipynb",
+      "sha256": "8e030f5c23680e56a46f8429bf3d567d03c323b8d008884b8aa4a1985512ad06"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2024_01_23_Batch_7.json",
+      "sha256": "d41a9d427ed7bc63dad8d179d07e8d5047e61d536535823e8eb7635ac2740261"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2024_02_06_Batch_8.json",
+      "sha256": "8ab0a29b38a2d45c055c95d489a38852f82bcf2a9de9145177420028fb47531c"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2024_12_09_Batch_11.json",
+      "sha256": "52a13cc0be14f922026e510cae0562f2fc627735edeec35749b90798edb192b8"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2024_12_09_Batch_12.json",
+      "sha256": "cedaa4101c03c2aa8c9b2ce0c0540257daab868661e35cd61b6c246f630d336d"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2025_01_27_Batch_13.json",
+      "sha256": "4b1e878b0d4d0c6a61e67d8fd642371f02d603b9cfeeca912df10a2114932c6b"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2025_01_28_Batch_14.json",
+      "sha256": "e85ce4c3c28574e605a019f62135ad27c9c0c1f2f324750170511a815b734cb0"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2025_03_17_Batch_15.json",
+      "sha256": "12567ce4489e5f1df10dac8b36b51301d8f130fa0a8bff51de5c7e985edd378f"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2025_03_17_Batch_16.json",
+      "sha256": "d1bcf006bc1c754eb03cadda12ec2caadce36e9816616197d5ac8bb9680c49bc"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17.json",
+      "sha256": "ebc005fd66d26c3408d9be8db1214199045375d8a6efcdd1490037eaaba66b56"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2025_05_23_Batch_17_mc.json",
+      "sha256": "98770541c039e69c8fcc8403256a449ff37fff11a2a8428ed233fceb4d75f30d"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_18.json",
+      "sha256": "f2f19c65c7c4c5c04b8b37e40106ea8c985724da0733cc2f105303990ad981c1"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/inputs/configs/2025_06_10_Batch_19.json",
+      "sha256": "1827a0c97bf18339889608cb5a07410729600ddb1a53379048b4821ff973f023"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/launch_provenance.py",
+      "sha256": "1f8e347bbbadc1f9663aa657da8baf5f3ce9ec86958087b64e054ce2d78c7059"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/metadata_columns.py",
+      "sha256": "f507226ecbccdaf035d6719ae081d494a98f92e999b1982bb6607715c30d8108"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/preprocess/__init__.py",
+      "sha256": "3aedba4173c57732e38a5408e4e8b6121477b8ab39b18b9dcfa4cdfe3f8babea"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/preprocess/annotate.py",
+      "sha256": "ccb254a38192285a06f1634f0c095be75408d4c2681339f70e3f1610c0048a93"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/preprocess/clean.py",
+      "sha256": "be44267624d3afa1211f68b03b317dfa0aef95349c6f3344d57929e8872f7812"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/preprocess/feature_select.py",
+      "sha256": "a4975d6f39093f0e517d7f0956e766953679561179d661ff798cabd67cdf3888"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/preprocess/filter.py",
+      "sha256": "702c2fba38832cc543f8d7a36acd2f19aab06eea5ab8ebeb5102c7b9effe96e4"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/preprocess/normalize.py",
+      "sha256": "9235ffd71809adc1ea1adf9d9e1cee8aef1277e7e5a95810bf7805b9c2747a89"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/preprocess/to_parquet.py",
+      "sha256": "ca8c03bfd087d56e3fceb370b46f6aaa891ea8ee1345813ca6b8d97a6ff222ff"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/profiling/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/profiling/metrics.py",
+      "sha256": "069cca0c049af451311ad69e3c38b45f178f4cec249626087b35664e089ec866"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/profiling/profiling.py",
+      "sha256": "f2d88673d2dcc02e1cb4ef64f6c5e7bbdce555ccc8169e9f8aa802ddb24a181d"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/profiling/quality.py",
+      "sha256": "0f2d2b89602e78f96388837157c130b99a8dcdc56e6ba047358b2648d59e9278"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/rules/analysis.smk",
+      "sha256": "90c4d6b8bd614a8ea719acf5993a1102380ebcad5f6a31dc0a4fc2b8d3889379"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/rules/common.smk",
+      "sha256": "251bf6c0549b489f5276697bb559ee1eff1a15d2deac98aae48796529ed7efd7"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/rules/preprocess.smk",
+      "sha256": "848bee14ea50b9d7dc702c98264edc00c18561fb098a9d4df0a4f4a3289d8e49"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/run_snakemake_pipeline.sh",
+      "sha256": "3abfc52d8381dc65e644085f69d38b676e84861654e33b1ea0c0015f8f574be1"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/tests/test_launch_provenance.py",
+      "sha256": "0e70d265ee62b8aff2309a25469f89d3a4a521cc29331bab2920d447c412b9c5"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/utils.py",
+      "sha256": "2c57bccc3f061a5c5dd7ce766cff4c1ba3c456072ca72d6204dc39fca474f108"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/0_allele_img_qc.ipynb",
+      "sha256": "bdca63fb4bd0fc08711a1eb38f9fc6e0b841df6caa7e3a7882071d6914553df6"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/1_flag_cell_count_hits.ipynb",
+      "sha256": "8bc3375d47a00e9f2270cf13da5a8bf1abb038d1e3b9b292ec7740d4643f2395"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/2_protein_abundance_change_hits.ipynb",
+      "sha256": "1d5b62149e6c1786b93a51523a98a2e3c67ceb0f75c8046a849126e067bde3dc"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/3-1_classification_metrics.ipynb",
+      "sha256": "12c35af558bf45f7f6f5bcffc4f3a982d1520c91c18bca18be4467f3b4c5dfce"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/3-2_classification_null_dist_qc.ipynb",
+      "sha256": "3fa128b87c9770db1bd29fbf56e227c012e453e56adb3cfe59a8190fa484b494"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/3-3_classification_metrics_pilot17_media_change.ipynb",
+      "sha256": "6d82fb0fb6086b38fcaaccf0e860bcbb8a9dda90eb7315dcce07f2e1715430a9"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/4-1_visualize_imgs.ipynb",
+      "sha256": "e87a9d30b28e50592fc47e13b1e88ff268b2d2e07aff4956588a54a0908f3afa"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/4-2_visualize_cells.ipynb",
+      "sha256": "07d5e3bea82f13d31afc7f748153a0910df95089f88f5d51edff44be6e35b68d"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/5_aggregate_well_profiles.ipynb",
+      "sha256": "b3795535b0486450837125314f13076ea3154428b7cdeb56a0d5dbfc36e5624d"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/6_feature_importance_analyses.ipynb",
+      "sha256": "f1aac6f7ec31f2fa5d7b1f2e2127c64e0eded164da409e3ae833b3d84ea4fa23"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/7_batch_effect_analyses.ipynb",
+      "sha256": "cc37e91c3040475a706ce1c90ba7f6c4b6a8e2ba4a93f08ebb633d0d41acdfeb"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/8_gfp_filtered_analyses.ipynb",
+      "sha256": "b509874f8fa3c5e32e9e1c2653c442af9c6c8e538fa827482e5e84be4ef1a59b"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/8_upload_gdrive.sh",
+      "sha256": "914474af411b15b57b7cbcf635b3a0a596e3acea6c8974ab5ef7fdcc304ab289"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/4_visualize_img_cells.py",
+      "sha256": "5811e95d7dba284e387546c91a722ea76d43567c5b3b8eab353a45d6b5aa2387"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/4_visualize_imgs.ipynb",
+      "sha256": "f4473097d2001864ee6b7560a65fc8687bfce815c466d370def8297cc4bd82bf"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/cell_cropper.py",
+      "sha256": "39c0a62ce368baa6228e9493f376ba23dc1e6ae6d8d3ada9ce4fa0ed202e69e9"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/cell_profiles_saver.py",
+      "sha256": "6a8fc713eabfdde32005228fd8bfa36632d95b587969588f88d2c5792bf86a21"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/cell_selector.py",
+      "sha256": "df3b28439596caef3ac1c04af2d8ce50710ce431436a74791669ea34258e83b6"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/cell_visualizer.py",
+      "sha256": "c6023ec7009caf85ca736d5aa314579bf1957343aa933345440465e394cca57c"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/display_cells.py",
+      "sha256": "283b23fcaea4891044fc6c7c11358bf8bedb191a4aefb854445b1febac97087f"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/display_cells_backup.py",
+      "sha256": "94d46a6eabe65f777cdcd324f4b651430d5644d8c7db334832277bc7f0edd8ad"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/display_img.py",
+      "sha256": "dadf619b86f91da00e54fef6744fde8a194df34d4d33a104c1a27d78c7df8198"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/example_cell_visualization.py",
+      "sha256": "ee811544b7d44674faf3bd5518204b2cc7c6fab9b60c4f5a9186f4ea09250cfa"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cell_img_visualization/scalebar_utils.py",
+      "sha256": "7b946165032ca91c60f7c70d4c734f1975195fab7f2f155abac9e12e48636d84"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/cluster_disease_module_analysis_improved.py",
+      "sha256": "8b342eb015061843a85b38122fc5bad89b7f3c35e9d047dc2314e5e5024466e2"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/disease_module_analysis_final.py",
+      "sha256": "b8d277c42c8192b0da4de93733fb21939d574b499a1118d9d0befff4d0b442c9"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/downstream_utils.py",
+      "sha256": "55ec5d0ec8d7a19b68a14e807805ce42449e5b34332ce79759f4d4ceec60f61d"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/generate_f9_well_images.py",
+      "sha256": "166b66f9cdac45ef029c9890385abc7ace7a6110f2346b21afaa8f097f4f9c38"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "download_aws_cpg_data.sh",
+      "sha256": "d8e77fe4b77966fa4937fa8a9854aece0cb3fad4c1df5dcd880ca7bf48a155c9"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "env.yml",
+      "sha256": "0e97f8ede6833d4434866b1ed4555c7605acd79614c4d6156809263ad562204a"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "img_utils.py",
+      "sha256": "db0d07c4312eb5aee7cbb4940c34e6e8e7f1d81d1436aa7cf79bdfff4b6a9d38"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": ".agents/settings.json",
+      "sha256": "8f2fd308923a38f9fe61bd7ed6a3507572552b005ff7db1c6a39e81614d8eb67"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": ".github/workflows/ci.yml",
+      "sha256": "2d1f1c67539b18cf514dbdc78602ee6708307de8dc959e7f0e71a9df8d0e0e20"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": ".pre-commit-config.yaml",
+      "sha256": "3df1c4d4e88e7e9a74c56cf778ff079d0431faf993a179484d5800bf93e090b8"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "sha256": "33caa9d44d6f9ef5555fc9d1d3d902eb25f45a6575d3056613abf0b12534e007"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/data.json",
+      "sha256": "122c8b0016f7fa44274b4d80b5790f9a5d140b650c8a0317877f3668782b8729"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/manuscript.yaml",
+      "sha256": "48a600d762996548aa06c96af680e70b1e1669244a625f999ed7670984cc97d5"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/0.01-rs-img-lacoste-source-audit.py",
+      "sha256": "5ddccd91484c5c5b3a07d46d7f6da2344c7824c2098594663cbd6265c0eff816"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/0.02-rs-img-unified-audit.py",
+      "sha256": "18651fa426d834449c9f6f642b6e6b67996a555a12a706b920279ed4e4702c63"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/1.01-rs-img-lacoste-qc.py",
+      "sha256": "e02af5b0d6d763933581a2d379e25785cac51955ee33ae1949bab3b9b868b123"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/1.02-rs-img-joint-profiles.py",
+      "sha256": "a6ef602c6ef2ac87e962e14a19f7bb51868725d96a3f7c1e2b70598a6b9e90a6"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/1.03-rs-img-overlap-and-scores.py",
+      "sha256": "99c179550e205ccd9b8cc96a76aa9f9d2ac6bcee98548dd028dbfd7818febf3a"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/2.01-rs-img-lacoste-clusters.py",
+      "sha256": "d622ff083219e55c33d602cf9a0a83fe0b5a3716e2f1903cc80bb11a41d8663e"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/2.02-rs-img-joint-clusters.py",
+      "sha256": "73036b82f0a7d2109e474287db3cbc3b9bcc56bb0ded26899c98b7ba2331cb29"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/2.03-rs-img-within-study-and-bridge.py",
+      "sha256": "8ac2581a0b097b510878788f5294768fa39c4c9823bce0ca1b8aead9cd41b8a5"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/2.04-rs-img-within-gene-divergence.py",
+      "sha256": "d2e7bf562b22f3a1a7b9cf797b97b11641c9fa253977f92f32b169b7ed0bfe89"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/TEMPLATE.py",
+      "sha256": "fe03a31fef94efde4a397d200db8677b9d9f8a025be98e1a33c061c575749a0b"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/__init__.py",
+      "sha256": "4d3358a99c8e3e7901e0511db410c59fcc5ed7db591379cc4017d7e705c96611"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/config.py",
+      "sha256": "7375e95f629a95d5126615af352cb7c21c4bb57a0585d4c69cf56b3cc1b1bc4f"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/data.py",
+      "sha256": "ba5b6990985c81112eb97c6dbed9dc1c535f1736e26ae062efc88604f7d94643"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/index.py",
+      "sha256": "36afe04b4f6386b3ddd2c0ecce8abbd300310d8358eab3697c0a6820ebc589cb"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/inputs.py",
+      "sha256": "b1919c1f6f711f3c9b30585cef676e02f92a0a6522e53414ecd54e2ee9d6ec81"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/joint.py",
+      "sha256": "1fd57a90559425e55a697e848df4bbfc1de46819150de73145e7d62af9d170a2"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/lacoste.py",
+      "sha256": "7e1e49f7b42c98396acb1a4a920b59adbcd1e01b2c13c55101c170330cc89225"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/lacoste_clusters.py",
+      "sha256": "34a40574df4fb5b72f78b7e2bd731b6d82b3dbdcc0d175813b293a2d5d4e654a"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/lacoste_qc.py",
+      "sha256": "60b7274021a5ce645f42ac959d40e2d6814b31632534da7c3e763ac81469e83b"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/lacoste_shifts.py",
+      "sha256": "a406a98e41c6232ac9390e32c9cb45abe83c2b34af9006b0e460ad508212ae92"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/lacoste_views.py",
+      "sha256": "ff84b721fc4239b2bdb326bca6c2b734ef62e98ff737524f003fc266a1fdf435"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/onepercent.py",
+      "sha256": "8d5c41d61e9cab007c878e196ef1517b57a68e5cd8c5bfcfc8b5073ba2a272b3"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/provenance.py",
+      "sha256": "d3563d69ff02901abe66f2bcb234beb3d9c04305cce625f01a9473b5cfa9349e"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/registry.py",
+      "sha256": "7b0f192dbdd6dfe8e6815c03b94263eb17e3eda3a409bab4d89567920a288370"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/release.py",
+      "sha256": "b6da786f5cf61b2d2d09637b68d73ca7150d0084217f2b69218277860e680f4e"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/step3_benchmark.py",
+      "sha256": "7190d2fe4e881ccbe6a650bf879dd9a0500ac6104d9a137f659f9a484214244a"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/validation.py",
+      "sha256": "6c0c5886a8d2c5a24f8837039bfeaeea4e7f45e635c7165775703a4e9d1e14cf"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/conftest.py",
+      "sha256": "14ff87a521f8326a3c1b81873a81ec87e55f41f01c2819267cae96161badb136"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_git_inputs.py",
+      "sha256": "4eb8432e4397717817ae91afd765632698e684da5d3e977cd4a29cebe10d1b68"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_joint.py",
+      "sha256": "fb27aafc4fbe9b0ec481a46ba75c8b7d199ec27f74fbb8905ab9fbeacb127a93"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_lacoste.py",
+      "sha256": "4ae0cfedd548d701c3a73da6c4f96194f497ec18b7ce76d68133c0adc31257bd"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_lacoste_clusters.py",
+      "sha256": "8e02a6ca88154e1b29c61612b6002ee9b50706de3597c59f9b9e7d1b77061f13"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_lacoste_qc.py",
+      "sha256": "607701e2925268f13a3a72f695dc8f5d6c9f0c4472432e2cfaa6aeb2c30b3f4b"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_lacoste_shifts.py",
+      "sha256": "85f23f11734ed5b11b413b5db3d21b27a50115b3eeacc07eeb5e52af2e7f79c0"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_lacoste_views.py",
+      "sha256": "33274e4c080963444a6cc4248ec3a75b6005a2dee811c8dababd895f479074f7"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "sha256": "90801b6c927a6ab150d18ed9a85bbe718227494696647becf85cec94afb0ff73"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_provenance.py",
+      "sha256": "e2ae9aa5945149167e08781570ae922ebf2a4d0ec3e114e1cd043e0abcdae9b9"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_registry_data.py",
+      "sha256": "6157524f1329345913c3d21b63a4e32e012ded136f822dd4a1413bb0e81dd782"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_step3_benchmark.py",
+      "sha256": "f6d3e2e8296a4d1eaf9578a87981a57edb1d2e6c966b8e73ab43034b70642738"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_workflow.py",
+      "sha256": "39004cd2c176022955d76fe218f1e971f24e30b5c77fe04d88f2499c720cb4d2"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_zenodo.py",
+      "sha256": "5ed02f3548785f19fe5c0b2a93f1488ec024a249321332f7fcd449a926ce5539"
+    }
+  ],
+  "source_matches": [
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/1_allele_seq_confirmation.ipynb",
+      "part": "cell 4",
+      "line": 5,
+      "text": "CANONICAL_SYMBOL_MAP = {\"KLH3\": \"KLHL3\", \"KHL3\": \"KLHL3\", \"WTPMP22\": \"PMP22\"}"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/1_allele_seq_confirmation.ipynb",
+      "part": "cell 4",
+      "line": 7,
+      "text": "    \"WTPMP22\": \"PMP22\","
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/1_allele_seq_confirmation.ipynb",
+      "part": "cell 4",
+      "line": 9,
+      "text": "    \"KLH3\": \"KLHL3\","
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/1_allele_seq_confirmation.ipynb",
+      "part": "cell 4",
+      "line": 10,
+      "text": "    \"KHL3_Cys164Phe\": \"KLHL3_Cys164Phe\","
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/1_allele_seq_confirmation.ipynb",
+      "part": "cell 4",
+      "line": 11,
+      "text": "    \"MVK_Thr243IIe\": \"MVK_Thr243Ile\","
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/1_allele_seq_confirmation.ipynb",
+      "part": "cell 4",
+      "line": 12,
+      "text": "    \"MVK_IIe268Thr\": \"MVK_Ile268Thr\","
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/test_metadata_provenance.py",
+      "part": "file",
+      "line": 28,
+      "text": "        changes = cell_changes([{\"well\": \"A01\", \"allele\": \"KLH3\", \"dropped\": \"\"}],"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/test_validate_metadata.py",
+      "part": "file",
+      "line": 36,
+      "text": "        self.assertIn(\"reference_marked_allele\", self.rules(gene_allele=\"USP10\"))"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/validate_metadata.py",
+      "part": "file",
+      "line": 25,
+      "text": "TYPES = {\"disease_wt\", \"allele\", \"TC\", \"PC\", \"NC\", \"cPC\", \"cNC\"}"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/validate_metadata.py",
+      "part": "file",
+      "line": 74,
+      "text": "        add(\"reference_marked_allele\", \"Pipeline recomputes disease_wt from finalized identity: \" + allele, \"warning\")"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "0.allele_data_qc/scripts/validate_metadata.py",
+      "part": "file",
+      "line": 131,
+      "text": "                    # Mirror filter.py's precedence, including its lack of a cNC branch."
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_backup.py",
+      "part": "file",
+      "line": 40,
+      "text": "    elif col_annot in [\"disease_wt\", \"allele\", \"cPC\", \"cNC\"]:"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_debug.ipynb",
+      "part": "cell 0",
+      "line": 35,
+      "text": "    elif col_annot in [\"disease_wt\", \"allele\", \"cPC\", \"cNC\"]:"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/classify_helper_func.py",
+      "part": "file",
+      "line": 37,
+      "text": "    elif col_annot in [\"disease_wt\", \"allele\", \"cPC\", \"cNC\"]:"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "2.snakemake_pipeline/classification/test.ipynb",
+      "part": "cell 6",
+      "line": 7,
+      "text": "#         elif node_type in [\"disease_wt\", \"allele\", \"cPC\", \"cNC\"]:"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/3-1_classification_metrics.ipynb",
+      "part": "cell 1",
+      "line": 29,
+      "text": "cNC = [\"Renilla\"]"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/3-2_classification_null_dist_qc.ipynb",
+      "part": "cell 1",
+      "line": 33,
+      "text": "cNC = [\"Renilla\"]"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/3-3_classification_metrics_pilot17_media_change.ipynb",
+      "part": "cell 1",
+      "line": 31,
+      "text": "cNC = [\"Renilla\"]"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/7_batch_effect_analyses.ipynb",
+      "part": "cell 1",
+      "line": 31,
+      "text": "cNC = [\"Renilla\"]"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "3.downstream_analyses/scripts/8_gfp_filtered_analyses.ipynb",
+      "part": "cell 1",
+      "line": 31,
+      "text": "cNC = [\"Renilla\"]"
+    },
+    {
+      "repository": "2025_varchamp_snakemake",
+      "path": "img_utils.py",
+      "part": "file",
+      "line": 152,
+      "text": "    'cNC': 'lightgrey',"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 140,
+      "text": "      wt_role_corrections:"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 142,
+      "text": "          gene: SHOC2"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 146,
+      "text": "          gene: SHOC2"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 150,
+      "text": "          gene: SHOC2"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 154,
+      "text": "          gene: SHOC2"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 158,
+      "text": "          gene: SHOC2"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 162,
+      "text": "          gene: SHOC2"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 166,
+      "text": "          gene: SHOC2"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 170,
+      "text": "          gene: SHOC2"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 221,
+      "text": "      wt_role_corrections:"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 222,
+      "text": "      - gene: LMNA"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "configs/analyses.yaml",
+      "part": "file",
+      "line": 226,
+      "text": "      - gene: RAF1"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/1.02-rs-img-joint-profiles.py",
+      "part": "file",
+      "line": 66,
+      "text": "    audited `wt_role_corrections` for `SHOC2` bare-gene WT well `B23` on `B13A7A8P1`/`B14A7A8P1`;"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "notebooks/1.02-rs-img-joint-profiles.py",
+      "part": "file",
+      "line": 67,
+      "text": "    all `cPC`/`cNC`/`NC` controls remain strictly excluded), then mean mutant-well effects."
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/onepercent.py",
+      "part": "file",
+      "line": 8,
+      "text": "wt_role_corrections for documented platemap role typos."
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/onepercent.py",
+      "part": "file",
+      "line": 29,
+      "text": "    \"Metadata_orf_id_wt\": \"orf_id\","
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/onepercent.py",
+      "part": "file",
+      "line": 110,
+      "text": "def _apply_wt_role_corrections(wells, corrections):"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/onepercent.py",
+      "part": "file",
+      "line": 181,
+      "text": "    wells, n_role_corrections = _apply_wt_role_corrections(wells, params.get(\"wt_role_corrections\", {}))"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/onepercent.py",
+      "part": "file",
+      "line": 210,
+      "text": "        \"n_wt_role_corrections\": n_role_corrections,"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/step3_benchmark.py",
+      "part": "file",
+      "line": 30,
+      "text": "def apply_wt_role_corrections(wells: pd.DataFrame, corrections: list[dict]) -> pd.DataFrame:"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "src/varchamp_imaging/step3_benchmark.py",
+      "part": "file",
+      "line": 379,
+      "text": "    wells = apply_wt_role_corrections(onepercent_wells, params.get(\"wt_role_corrections\", []))"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 46,
+      "text": "                        \"Metadata_orf_id_wt\": orf,"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 137,
+      "text": "def test_optional_site_and_audited_wt_role_corrections_keep_cpc_excluded(tmp_path):"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 140,
+      "text": "        (\"B23\", \"SHOC2\", \"SHOC2\", \"allele\", np.arange(25)),"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 141,
+      "text": "        (\"N19\", \"SHOC2_Ser2Gly\", \"SHOC2\", \"allele\", np.arange(25) + 10),"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 156,
+      "text": "                    \"Metadata_orf_id_wt\": 100,"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 167,
+      "text": "            \"Gene\": [\"SHOC2\", \"PMP22\"],"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 168,
+      "text": "            \"gene_variant\": [\"SHOC2_Ser2Gly\", \"PMP22_Cys109Arg\"],"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 179,
+      "text": "        \"wt_role_corrections\": {"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 180,
+      "text": "            \"Batch_13/P1/B23\": {\"gene\": \"SHOC2\", \"original_role\": \"allele\", \"corrected_role\": \"disease_wt\"}"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 184,
+      "text": "    assert res[\"n_wt_role_corrections\"] == 1"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 188,
+      "text": "    assert pairs.loc[pairs.gene.eq(\"SHOC2\"), \"status\"].eq(\"eligible\").all()"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 204,
+      "text": "    assert (\"SHOC2\", \"SHOC2 S2G\") in mat.index"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_onepercent.py",
+      "part": "file",
+      "line": 209,
+      "text": "        \"wt_role_corrections\": {"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_step3_benchmark.py",
+      "part": "file",
+      "line": 6,
+      "text": "    apply_wt_role_corrections,"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_step3_benchmark.py",
+      "part": "file",
+      "line": 21,
+      "text": "def test_apply_wt_role_corrections_only_updates_bare_gene_wells():"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_step3_benchmark.py",
+      "part": "file",
+      "line": 24,
+      "text": "            {\"gene\": \"LMNA\", \"allele\": \"LMNA\", \"well\": \"O05\", \"role\": \"allele\"},"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_step3_benchmark.py",
+      "part": "file",
+      "line": 25,
+      "text": "            {\"gene\": \"LMNA\", \"allele\": \"LMNA_Arg41His\", \"well\": \"O05\", \"role\": \"allele\"},"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_step3_benchmark.py",
+      "part": "file",
+      "line": 26,
+      "text": "            {\"gene\": \"RAF1\", \"allele\": \"RAF1\", \"well\": \"A06\", \"role\": \"allele\"},"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_step3_benchmark.py",
+      "part": "file",
+      "line": 27,
+      "text": "            {\"gene\": \"RAF1\", \"allele\": \"RAF1\", \"well\": \"Z99\", \"role\": \"allele\"},"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_step3_benchmark.py",
+      "part": "file",
+      "line": 30,
+      "text": "    fixed = apply_wt_role_corrections("
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_step3_benchmark.py",
+      "part": "file",
+      "line": 33,
+      "text": "            {\"gene\": \"LMNA\", \"wells\": [\"O05\"], \"original_role\": \"allele\", \"corrected_role\": \"disease_wt\"},"
+    },
+    {
+      "repository": "varchamp_imaging",
+      "path": "tests/test_step3_benchmark.py",
+      "part": "file",
+      "line": 34,
+      "text": "            {\"gene\": \"RAF1\", \"wells\": [\"A06\"], \"original_role\": \"allele\", \"corrected_role\": \"disease_wt\"},"
+    }
+  ],
+  "metrics": [
+    {
+      "path": "2.snakemake_pipeline/outputs/classification_analyses/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "sha256": "a3641228b96c62b00512912a094d5fe387f750b88bf8a1ba86156c3dcf7907c9",
+      "experimental_rows": 8100,
+      "mutant_as_reference_rows": 0,
+      "focus_genes": []
+    },
+    {
+      "path": "2.snakemake_pipeline/outputs/classification_analyses/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "sha256": "edfe32ff8670dca438a14b8b0c62221750c6386cbf762f33837bb83611d99f76",
+      "experimental_rows": 6900,
+      "mutant_as_reference_rows": 0,
+      "focus_genes": []
+    },
+    {
+      "path": "2.snakemake_pipeline/outputs/classification_analyses/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "sha256": "da96c7b48278a4f7fb541c4333bc10474f06190724f1873a2b72aac6dec54b66",
+      "experimental_rows": 480,
+      "mutant_as_reference_rows": 0,
+      "focus_genes": []
+    },
+    {
+      "path": "2.snakemake_pipeline/outputs/classification_analyses/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "sha256": "65fbe98c34d5f3a9768816b4438c097212644bb311d1807cf89a5238ef7bf512",
+      "experimental_rows": 480,
+      "mutant_as_reference_rows": 0,
+      "focus_genes": []
+    },
+    {
+      "path": "2.snakemake_pipeline/outputs/classification_analyses/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "sha256": "9b75243fc4fc2c3b4abbd6f33008600482162952709c2d64c27a3cbcd6606701",
+      "experimental_rows": 17065,
+      "mutant_as_reference_rows": 0,
+      "focus_genes": [
+        {
+          "gene": "SHOC2",
+          "classifier_rows": 280,
+          "variants": 14,
+          "wt_wells": [
+            "B23"
+          ]
+        },
+        {
+          "gene": "LMNA",
+          "classifier_rows": 100,
+          "variants": 5,
+          "wt_wells": [
+            "O05"
+          ]
+        },
+        {
+          "gene": "RAF1",
+          "classifier_rows": 780,
+          "variants": 13,
+          "wt_wells": [
+            "A06",
+            "C06",
+            "N17"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "2.snakemake_pipeline/outputs/classification_analyses/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "sha256": "5eec85f0e4e7b684cd8179ef5f24eb896ae18d766fcdf64b73afd858d9e104ee",
+      "experimental_rows": 16995,
+      "mutant_as_reference_rows": 0,
+      "focus_genes": [
+        {
+          "gene": "SHOC2",
+          "classifier_rows": 280,
+          "variants": 14,
+          "wt_wells": [
+            "B23"
+          ]
+        },
+        {
+          "gene": "LMNA",
+          "classifier_rows": 100,
+          "variants": 5,
+          "wt_wells": [
+            "O05"
+          ]
+        },
+        {
+          "gene": "RAF1",
+          "classifier_rows": 780,
+          "variants": 13,
+          "wt_wells": [
+            "A06",
+            "C06",
+            "N17"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "2.snakemake_pipeline/outputs/classification_analyses/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "sha256": "73ff788185367665f66f92dee446fbef7b55cace76f79cafce34c6dd22f20291",
+      "experimental_rows": 3355,
+      "mutant_as_reference_rows": 0,
+      "focus_genes": []
+    },
+    {
+      "path": "2.snakemake_pipeline/outputs/classification_analyses/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "sha256": "436885312556953105cb8fc2207ff60ced9c9ac8376275fc7ac0990076858800",
+      "experimental_rows": 3440,
+      "mutant_as_reference_rows": 0,
+      "focus_genes": []
+    },
+    {
+      "path": "2.snakemake_pipeline/outputs/classification_analyses/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "sha256": "02216db712e2c1ee0e8020332c53e7b498c22ad7fd39f9c65317b98e1746b945",
+      "experimental_rows": 8015,
+      "mutant_as_reference_rows": 0,
+      "focus_genes": []
+    },
+    {
+      "path": "2.snakemake_pipeline/outputs/classification_analyses/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells/metrics.csv",
+      "sha256": "3518fe71bce9531db6adf0923a975f9dcb3a72063f1e26547fe51dc4f680c17c",
+      "experimental_rows": 7935,
+      "mutant_as_reference_rows": 0,
+      "focus_genes": []
+    }
+  ],
+  "caches": [
+    {
+      "path": "2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv",
+      "sha256": "59fc9b510b20d7258817a10cf636138ffe0b2002be7dbdde1eb73b6af796ceea",
+      "rows": 5420,
+      "bare_wt_marked_allele": 10
+    },
+    {
+      "path": "3.downstream_analyses/inputs/1.plate_well_qc_metrics/allele_meta_df.parquet",
+      "sha256": "a0137cb391bd4e3853766be3378a5bed15796a68c842d889c023631b4215ae08",
+      "rows": 6218,
+      "bare_wt_marked_allele": 10
+    },
+    {
+      "path": "3.downstream_analyses/outputs/0.img_metadata_qc/img_well_qc_sum_df.parquet",
+      "sha256": "8b475025b3b72e4939afa4247dc5d1ea6b8a4cccc55bd76ec1aa21bdb9eacfdc",
+      "rows": 103560,
+      "bare_wt_marked_allele": 200
+    }
+  ],
+  "migration_checks": {
+    "already_corrected_input_rejected_by_old_override": "WT role correction mismatch for batch/plate/B23: observed (SHOC2, SHOC2, disease_wt) vs expected {'gene': 'SHOC2', 'original_role': 'allele', 'corrected_role': 'disease_wt'}",
+    "cleaned_profile_rejected_by_current_reader": "No match for FieldRef.Name(Metadata_orf_id_wt) in Metadata_Plate: string\nMetadata_Well: string\nMetadata_ImageNumber: string\nMetadata_ObjectNumber: string\nMetadata_gene_allele: string\nMetadata_symbol: string\nMetadata_node_type: string\n__fragment_index: int32\n__batch_index: int32\n__last_in_fragment: bool\n__filename: string"
+  },
+  "downstream_wells": {
+    "path": "/work/users/rshen/varchamp/onepercent/analyses/varchamp_imaging/data/processed/1.02-rs-img-joint-profiles/wells.csv",
+    "sha256": "5d1d50e739e185fb90c1b3987256f3ec7735b57dbeac894518df33bc0410169f",
+    "focus_roles": [
+      {
+        "gene": "LMNA",
+        "role": "allele",
+        "original_role": "allele",
+        "role_corrected": false,
+        "len": 8
+      },
+      {
+        "gene": "RAF1",
+        "role": "allele",
+        "original_role": "allele",
+        "role_corrected": false,
+        "len": 24
+      },
+      {
+        "gene": "SHOC2",
+        "role": "disease_wt",
+        "original_role": "allele",
+        "role_corrected": true,
+        "len": 8
+      },
+      {
+        "gene": "SHOC2",
+        "role": "disease_wt",
+        "original_role": "disease_wt",
+        "role_corrected": false,
+        "len": 8
+      }
+    ]
+  },
+  "scope_counts": {
+    "2025_varchamp_snakemake": 88,
+    "varchamp_imaging": 47
+  }
+}

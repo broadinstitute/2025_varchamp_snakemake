@@ -1,0 +1,52 @@
+{
+  "status": "audit_only_no_metadata_or_pipeline_changes",
+  "scope": {
+    "upstream_source_config_notebook_files_scanned": 88,
+    "varchamp_imaging_source_config_notebook_files_scanned": 47,
+    "upstream_code_notebooks_scanned": 17,
+    "platemap_rows_examined": 7448,
+    "batch_directories_examined": 12,
+    "release_batch_rows": 5754,
+    "release_batches": [7, 8, 11, 12, 13, 14, 15, 16],
+    "parquet_metadata_projections": 24,
+    "standard_classification_metric_tables": 10,
+    "profile_measurement_values_or_full_parquet_hashes_checked": false,
+    "aws_calls": false,
+    "downstream_notebooks_executed": false
+  },
+  "main_answer": "The final bare-gene identities are present, but 10 B13/14 platemap records still label SHOC2, LMNA and RAF1 wild types as allele. Early/unpruned profiles preserve these roles; the final cell-filtering step corrects them. Rerunning unchanged code does not remove the need for corrections in unpruned-profile consumers.",
+  "known_wrong_roles": [
+    {"batches": [13, 14], "plate": "P1", "gene": "SHOC2", "wells": ["B23"], "current": "allele", "expected_from_final_identity": "disease_wt"},
+    {"batches": [13, 14], "plate": "P1", "gene": "RAF1", "wells": ["A06", "C06", "N17"], "current": "allele", "expected_from_final_identity": "disease_wt"},
+    {"batches": [13, 14], "plate": "P2", "gene": "LMNA", "wells": ["O05"], "current": "allele", "expected_from_final_identity": "disease_wt"}
+  ],
+  "evidence": {
+    "platemaps_and_corrected_exports_wrong_role_records": 10,
+    "unpruned_plate_well_records_wrong_role": 40,
+    "final_filtered_plate_well_records_wrong_role": 0,
+    "all_24_profile_identity_mismatches_against_current_platemaps": 0,
+    "combined_tsv_wrong_role_rows": 10,
+    "allele_metadata_cache_wrong_role_rows": 10,
+    "image_qc_cache_wrong_role_rows": 200,
+    "classification_per_batch_13_or_14": {
+      "SHOC2": {"variants_with_true_wt_classifiers": 14, "metric_rows": 280},
+      "LMNA": {"variants_with_true_wt_classifiers": 5, "metric_rows": 100},
+      "RAF1": {"variants_with_true_wt_classifiers": 13, "metric_rows": 780}
+    },
+    "mutant_as_reference_rows_in_10_standard_metric_tables": 0,
+    "late_role_recomputation_identical_to_baseline_47809d8": true,
+    "metadata_columns_py_tracked_and_clean": true
+  },
+  "findings": [
+    {"priority": "fix_before_new_export", "issue": "WT roles corrected too late and permitted as validation warnings", "locations": ["0.allele_data_qc/scripts/1_allele_seq_confirmation.ipynb cell 4", "0.allele_data_qc/scripts/validate_metadata.py:74", "2.snakemake_pipeline/preprocess/annotate.py", "2.snakemake_pipeline/preprocess/filter.py:67"], "minimal_fix": "Correct the 10 agreed role records in the reproducible QC export, synchronize active platemaps and derived metadata, and reject non-control bare-gene WT rows tagged allele before exporting any profile stage. Do not change final gene/allele identities or blindly overwrite control labels."},
+    {"priority": "fix_before_downstream_refresh", "issue": "Downstream still requires deprecated Metadata_orf_id_wt", "location": "../varchamp_imaging/src/varchamp_imaging/onepercent.py:29,158-159,233", "reproduced": true, "minimal_fix": "Remove the requirement for obsolete platemap ORF annotations or treat that diagnostic as optional/unknown. Retain required identity fields and do not restore stale IDs."},
+    {"priority": "fix_with_new_input_pins", "issue": "Existing SHOC2 override rejects already-corrected upstream roles", "location": "../varchamp_imaging/src/varchamp_imaging/onepercent.py:110-134", "reproduced": true, "minimal_fix": "Retire WT overrides in the new-data configuration after verifying new metadata and updating source SHA256 pins. Keep original configuration and artifacts recoverable for old pinned releases."},
+    {"priority": "policy_review_not_automatic_relabeling", "issue": "68 additional well records differ between source control roles and final configured analytical roles", "examples": ["B7/8 PLP1 and PMP22: disease_wt to cPC", "B7/8 Renilla: cNC to disease_wt because no cNC branch/config exists", "B13/14 KRAS and ADA: disease_wt to cPC", "B13/14 GMPPB, DCX, AGXT and GSS: cPC to disease_wt", "B11/12 cPC conversions were already accepted by owner for classification"], "minimal_fix": "Document and consistently apply each consumer's intended control/reference policy. Do not blanket-copy final classifier roles into all upstream metadata: that could change the strict downstream WT pools and cohort coverage."},
+    {"priority": "deferred_batches_only", "issue": "B18/19 still have 67 noncanonical uppercase GBA substitution labels each and conflicting USP10 residue annotations at G13/I13", "minimal_fix": "Keep outside the current release. Resolve sequence/transcript evidence before identity edits; do not infer a residue-position swap from obsolete ancillary fields."}
+  ],
+  "already_corrected": ["WTPMP22/PMP22", "ALKT1151M/ALK_Thr1151Met", "KLH3/KHL3 to KLHL3", "MVK_Thr243IIe spelling and owner-approved Ile268Thr exclusion", "B15/16 ALK_Arg1275Gln PC assignment", "TPM1 finalized WT/variant identities; retain them"],
+  "external_source_corrections": "Seven Lacoste identity corrections belong to cpg0026, not this cpg0020 metadata release; keep their separate source audit.",
+  "publication_consequence": "Do not resume the old approved S3 manifest if the WT-role corrections are adopted. Its sealed payload still contains the wrong early-stage roles. Generate and review a fresh manifest after source/export/mirror synchronization.",
+  "run_provenance_caveat": "Nov 27-28 logs predate the Dec 6 commits, but commit dates do not establish when uncommitted code was used. Current output identities agree with current finalized metadata; final WT role computation already existed in baseline 47809d8. No launch-time cryptographic attestation or numerical rerun equivalence is claimed.",
+  "not_checked": ["Physical clone truth or complete resequencing history", "Raw TIFF QC and image measurement recomputation", "Full large profile file SHA256s and all feature values", "Every downstream score/hit after hypothetical corrections", "Remote CPG state beyond previously recorded failed upload verification", "Policy choices for all cPC/cNC reference pools"]
+}

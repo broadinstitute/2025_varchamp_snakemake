@@ -1,0 +1,2882 @@
+[
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A01",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1",
+    "Metadata_node_type": "disease_wt",
+    "cells": 688
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A02",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1",
+    "Metadata_node_type": "disease_wt",
+    "cells": 616
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A03",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ala681Thr",
+    "Metadata_node_type": "allele",
+    "cells": 802
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A04",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ala681Thr",
+    "Metadata_node_type": "allele",
+    "cells": 761
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A05",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys618Arg",
+    "Metadata_node_type": "allele",
+    "cells": 837
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A06",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys618Arg",
+    "Metadata_node_type": "allele",
+    "cells": 728
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A07",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 564
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A08",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 445
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A09",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 621
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A10",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 581
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A11",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 378
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A12",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 411
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A13",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 320
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A14",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 304
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A15",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 595
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A16",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 562
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A17",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_His245Arg",
+    "Metadata_node_type": "allele",
+    "cells": 615
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A18",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_His245Arg",
+    "Metadata_node_type": "allele",
+    "cells": 552
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Met443Arg",
+    "Metadata_node_type": "allele",
+    "cells": 413
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Met443Arg",
+    "Metadata_node_type": "allele",
+    "cells": 421
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A21",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Val451Ile",
+    "Metadata_node_type": "allele",
+    "cells": 431
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A22",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Val451Ile",
+    "Metadata_node_type": "allele",
+    "cells": 446
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A23",
+    "Metadata_symbol": "KLHL3",
+    "Metadata_gene_allele": "KLHL3",
+    "Metadata_node_type": "cPC",
+    "cells": 379
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "A24",
+    "Metadata_symbol": "KLHL3",
+    "Metadata_gene_allele": "KLHL3",
+    "Metadata_node_type": "cPC",
+    "cells": 396
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B01",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1",
+    "Metadata_node_type": "disease_wt",
+    "cells": 591
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B02",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1",
+    "Metadata_node_type": "disease_wt",
+    "cells": 735
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B03",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ala681Thr",
+    "Metadata_node_type": "allele",
+    "cells": 911
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B04",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ala681Thr",
+    "Metadata_node_type": "allele",
+    "cells": 758
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B05",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys618Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1147
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B06",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys618Arg",
+    "Metadata_node_type": "allele",
+    "cells": 858
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B07",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 904
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B08",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 637
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B09",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 646
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B10",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 588
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B11",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 593
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B12",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 495
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B13",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 447
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B14",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 282
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B15",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 641
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B16",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 443
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B17",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_His245Arg",
+    "Metadata_node_type": "allele",
+    "cells": 697
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B18",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_His245Arg",
+    "Metadata_node_type": "allele",
+    "cells": 673
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Met443Arg",
+    "Metadata_node_type": "allele",
+    "cells": 541
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Met443Arg",
+    "Metadata_node_type": "allele",
+    "cells": 458
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B21",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Val451Ile",
+    "Metadata_node_type": "allele",
+    "cells": 619
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B22",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Val451Ile",
+    "Metadata_node_type": "allele",
+    "cells": 488
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B23",
+    "Metadata_symbol": "KLHL3",
+    "Metadata_gene_allele": "KLHL3",
+    "Metadata_node_type": "cPC",
+    "cells": 425
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "B24",
+    "Metadata_symbol": "KLHL3",
+    "Metadata_gene_allele": "KLHL3",
+    "Metadata_node_type": "cPC",
+    "cells": 365
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C01",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 360
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C02",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 366
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C03",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1351
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C04",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1102
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C05",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys670Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1330
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C06",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys670Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1179
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C07",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 209
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C08",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 245
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C09",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1338
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C10",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1293
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C11",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Pro288Leu",
+    "Metadata_node_type": "allele",
+    "cells": 1426
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C12",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Pro288Leu",
+    "Metadata_node_type": "allele",
+    "cells": 1318
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg292Cys",
+    "Metadata_node_type": "allele",
+    "cells": 842
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg292Cys",
+    "Metadata_node_type": "allele",
+    "cells": 737
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asn548Asp",
+    "Metadata_node_type": "allele",
+    "cells": 1025
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asn548Asp",
+    "Metadata_node_type": "allele",
+    "cells": 912
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C17",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Leu183Pro",
+    "Metadata_node_type": "allele",
+    "cells": 527
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C18",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Leu183Pro",
+    "Metadata_node_type": "allele",
+    "cells": 400
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro335Leu",
+    "Metadata_node_type": "allele",
+    "cells": 525
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro335Leu",
+    "Metadata_node_type": "allele",
+    "cells": 576
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C21",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Gly544Asp",
+    "Metadata_node_type": "allele",
+    "cells": 2070
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C22",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Gly544Asp",
+    "Metadata_node_type": "allele",
+    "cells": 1571
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C23",
+    "Metadata_symbol": "KLHL3",
+    "Metadata_gene_allele": "KLHL3_Cys164Phe",
+    "Metadata_node_type": "cPC",
+    "cells": 457
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "C24",
+    "Metadata_symbol": "KLHL3",
+    "Metadata_gene_allele": "KLHL3_Cys164Phe",
+    "Metadata_node_type": "cPC",
+    "cells": 342
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D01",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 344
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D02",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 367
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D03",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1358
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D04",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1255
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D05",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys670Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1296
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D06",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys670Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1260
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D07",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 219
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D08",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 232
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D09",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1624
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D10",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 902
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D11",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Pro288Leu",
+    "Metadata_node_type": "allele",
+    "cells": 2021
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D12",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Pro288Leu",
+    "Metadata_node_type": "allele",
+    "cells": 1571
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg292Cys",
+    "Metadata_node_type": "allele",
+    "cells": 935
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg292Cys",
+    "Metadata_node_type": "allele",
+    "cells": 761
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asn548Asp",
+    "Metadata_node_type": "allele",
+    "cells": 1501
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asn548Asp",
+    "Metadata_node_type": "allele",
+    "cells": 1052
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D17",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Leu183Pro",
+    "Metadata_node_type": "allele",
+    "cells": 576
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D18",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Leu183Pro",
+    "Metadata_node_type": "allele",
+    "cells": 530
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro335Leu",
+    "Metadata_node_type": "allele",
+    "cells": 778
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro335Leu",
+    "Metadata_node_type": "allele",
+    "cells": 532
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D21",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Gly544Asp",
+    "Metadata_node_type": "allele",
+    "cells": 1731
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D22",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Gly544Asp",
+    "Metadata_node_type": "allele",
+    "cells": 1683
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D23",
+    "Metadata_symbol": "KLHL3",
+    "Metadata_gene_allele": "KLHL3_Cys164Phe",
+    "Metadata_node_type": "cPC",
+    "cells": 581
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "D24",
+    "Metadata_symbol": "KLHL3",
+    "Metadata_gene_allele": "KLHL3_Cys164Phe",
+    "Metadata_node_type": "cPC",
+    "cells": 416
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E01",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1568
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E02",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1270
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E03",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 988
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E04",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 972
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E05",
+    "Metadata_symbol": "EGFP",
+    "Metadata_gene_allele": "EGFP",
+    "Metadata_node_type": "TC",
+    "cells": 13
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E06",
+    "Metadata_symbol": "EGFP",
+    "Metadata_gene_allele": "EGFP",
+    "Metadata_node_type": "TC",
+    "cells": 10
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E07",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Val185Gly",
+    "Metadata_node_type": "allele",
+    "cells": 2033
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E08",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Val185Gly",
+    "Metadata_node_type": "allele",
+    "cells": 1864
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E09",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser44Phe",
+    "Metadata_node_type": "allele",
+    "cells": 1673
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E10",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser44Phe",
+    "Metadata_node_type": "allele",
+    "cells": 1508
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E11",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Thr243Ile",
+    "Metadata_node_type": "allele",
+    "cells": 1160
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E12",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Thr243Ile",
+    "Metadata_node_type": "allele",
+    "cells": 1318
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg305Gln",
+    "Metadata_node_type": "allele",
+    "cells": 723
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg305Gln",
+    "Metadata_node_type": "allele",
+    "cells": 736
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asp207Asn",
+    "Metadata_node_type": "allele",
+    "cells": 1169
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asp207Asn",
+    "Metadata_node_type": "allele",
+    "cells": 1058
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E17",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Leu256Pro",
+    "Metadata_node_type": "allele",
+    "cells": 899
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E18",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Leu256Pro",
+    "Metadata_node_type": "allele",
+    "cells": 737
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E19",
+    "Metadata_symbol": "PRKACB",
+    "Metadata_gene_allele": "PRKACB",
+    "Metadata_node_type": "NC",
+    "cells": 1050
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E20",
+    "Metadata_symbol": "PRKACB",
+    "Metadata_gene_allele": "PRKACB",
+    "Metadata_node_type": "NC",
+    "cells": 1024
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E21",
+    "Metadata_symbol": "HPRT1",
+    "Metadata_gene_allele": "HPRT1",
+    "Metadata_node_type": "cPC",
+    "cells": 2166
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "E22",
+    "Metadata_symbol": "HPRT1",
+    "Metadata_gene_allele": "HPRT1",
+    "Metadata_node_type": "cPC",
+    "cells": 1668
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F01",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1430
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F02",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1438
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F03",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1127
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F04",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1002
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F05",
+    "Metadata_symbol": "EGFP",
+    "Metadata_gene_allele": "EGFP",
+    "Metadata_node_type": "TC",
+    "cells": 18
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F06",
+    "Metadata_symbol": "EGFP",
+    "Metadata_gene_allele": "EGFP",
+    "Metadata_node_type": "TC",
+    "cells": 6
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F07",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Val185Gly",
+    "Metadata_node_type": "allele",
+    "cells": 1348
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F08",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Val185Gly",
+    "Metadata_node_type": "allele",
+    "cells": 2020
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F09",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser44Phe",
+    "Metadata_node_type": "allele",
+    "cells": 1832
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F10",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser44Phe",
+    "Metadata_node_type": "allele",
+    "cells": 1684
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F11",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Thr243Ile",
+    "Metadata_node_type": "allele",
+    "cells": 1628
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F12",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Thr243Ile",
+    "Metadata_node_type": "allele",
+    "cells": 1221
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg305Gln",
+    "Metadata_node_type": "allele",
+    "cells": 860
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg305Gln",
+    "Metadata_node_type": "allele",
+    "cells": 872
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asp207Asn",
+    "Metadata_node_type": "allele",
+    "cells": 1263
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asp207Asn",
+    "Metadata_node_type": "allele",
+    "cells": 1136
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F17",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Leu256Pro",
+    "Metadata_node_type": "allele",
+    "cells": 1072
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F18",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Leu256Pro",
+    "Metadata_node_type": "allele",
+    "cells": 879
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F19",
+    "Metadata_symbol": "PRKACB",
+    "Metadata_gene_allele": "PRKACB",
+    "Metadata_node_type": "NC",
+    "cells": 1152
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F20",
+    "Metadata_symbol": "PRKACB",
+    "Metadata_gene_allele": "PRKACB",
+    "Metadata_node_type": "NC",
+    "cells": 971
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F21",
+    "Metadata_symbol": "HPRT1",
+    "Metadata_gene_allele": "HPRT1",
+    "Metadata_node_type": "cPC",
+    "cells": 1540
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "F22",
+    "Metadata_symbol": "HPRT1",
+    "Metadata_gene_allele": "HPRT1",
+    "Metadata_node_type": "cPC",
+    "cells": 1648
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G01",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 958
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G02",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 860
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G03",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Cys680Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1056
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G04",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Cys680Arg",
+    "Metadata_node_type": "allele",
+    "cells": 782
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G05",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1082
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G06",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1342
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G07",
+    "Metadata_symbol": "ALK",
+    "Metadata_gene_allele": "ALK",
+    "Metadata_node_type": "PC",
+    "cells": 660
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G08",
+    "Metadata_symbol": "ALK",
+    "Metadata_gene_allele": "ALK",
+    "Metadata_node_type": "PC",
+    "cells": 754
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G09",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK",
+    "Metadata_node_type": "disease_wt",
+    "cells": 1280
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G10",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK",
+    "Metadata_node_type": "disease_wt",
+    "cells": 1412
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G11",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 9
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G12",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 16
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406Cys",
+    "Metadata_node_type": "allele",
+    "cells": 703
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406Cys",
+    "Metadata_node_type": "allele",
+    "cells": 797
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asp238Glu",
+    "Metadata_node_type": "allele",
+    "cells": 430
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asp238Glu",
+    "Metadata_node_type": "allele",
+    "cells": 425
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G17",
+    "Metadata_symbol": "SLIRP",
+    "Metadata_gene_allele": "SLIRP",
+    "Metadata_node_type": "NC",
+    "cells": 482
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G18",
+    "Metadata_symbol": "SLIRP",
+    "Metadata_gene_allele": "SLIRP",
+    "Metadata_node_type": "NC",
+    "cells": 480
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro462Leu",
+    "Metadata_node_type": "allele",
+    "cells": 822
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro462Leu",
+    "Metadata_node_type": "allele",
+    "cells": 832
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G21",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 576
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "G22",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 478
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H01",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1055
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H02",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 719
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H03",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Cys680Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1254
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H04",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Cys680Arg",
+    "Metadata_node_type": "allele",
+    "cells": 796
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H05",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1626
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H06",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1431
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H07",
+    "Metadata_symbol": "ALK",
+    "Metadata_gene_allele": "ALK",
+    "Metadata_node_type": "PC",
+    "cells": 842
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H08",
+    "Metadata_symbol": "ALK",
+    "Metadata_gene_allele": "ALK",
+    "Metadata_node_type": "PC",
+    "cells": 646
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H09",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK",
+    "Metadata_node_type": "disease_wt",
+    "cells": 1808
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H10",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK",
+    "Metadata_node_type": "disease_wt",
+    "cells": 1241
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H11",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 7
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H12",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 5
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406Cys",
+    "Metadata_node_type": "allele",
+    "cells": 1064
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406Cys",
+    "Metadata_node_type": "allele",
+    "cells": 860
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asp238Glu",
+    "Metadata_node_type": "allele",
+    "cells": 581
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Asp238Glu",
+    "Metadata_node_type": "allele",
+    "cells": 585
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H17",
+    "Metadata_symbol": "SLIRP",
+    "Metadata_gene_allele": "SLIRP",
+    "Metadata_node_type": "NC",
+    "cells": 721
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H18",
+    "Metadata_symbol": "SLIRP",
+    "Metadata_gene_allele": "SLIRP",
+    "Metadata_node_type": "NC",
+    "cells": 591
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro462Leu",
+    "Metadata_node_type": "allele",
+    "cells": 1077
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro462Leu",
+    "Metadata_node_type": "allele",
+    "cells": 1022
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H21",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1127
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "H22",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 530
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I01",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Cys39Tyr",
+    "Metadata_node_type": "allele",
+    "cells": 745
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I02",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Cys39Tyr",
+    "Metadata_node_type": "allele",
+    "cells": 691
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I03",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Gln701His",
+    "Metadata_node_type": "allele",
+    "cells": 1001
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I04",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Gln701His",
+    "Metadata_node_type": "allele",
+    "cells": 1020
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I05",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser508Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1443
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I06",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser508Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1264
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I07",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Asp485Glu",
+    "Metadata_node_type": "allele",
+    "cells": 385
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I08",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Asp485Glu",
+    "Metadata_node_type": "allele",
+    "cells": 389
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I09",
+    "Metadata_symbol": "ALK",
+    "Metadata_gene_allele": "ALK_Arg1275Gln",
+    "Metadata_node_type": "PC",
+    "cells": 597
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I10",
+    "Metadata_symbol": "ALK",
+    "Metadata_gene_allele": "ALK_Arg1275Gln",
+    "Metadata_node_type": "PC",
+    "cells": 526
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I11",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 506
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I12",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 433
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406His",
+    "Metadata_node_type": "allele",
+    "cells": 735
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406His",
+    "Metadata_node_type": "allele",
+    "cells": 717
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I15",
+    "Metadata_symbol": "RHEB",
+    "Metadata_gene_allele": "RHEB",
+    "Metadata_node_type": "NC",
+    "cells": 723
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I16",
+    "Metadata_symbol": "RHEB",
+    "Metadata_gene_allele": "RHEB",
+    "Metadata_node_type": "NC",
+    "cells": 670
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I17",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 240
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I18",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 214
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro480Leu",
+    "Metadata_node_type": "allele",
+    "cells": 884
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro480Leu",
+    "Metadata_node_type": "allele",
+    "cells": 857
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I21",
+    "Metadata_symbol": "AGXT",
+    "Metadata_gene_allele": "AGXT",
+    "Metadata_node_type": "cPC",
+    "cells": 539
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "I22",
+    "Metadata_symbol": "AGXT",
+    "Metadata_gene_allele": "AGXT",
+    "Metadata_node_type": "cPC",
+    "cells": 472
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J01",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Cys39Tyr",
+    "Metadata_node_type": "allele",
+    "cells": 673
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J02",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Cys39Tyr",
+    "Metadata_node_type": "allele",
+    "cells": 768
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J03",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Gln701His",
+    "Metadata_node_type": "allele",
+    "cells": 1046
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J04",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Gln701His",
+    "Metadata_node_type": "allele",
+    "cells": 1002
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J05",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser508Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1659
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J06",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser508Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1375
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J07",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Asp485Glu",
+    "Metadata_node_type": "allele",
+    "cells": 379
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J08",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Asp485Glu",
+    "Metadata_node_type": "allele",
+    "cells": 365
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J09",
+    "Metadata_symbol": "ALK",
+    "Metadata_gene_allele": "ALK_Arg1275Gln",
+    "Metadata_node_type": "PC",
+    "cells": 521
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J10",
+    "Metadata_symbol": "ALK",
+    "Metadata_gene_allele": "ALK_Arg1275Gln",
+    "Metadata_node_type": "PC",
+    "cells": 517
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J11",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 529
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J12",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 527
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406His",
+    "Metadata_node_type": "allele",
+    "cells": 1056
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406His",
+    "Metadata_node_type": "allele",
+    "cells": 769
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J15",
+    "Metadata_symbol": "RHEB",
+    "Metadata_gene_allele": "RHEB",
+    "Metadata_node_type": "NC",
+    "cells": 862
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J16",
+    "Metadata_symbol": "RHEB",
+    "Metadata_gene_allele": "RHEB",
+    "Metadata_node_type": "NC",
+    "cells": 812
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J17",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 238
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J18",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 232
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro480Leu",
+    "Metadata_node_type": "allele",
+    "cells": 1021
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Pro480Leu",
+    "Metadata_node_type": "allele",
+    "cells": 813
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J21",
+    "Metadata_symbol": "AGXT",
+    "Metadata_gene_allele": "AGXT",
+    "Metadata_node_type": "cPC",
+    "cells": 509
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "J22",
+    "Metadata_symbol": "AGXT",
+    "Metadata_gene_allele": "AGXT",
+    "Metadata_node_type": "cPC",
+    "cells": 446
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K01",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Asn",
+    "Metadata_node_type": "allele",
+    "cells": 132
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K02",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Asn",
+    "Metadata_node_type": "allele",
+    "cells": 116
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K03",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_His318Gln",
+    "Metadata_node_type": "allele",
+    "cells": 819
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K04",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_His318Gln",
+    "Metadata_node_type": "allele",
+    "cells": 884
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K05",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1247
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K06",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1334
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K07",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys751Arg",
+    "Metadata_node_type": "allele",
+    "cells": 591
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K08",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys751Arg",
+    "Metadata_node_type": "allele",
+    "cells": 525
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K09",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Asn301Thr",
+    "Metadata_node_type": "allele",
+    "cells": 1245
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K10",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Asn301Thr",
+    "Metadata_node_type": "allele",
+    "cells": 845
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K11",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 7
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K12",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 11
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K13",
+    "Metadata_symbol": "MAPK9",
+    "Metadata_gene_allele": "MAPK9",
+    "Metadata_node_type": "NC",
+    "cells": 1338
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K14",
+    "Metadata_symbol": "MAPK9",
+    "Metadata_gene_allele": "MAPK9",
+    "Metadata_node_type": "NC",
+    "cells": 980
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Cys354Arg",
+    "Metadata_node_type": "allele",
+    "cells": 912
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Cys354Arg",
+    "Metadata_node_type": "allele",
+    "cells": 715
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K17",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 842
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K18",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 773
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K19",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 750
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K20",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 752
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K21",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 626
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "K22",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 551
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L01",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Asn",
+    "Metadata_node_type": "allele",
+    "cells": 169
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L02",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Asn",
+    "Metadata_node_type": "allele",
+    "cells": 132
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L03",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_His318Gln",
+    "Metadata_node_type": "allele",
+    "cells": 1275
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L04",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_His318Gln",
+    "Metadata_node_type": "allele",
+    "cells": 952
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L05",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 716
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L06",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1156
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L07",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys751Arg",
+    "Metadata_node_type": "allele",
+    "cells": 609
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L08",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Lys751Arg",
+    "Metadata_node_type": "allele",
+    "cells": 481
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L09",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Asn301Thr",
+    "Metadata_node_type": "allele",
+    "cells": 1226
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L10",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Asn301Thr",
+    "Metadata_node_type": "allele",
+    "cells": 1091
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L11",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 15
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L12",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 10
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L13",
+    "Metadata_symbol": "MAPK9",
+    "Metadata_gene_allele": "MAPK9",
+    "Metadata_node_type": "NC",
+    "cells": 1612
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L14",
+    "Metadata_symbol": "MAPK9",
+    "Metadata_gene_allele": "MAPK9",
+    "Metadata_node_type": "NC",
+    "cells": 1236
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Cys354Arg",
+    "Metadata_node_type": "allele",
+    "cells": 1086
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Cys354Arg",
+    "Metadata_node_type": "allele",
+    "cells": 971
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L17",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 911
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L18",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 932
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L19",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1049
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L20",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 737
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L21",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 643
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "L22",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 639
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M01",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Met",
+    "Metadata_node_type": "allele",
+    "cells": 1195
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M02",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Met",
+    "Metadata_node_type": "allele",
+    "cells": 923
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M03",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 767
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M04",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 856
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M05",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Asn",
+    "Metadata_node_type": "allele",
+    "cells": 901
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M06",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Asn",
+    "Metadata_node_type": "allele",
+    "cells": 785
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M07",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser295Thr",
+    "Metadata_node_type": "allele",
+    "cells": 242
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M08",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser295Thr",
+    "Metadata_node_type": "allele",
+    "cells": 219
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M09",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 725
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M10",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 834
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M11",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg190Gln",
+    "Metadata_node_type": "allele",
+    "cells": 625
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M12",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg190Gln",
+    "Metadata_node_type": "allele",
+    "cells": 577
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406Leu",
+    "Metadata_node_type": "allele",
+    "cells": 605
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406Leu",
+    "Metadata_node_type": "allele",
+    "cells": 663
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Glu12Asp",
+    "Metadata_node_type": "allele",
+    "cells": 1340
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Glu12Asp",
+    "Metadata_node_type": "allele",
+    "cells": 1389
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M17",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1263
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M18",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1072
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Thr419Met",
+    "Metadata_node_type": "allele",
+    "cells": 848
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Thr419Met",
+    "Metadata_node_type": "allele",
+    "cells": 810
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M21",
+    "Metadata_symbol": "GSS",
+    "Metadata_gene_allele": "GSS",
+    "Metadata_node_type": "cPC",
+    "cells": 569
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "M22",
+    "Metadata_symbol": "GSS",
+    "Metadata_gene_allele": "GSS",
+    "Metadata_node_type": "cPC",
+    "cells": 566
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N01",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Met",
+    "Metadata_node_type": "allele",
+    "cells": 1055
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N02",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Met",
+    "Metadata_node_type": "allele",
+    "cells": 857
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N03",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1237
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N04",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 783
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N05",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Asn",
+    "Metadata_node_type": "allele",
+    "cells": 1061
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N06",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ile36Asn",
+    "Metadata_node_type": "allele",
+    "cells": 828
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N07",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser295Thr",
+    "Metadata_node_type": "allele",
+    "cells": 228
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N08",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Ser295Thr",
+    "Metadata_node_type": "allele",
+    "cells": 239
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N09",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 1079
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N10",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 786
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N11",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg190Gln",
+    "Metadata_node_type": "allele",
+    "cells": 481
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N12",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg190Gln",
+    "Metadata_node_type": "allele",
+    "cells": 632
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406Leu",
+    "Metadata_node_type": "allele",
+    "cells": 899
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg406Leu",
+    "Metadata_node_type": "allele",
+    "cells": 703
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Glu12Asp",
+    "Metadata_node_type": "allele",
+    "cells": 819
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Glu12Asp",
+    "Metadata_node_type": "allele",
+    "cells": 1144
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N17",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 775
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N18",
+    "Metadata_symbol": null,
+    "Metadata_gene_allele": null,
+    "Metadata_node_type": null,
+    "cells": 856
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Thr419Met",
+    "Metadata_node_type": "allele",
+    "cells": 845
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Thr419Met",
+    "Metadata_node_type": "allele",
+    "cells": 587
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N21",
+    "Metadata_symbol": "GSS",
+    "Metadata_gene_allele": "GSS",
+    "Metadata_node_type": "cPC",
+    "cells": 425
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "N22",
+    "Metadata_symbol": "GSS",
+    "Metadata_gene_allele": "GSS",
+    "Metadata_node_type": "cPC",
+    "cells": 446
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O01",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Pro28Leu",
+    "Metadata_node_type": "allele",
+    "cells": 70
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O02",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Pro28Leu",
+    "Metadata_node_type": "allele",
+    "cells": 86
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O03",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Leu653Pro",
+    "Metadata_node_type": "allele",
+    "cells": 977
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O04",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Leu653Pro",
+    "Metadata_node_type": "allele",
+    "cells": 675
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O05",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Pro640Ser",
+    "Metadata_node_type": "allele",
+    "cells": 1278
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O06",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Pro640Ser",
+    "Metadata_node_type": "allele",
+    "cells": 1348
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O07",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Gly147Arg",
+    "Metadata_node_type": "allele",
+    "cells": 439
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O08",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Gly147Arg",
+    "Metadata_node_type": "allele",
+    "cells": 517
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O09",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Ser329Asn",
+    "Metadata_node_type": "allele",
+    "cells": 737
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O10",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Ser329Asn",
+    "Metadata_node_type": "allele",
+    "cells": 830
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O11",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg190Trp",
+    "Metadata_node_type": "allele",
+    "cells": 696
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O12",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg190Trp",
+    "Metadata_node_type": "allele",
+    "cells": 779
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg505His",
+    "Metadata_node_type": "allele",
+    "cells": 602
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg505His",
+    "Metadata_node_type": "allele",
+    "cells": 692
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Gly417Asp",
+    "Metadata_node_type": "allele",
+    "cells": 378
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Gly417Asp",
+    "Metadata_node_type": "allele",
+    "cells": 550
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O17",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Lys333Glu",
+    "Metadata_node_type": "allele",
+    "cells": 522
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O18",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Lys333Glu",
+    "Metadata_node_type": "allele",
+    "cells": 696
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Tyr411His",
+    "Metadata_node_type": "allele",
+    "cells": 610
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Tyr411His",
+    "Metadata_node_type": "allele",
+    "cells": 795
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O21",
+    "Metadata_symbol": "GSS",
+    "Metadata_gene_allele": "GSS_Arg125Cys",
+    "Metadata_node_type": "cPC",
+    "cells": 442
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "O22",
+    "Metadata_symbol": "GSS",
+    "Metadata_gene_allele": "GSS_Arg125Cys",
+    "Metadata_node_type": "cPC",
+    "cells": 513
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P01",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Pro28Leu",
+    "Metadata_node_type": "allele",
+    "cells": 44
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P02",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Pro28Leu",
+    "Metadata_node_type": "allele",
+    "cells": 74
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P03",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Leu653Pro",
+    "Metadata_node_type": "allele",
+    "cells": 887
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P04",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Leu653Pro",
+    "Metadata_node_type": "allele",
+    "cells": 856
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P05",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Pro640Ser",
+    "Metadata_node_type": "allele",
+    "cells": 1314
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P06",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Pro640Ser",
+    "Metadata_node_type": "allele",
+    "cells": 1251
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P07",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Gly147Arg",
+    "Metadata_node_type": "allele",
+    "cells": 381
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P08",
+    "Metadata_symbol": "MLH1",
+    "Metadata_gene_allele": "MLH1_Gly147Arg",
+    "Metadata_node_type": "allele",
+    "cells": 423
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P09",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Ser329Asn",
+    "Metadata_node_type": "allele",
+    "cells": 841
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P10",
+    "Metadata_symbol": "MVK",
+    "Metadata_gene_allele": "MVK_Ser329Asn",
+    "Metadata_node_type": "allele",
+    "cells": 802
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P11",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg190Trp",
+    "Metadata_node_type": "allele",
+    "cells": 913
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P12",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg190Trp",
+    "Metadata_node_type": "allele",
+    "cells": 666
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P13",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg505His",
+    "Metadata_node_type": "allele",
+    "cells": 1049
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P14",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Arg505His",
+    "Metadata_node_type": "allele",
+    "cells": 660
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P15",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Gly417Asp",
+    "Metadata_node_type": "allele",
+    "cells": 737
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P16",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Gly417Asp",
+    "Metadata_node_type": "allele",
+    "cells": 542
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P17",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Lys333Glu",
+    "Metadata_node_type": "allele",
+    "cells": 871
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P18",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Lys333Glu",
+    "Metadata_node_type": "allele",
+    "cells": 611
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P19",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Tyr411His",
+    "Metadata_node_type": "allele",
+    "cells": 777
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P20",
+    "Metadata_symbol": "STXBP1",
+    "Metadata_gene_allele": "STXBP1_Tyr411His",
+    "Metadata_node_type": "allele",
+    "cells": 20
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P21",
+    "Metadata_symbol": "GSS",
+    "Metadata_gene_allele": "GSS_Arg125Cys",
+    "Metadata_node_type": "cPC",
+    "cells": 576
+  },
+  {
+    "Metadata_Plate": "2024-12-09_B11A1R1",
+    "Metadata_Well": "P22",
+    "Metadata_symbol": "GSS",
+    "Metadata_gene_allele": "GSS_Arg125Cys",
+    "Metadata_node_type": "cPC",
+    "cells": 524
+  }
+]
