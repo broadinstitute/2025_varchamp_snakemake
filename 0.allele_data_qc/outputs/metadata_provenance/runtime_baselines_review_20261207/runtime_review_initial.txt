@@ -1,0 +1,24 @@
+1. **[P1] Restore output locking — [run_snakemake_pipeline.sh:61](/tmp/varchamp-runtime-review-393be15/2.snakemake_pipeline/run_snakemake_pipeline.sh:61)**  
+   Adding `--nolock` permits overlapping runs of the same batch, including `--parallel 18 18`. Both processes can delete or overwrite the same Parquet files and classification outputs. Provenance recording provides no exclusion. Remove `--nolock`; Snakemake’s locks already distinguish overlapping file sets from independent batches.
+
+2. **[P1] Terminate and reap conversion children on cancellation — [to_parquet.py:89](/tmp/varchamp-runtime-review-393be15/2.snakemake_pipeline/preprocess/to_parquet.py:89)**  
+   The newly spawned worker has no cancellation or parent-death cleanup. Interrupting the parent’s `join()`, or terminating that parent alone, leaves conversion running against the final output path. It can continue writing while failure cleanup or a retry operates on that path. The synthetic interruption check confirmed no child termination occurs. Add lifecycle handling that stops and reaps the worker before cleanup or retry.
+
+3. **[P2] Preserve the CPU thread limit for GPU classifiers — [classify_helper_func.py:180](/tmp/varchamp-runtime-review-393be15/2.snakemake_pipeline/classification/classify_helper_func.py:180)**  
+   Routing `classifier()` through the GPU implementation replaces the former `n_jobs=2` model with one lacking a CPU thread limit. Existing callers launch multiple fits through `thread_map`, so each GPU fit can also request the available CPU threads. Parallel batches multiply that contention; limiting GPU ordinals to three does not enforce a per-batch CPU budget. Preserve the two-thread limit or pass an explicit budget into both execution paths.
+
+4. **[P2] Preserve an explicitly empty CUDA mask — [run_snakemake_pipeline.sh:12](/tmp/varchamp-runtime-review-393be15/2.snakemake_pipeline/run_snakemake_pipeline.sh:12)**  
+   `${CUDA_VISIBLE_DEVICES:-0,1,2}` replaces both unset and empty values. Consequently, `CUDA_VISIBLE_DEVICES=''`—an explicit CPU-only invocation—enables GPUs 0–2. The same defect appears in [RUN_CONTROL_GFP_CLASSIFICATION.sh:20](/tmp/varchamp-runtime-review-393be15/2.snakemake_pipeline/classification/RUN_CONTROL_GFP_CLASSIFICATION.sh:20). Use `${CUDA_VISIBLE_DEVICES-0,1,2}` to preserve the empty value. Shell evaluation reproduced this behavior.
+
+Reviewed all 17 changed paths against the parent and traced their callers. Representative checks found no additional introduced regression in shared-plate pairing, barcode selection, metadata hashing, or direct Parquet serialization.
+
+Test gaps:
+
+- No tests changed in this commit. Missing coverage includes duplicate launches, conversion cancellation, child failure, explicit CUDA masks, and concurrent resource limits.
+- GPU fit/prediction failures were simulated successfully; real XGBoost CPU fallback passed with eight synthetic rows, including shuffled training labels. Actual CUDA execution and memory-pressure recovery remain untested.
+- Metadata hash changes passed an in-memory check. The existing preserved-mtime Snakemake integration test was inspected but not executed because it writes fixtures. Full pairing coverage and production-scale resource behavior remain unverified.
+- `CORES` remains a **per-batch** allowance: parallel launches multiply it. The three-device cap likewise does not reserve GPUs separately for each batch.
+
+**Production-rerun assessment: not safe to approve as-is. Fix these findings before production reruns.**
+
+Not checked: production jobs, full file-writing test suites, or actual CUDA hardware. No files were edited; the working tree remains clean.

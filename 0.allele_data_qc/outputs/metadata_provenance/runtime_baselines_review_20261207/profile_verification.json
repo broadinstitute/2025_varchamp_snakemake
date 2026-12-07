@@ -1,0 +1,339 @@
+{
+  "canonical_runtime_commit": "393be1570f2ebec34e63df9ac99b5c303f7effa9",
+  "scope": "Validate completed profile artifacts while original full workflow may still be classifying; not a full-workflow completion receipt.",
+  "batches": [
+    {
+      "batch": "2025_01_27_Batch_13",
+      "actual_launch_head": "afac67571d05ece14447bb2da23e3498586f9e05",
+      "launch_sha256": "411024cb4b1a59971109b3cb8f9878f46963a0383148145798f08e6362098a2b",
+      "launch_inputs_unchanged": true,
+      "canonical_runtime_bytes_match_all_launch_source_snapshots": true,
+      "profiles": [
+        {
+          "stage": "profiles_tcdropped_filtered_var_mad_outlier",
+          "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+          "sha256": "3b2ee12beba85a06102a276359143095bdbcfd67e9bf46b77f103088eba6549f",
+          "bytes": 9842060728,
+          "rows": 1008480,
+          "measurement_columns": 2750,
+          "feature_set_equal": true,
+          "old_only_features": [],
+          "new_only_features": [],
+          "measurement_hash_mismatch_rows": 0,
+          "identity_changes": 0,
+          "changed_plate_wells": [
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T1",
+              "Metadata_well_position": "N17",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T4",
+              "Metadata_well_position": "N17",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P2_T4",
+              "Metadata_well_position": "O05",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T1",
+              "Metadata_well_position": "A06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T3",
+              "Metadata_well_position": "A06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P2_T1",
+              "Metadata_well_position": "O05",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T4",
+              "Metadata_well_position": "B23",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T2",
+              "Metadata_well_position": "B23",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T4",
+              "Metadata_well_position": "A06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T2",
+              "Metadata_well_position": "A06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T3",
+              "Metadata_well_position": "B23",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T4",
+              "Metadata_well_position": "C06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P2_T2",
+              "Metadata_well_position": "O05",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T2",
+              "Metadata_well_position": "C06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T2",
+              "Metadata_well_position": "N17",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T1",
+              "Metadata_well_position": "C06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T3",
+              "Metadata_well_position": "N17",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T1",
+              "Metadata_well_position": "B23",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P2_T3",
+              "Metadata_well_position": "O05",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_27_B13A7A8P1_T3",
+              "Metadata_well_position": "C06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            }
+          ],
+          "old_pinned_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+          "old_pinned_sha256": "77c9e51ca8747389f155fc8dddbb844991a0da75a99066529112b5d4146537c4",
+          "old_pin_verified": true
+        },
+        {
+          "stage": "profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells",
+          "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+          "sha256": "6ada5617e5fb51af6c40e278b92ea767da4a7794fdee56ac3741020b4cccbf6e",
+          "bytes": 3706121698,
+          "rows": 911287,
+          "measurement_columns": 1118,
+          "feature_set_equal": true,
+          "old_only_features": [],
+          "new_only_features": [],
+          "measurement_hash_mismatch_rows": 0,
+          "identity_changes": 0,
+          "changed_plate_wells": [],
+          "old_pinned_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+          "old_pinned_sha256": "b44ab99b81e36a568a6847b7b329b6cd0dcf6853788e1c381f4ace4012f5f916",
+          "old_pin_verified": true
+        }
+      ]
+    },
+    {
+      "batch": "2025_01_28_Batch_14",
+      "actual_launch_head": "afac67571d05ece14447bb2da23e3498586f9e05",
+      "launch_sha256": "e060dd926e3339f05b50c62a9e8f5b5615fcae6f80b074345792168365f45d98",
+      "launch_inputs_unchanged": true,
+      "canonical_runtime_bytes_match_all_launch_source_snapshots": true,
+      "profiles": [
+        {
+          "stage": "profiles_tcdropped_filtered_var_mad_outlier",
+          "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+          "sha256": "f7ec7be8fa5b964c030f46f966e4a2ba436e04a7f30e1c448e6adb5ebc4a1ff9",
+          "bytes": 9364470159,
+          "rows": 953665,
+          "measurement_columns": 2766,
+          "feature_set_equal": true,
+          "old_only_features": [],
+          "new_only_features": [],
+          "measurement_hash_mismatch_rows": 0,
+          "identity_changes": 0,
+          "changed_plate_wells": [
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T1",
+              "Metadata_well_position": "B23",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P2_T1",
+              "Metadata_well_position": "O05",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T4",
+              "Metadata_well_position": "C06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T3",
+              "Metadata_well_position": "B23",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T1",
+              "Metadata_well_position": "N17",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P2_T4",
+              "Metadata_well_position": "O05",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T1",
+              "Metadata_well_position": "C06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T4",
+              "Metadata_well_position": "B23",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T2",
+              "Metadata_well_position": "C06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P2_T2",
+              "Metadata_well_position": "O05",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T4",
+              "Metadata_well_position": "A06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T2",
+              "Metadata_well_position": "B23",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P2_T3",
+              "Metadata_well_position": "O05",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T3",
+              "Metadata_well_position": "A06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T1",
+              "Metadata_well_position": "A06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T2",
+              "Metadata_well_position": "N17",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T2",
+              "Metadata_well_position": "A06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T3",
+              "Metadata_well_position": "C06",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T3",
+              "Metadata_well_position": "N17",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            },
+            {
+              "Metadata_Plate": "2025_01_28_B14A7A8P1_T4",
+              "Metadata_well_position": "N17",
+              "Metadata_node_type": "allele",
+              "Metadata_node_type_after": "disease_wt"
+            }
+          ],
+          "old_pinned_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+          "old_pinned_sha256": "be120a120f3a5016ef685783a53ec7e51800ee0689498d90651bb46c8cf68ea7",
+          "old_pin_verified": true
+        },
+        {
+          "stage": "profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells",
+          "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+          "sha256": "32d5adc687eae816e8d5154bc7130676b5ffc76c6a8973cefd1f2d8a922d07c2",
+          "bytes": 3586059335,
+          "rows": 866130,
+          "measurement_columns": 1139,
+          "feature_set_equal": false,
+          "old_only_features": [
+            "Cytoplasm_AreaShape_MinFeretDiameter"
+          ],
+          "new_only_features": [
+            "Cells_AreaShape_MinFeretDiameter"
+          ],
+          "measurement_hash_mismatch_rows": 0,
+          "identity_changes": 0,
+          "changed_plate_wells": [],
+          "old_pinned_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+          "old_pinned_sha256": "f9476a228b171e6866e1e7c3d57a2df2c6c41bc5bcb21862d62c73d3636d1869",
+          "old_pin_verified": true
+        }
+      ]
+    }
+  ],
+  "adoption": "Only corrected unpruned B13/B14 profiles are repinned downstream. Existing final selected profiles remain pinned; B14 re-selection exchanged Cytoplasm_AreaShape_MinFeretDiameter for Cells_AreaShape_MinFeretDiameter despite identical unpruned measurements. No numerical classifier-equivalence claim."
+}

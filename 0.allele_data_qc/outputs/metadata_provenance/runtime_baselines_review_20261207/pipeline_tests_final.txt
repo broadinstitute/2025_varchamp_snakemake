@@ -1,0 +1,1015 @@
+test_both_layouts_real_cpu_xgboost_and_metrics (test_baselines.BaselineTests) ... /work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A
+ 25%|██▌       | 1/4 [00:00<00:00,  3.11it/s][A100%|██████████| 4/4 [00:00<00:00, 11.87it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 49.44it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.04it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 54.18it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 55.97it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.42it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.38it/s]100%|██████████| 1/1 [00:00<00:00,  1.38it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.52it/s]
+100%|██████████| 1/1 [00:00<00:00, 13.30it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.08it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.39it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.41it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 55.16it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.76it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.29it/s]
+100%|██████████| 1/1 [00:00<00:00,  2.25it/s]100%|██████████| 1/1 [00:00<00:00,  2.25it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 59.89it/s]
+100%|██████████| 1/1 [00:00<00:00, 14.05it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 53.89it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.24it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 59.66it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 59.20it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.57it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 59.72it/s]
+100%|██████████| 1/1 [00:00<00:00,  2.29it/s]100%|██████████| 1/1 [00:00<00:00,  2.29it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.22it/s]
+100%|██████████| 1/1 [00:00<00:00, 13.72it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.52it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.53it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.11it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.71it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.34it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.63it/s]
+100%|██████████| 1/1 [00:00<00:00,  2.24it/s]100%|██████████| 1/1 [00:00<00:00,  2.24it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 53.33it/s]
+100%|██████████| 1/1 [00:00<00:00, 11.89it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.52it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.59it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.07it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.35it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.56it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.40it/s]
+100%|██████████| 1/1 [00:00<00:00,  2.13it/s]100%|██████████| 1/1 [00:00<00:00,  2.13it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.87it/s]
+100%|██████████| 1/1 [00:00<00:00, 12.99it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.23it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.76it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.20it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.64it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.26it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.63it/s]
+100%|██████████| 1/1 [00:00<00:00,  2.19it/s]100%|██████████| 1/1 [00:00<00:00,  2.19it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.97it/s]
+100%|██████████| 1/1 [00:00<00:00, 12.61it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 58.62it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 52.94it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.37it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.36it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 59.36it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.56it/s]
+100%|██████████| 1/1 [00:00<00:00,  2.15it/s]100%|██████████| 1/1 [00:00<00:00,  2.15it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 59.47it/s]
+100%|██████████| 1/1 [00:00<00:00, 13.10it/s]
+  0%|          | 0/196 [00:00<?, ?it/s] 11%|█         | 21/196 [00:00<00:00, 206.37it/s] 25%|██▌       | 49/196 [00:00<00:00, 243.64it/s] 39%|███▉      | 77/196 [00:00<00:00, 257.00it/s] 54%|█████▎    | 105/196 [00:00<00:00, 265.15it/s] 68%|██████▊   | 133/196 [00:00<00:00, 269.78it/s] 82%|████████▏ | 161/196 [00:00<00:00, 272.84it/s] 96%|█████████▋| 189/196 [00:00<00:00, 274.59it/s]100%|██████████| 196/196 [00:00<00:00, 266.27it/s]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.55it/s][A100%|██████████| 6/6 [00:00<00:00, 30.43it/s]
+ 33%|███▎      | 1/3 [00:00<00:00,  4.93it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 16.68it/s][A100%|██████████| 6/6 [00:00<00:00, 38.15it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  5.56it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 13.30it/s][A
+ 50%|█████     | 3/6 [00:00<00:00, 19.37it/s][A
+ 67%|██████▋   | 4/6 [00:00<00:00, 24.91it/s][A100%|██████████| 6/6 [00:00<00:00, 31.97it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.35it/s]100%|██████████| 3/3 [00:00<00:00,  5.34it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 52.12it/s]
+100%|██████████| 1/1 [00:00<00:00, 11.48it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.74it/s][A100%|██████████| 6/6 [00:00<00:00, 30.95it/s]
+ 33%|███▎      | 1/3 [00:00<00:00,  4.94it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  7.06it/s][A100%|██████████| 6/6 [00:00<00:00, 32.37it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  5.05it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 16.63it/s][A100%|██████████| 6/6 [00:00<00:00, 39.08it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.49it/s]100%|██████████| 3/3 [00:00<00:00,  5.35it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A
+ 50%|█████     | 2/4 [00:00<00:00, 19.89it/s][A100%|██████████| 4/4 [00:00<00:00, 36.83it/s]
+100%|██████████| 1/1 [00:00<00:00,  8.33it/s]100%|██████████| 1/1 [00:00<00:00,  8.31it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 14.55it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 14.48it/s][A100%|██████████| 6/6 [00:00<00:00, 31.32it/s]
+ 33%|███▎      | 1/3 [00:00<00:00,  4.96it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  8.65it/s][A100%|██████████| 6/6 [00:00<00:00, 38.22it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  5.49it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  8.55it/s][A100%|██████████| 6/6 [00:00<00:00, 32.74it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.31it/s]100%|██████████| 3/3 [00:00<00:00,  5.30it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.08it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.03it/s]100%|██████████| 1/1 [00:00<00:00,  9.01it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  8.32it/s][A100%|██████████| 6/6 [00:00<00:00, 32.85it/s]
+ 33%|███▎      | 1/3 [00:00<00:00,  5.21it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  7.94it/s][A100%|██████████| 6/6 [00:00<00:00, 34.62it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  5.38it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  7.31it/s][A100%|██████████| 6/6 [00:00<00:00, 30.23it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.10it/s]100%|██████████| 3/3 [00:00<00:00,  5.16it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 50.32it/s]
+100%|██████████| 1/1 [00:00<00:00, 11.14it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  7.63it/s][A100%|██████████| 6/6 [00:00<00:00, 32.22it/s]
+ 33%|███▎      | 1/3 [00:00<00:00,  5.13it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.40it/s][A100%|██████████| 6/6 [00:00<00:00, 24.48it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  4.34it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.50it/s][A100%|██████████| 6/6 [00:00<00:00, 25.39it/s]
+100%|██████████| 3/3 [00:00<00:00,  4.19it/s]100%|██████████| 3/3 [00:00<00:00,  4.29it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A
+100%|██████████| 4/4 [00:00<00:00, 38.52it/s][A
+100%|██████████| 4/4 [00:00<00:00, 38.43it/s][A100%|██████████| 4/4 [00:00<00:00, 38.31it/s]
+100%|██████████| 1/1 [00:00<00:00,  8.67it/s]100%|██████████| 1/1 [00:00<00:00,  8.66it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  7.08it/s][A100%|██████████| 6/6 [00:00<00:00, 30.14it/s]
+ 33%|███▎      | 1/3 [00:00<00:00,  4.80it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  7.82it/s][A100%|██████████| 6/6 [00:00<00:00, 29.34it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  4.74it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:01,  4.91it/s][A100%|██████████| 6/6 [00:00<00:00, 24.34it/s]
+100%|██████████| 3/3 [00:00<00:00,  4.32it/s]100%|██████████| 3/3 [00:00<00:00,  4.43it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 45.22it/s]
+100%|██████████| 1/1 [00:00<00:00, 10.14it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.90it/s][A100%|██████████| 6/6 [00:00<00:00, 27.18it/s]
+ 33%|███▎      | 1/3 [00:00<00:00,  4.35it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.67it/s][A100%|██████████| 6/6 [00:00<00:00, 26.64it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  4.28it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.74it/s][A100%|██████████| 6/6 [00:00<00:00, 32.23it/s]
+100%|██████████| 3/3 [00:00<00:00,  4.61it/s]100%|██████████| 3/3 [00:00<00:00,  4.52it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 51.87it/s]
+100%|██████████| 1/1 [00:00<00:00, 11.34it/s]
+  0%|          | 0/154 [00:00<?, ?it/s] 16%|█▌        | 25/154 [00:00<00:00, 244.73it/s] 35%|███▌      | 54/154 [00:00<00:00, 268.03it/s] 54%|█████▍    | 83/154 [00:00<00:00, 274.96it/s] 73%|███████▎  | 112/154 [00:00<00:00, 279.23it/s] 92%|█████████▏| 142/154 [00:00<00:00, 284.75it/s]100%|██████████| 154/154 [00:00<00:00, 279.71it/s]
+ok
+test_comparison_failure_cannot_silently_remove_an_entire_gene (test_baselines.BaselineTests) ... /work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 55.68it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.49it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.38it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 45.59it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 54.27it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.92it/s]
+100%|██████████| 1/1 [00:00<00:00,  2.07it/s]100%|██████████| 1/1 [00:00<00:00,  2.07it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 51.40it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A 25%|██▌       | 1/4 [00:00<00:00, 143.46it/s]
+ 50%|█████     | 1/2 [00:00<00:00,  9.73it/s]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+  0%|          | 0/5 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.21it/s][A100%|██████████| 6/6 [00:00<00:00, 27.23it/s]
+ 20%|██        | 1/5 [00:00<00:00,  4.37it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.33it/s][A100%|██████████| 6/6 [00:00<00:00, 25.48it/s]
+ 40%|████      | 2/5 [00:00<00:00,  4.19it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.85it/s][A100%|██████████| 6/6 [00:00<00:00, 29.70it/s]
+ 60%|██████    | 3/5 [00:00<00:00,  4.41it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A 67%|██████▋   | 4/6 [00:00<00:00, 165.21it/s]
+ 60%|██████    | 3/5 [00:00<00:00,  4.19it/s]
+ok
+test_count_sites_cannot_span_wells (test_baselines.BaselineTests) ... /work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+ok
+test_existing_nonbaseline_selection_unchanged (test_baselines.BaselineTests) ... ok
+test_expected_unsupported_folds_are_reported_in_both_layouts (test_baselines.BaselineTests) ... /work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 53.56it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+ 25%|██▌       | 1/4 [00:00<00:00,  5.77it/s][A100%|██████████| 4/4 [00:00<00:00, 20.73it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+ 75%|███████▌  | 3/4 [00:00<00:00, 28.21it/s][A100%|██████████| 4/4 [00:00<00:00, 37.04it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.26it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 54.28it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 50.18it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.52it/s]100%|██████████| 1/1 [00:00<00:00,  1.52it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.56it/s]
+ 50%|█████     | 1/2 [00:00<00:00,  9.71it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 487.48it/s]
+100%|██████████| 2/2 [00:00<00:00, 18.00it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 54.21it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 55.00it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 49.31it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.37it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.98it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 54.38it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.98it/s]100%|██████████| 1/1 [00:00<00:00,  1.98it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 47.67it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 359.56it/s]
+100%|██████████| 2/2 [00:00<00:00, 19.75it/s]100%|██████████| 2/2 [00:00<00:00, 19.72it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 54.85it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 49.91it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.73it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 50.02it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 53.72it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 45.03it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.94it/s]100%|██████████| 1/1 [00:00<00:00,  1.94it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.21it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 583.43it/s]
+100%|██████████| 2/2 [00:00<00:00, 22.83it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.55it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 48.40it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 48.92it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 55.03it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.55it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 55.59it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.93it/s]100%|██████████| 1/1 [00:00<00:00,  1.93it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 48.68it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 433.74it/s]
+100%|██████████| 2/2 [00:00<00:00, 19.67it/s]100%|██████████| 2/2 [00:00<00:00, 19.64it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 48.44it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.15it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.69it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 49.47it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.98it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.53it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.82it/s]100%|██████████| 1/1 [00:00<00:00,  1.82it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 53.33it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 340.42it/s]
+100%|██████████| 2/2 [00:00<00:00, 21.36it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 57.13it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 46.63it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.81it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 47.00it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.52it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 40.96it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.76it/s]100%|██████████| 1/1 [00:00<00:00,  1.76it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 48.20it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 423.15it/s]
+100%|██████████| 2/2 [00:00<00:00, 19.71it/s]100%|██████████| 2/2 [00:00<00:00, 19.68it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 41.69it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.86it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.89it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 48.37it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 40.27it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.97it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.66it/s]100%|██████████| 1/1 [00:00<00:00,  1.66it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.73it/s]
+ 50%|█████     | 1/2 [00:00<00:00,  9.91it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 358.43it/s]
+100%|██████████| 2/2 [00:00<00:00, 18.18it/s]
+  0%|          | 0/196 [00:00<?, ?it/s] 10%|▉         | 19/196 [00:00<00:00, 188.53it/s] 23%|██▎       | 46/196 [00:00<00:00, 231.67it/s] 37%|███▋      | 72/196 [00:00<00:00, 244.19it/s] 50%|█████     | 98/196 [00:00<00:00, 249.96it/s] 63%|██████▎   | 124/196 [00:00<00:00, 252.76it/s] 77%|███████▋  | 150/196 [00:00<00:00, 253.32it/s] 90%|████████▉ | 176/196 [00:00<00:00, 253.65it/s]100%|██████████| 196/196 [00:00<00:00, 248.48it/s]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+  0%|          | 0/5 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.62it/s][A100%|██████████| 6/6 [00:00<00:00, 31.59it/s]
+ 20%|██        | 1/5 [00:00<00:00,  5.10it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.30it/s][A100%|██████████| 6/6 [00:00<00:00, 28.61it/s]
+ 40%|████      | 2/5 [00:00<00:00,  4.79it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 50%|█████     | 3/6 [00:00<00:00, 15.74it/s][A
+ 50%|█████     | 3/6 [00:00<00:00, 15.68it/s][A
+ 50%|█████     | 3/6 [00:00<00:00, 15.60it/s][A100%|██████████| 6/6 [00:00<00:00, 28.04it/s]
+ 60%|██████    | 3/5 [00:00<00:00,  4.65it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:01,  3.23it/s][A
+ 33%|███▎      | 2/6 [00:00<00:01,  3.38it/s][A
+ 50%|█████     | 3/6 [00:00<00:00,  4.83it/s][A
+ 83%|████████▎ | 5/6 [00:00<00:00,  6.90it/s][A100%|██████████| 6/6 [00:00<00:00,  7.52it/s]
+ 80%|████████  | 4/5 [00:01<00:00,  2.20it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.02it/s][A100%|██████████| 6/6 [00:00<00:00, 26.84it/s]
+100%|██████████| 5/5 [00:01<00:00,  2.67it/s]100%|██████████| 5/5 [00:01<00:00,  2.95it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.97it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 243.93it/s]
+100%|██████████| 2/2 [00:00<00:00, 16.14it/s]100%|██████████| 2/2 [00:00<00:00, 16.12it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.65it/s][A100%|██████████| 6/6 [00:00<00:00, 26.73it/s]
+ 20%|██        | 1/5 [00:00<00:00,  4.31it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.87it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 11.44it/s][A100%|██████████| 6/6 [00:00<00:00, 27.09it/s]
+ 40%|████      | 2/5 [00:00<00:00,  4.33it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.40it/s][A100%|██████████| 6/6 [00:00<00:00, 26.33it/s]
+ 60%|██████    | 3/5 [00:00<00:00,  4.28it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:01,  2.98it/s][A
+ 33%|███▎      | 2/6 [00:00<00:01,  3.74it/s][A
+ 67%|██████▋   | 4/6 [00:00<00:00,  5.32it/s][A100%|██████████| 6/6 [00:00<00:00,  7.12it/s]
+ 80%|████████  | 4/5 [00:01<00:00,  2.07it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  7.08it/s][A100%|██████████| 6/6 [00:00<00:00, 31.68it/s]
+100%|██████████| 5/5 [00:01<00:00,  2.62it/s]100%|██████████| 5/5 [00:01<00:00,  2.83it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 45.44it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 276.11it/s]
+100%|██████████| 2/2 [00:00<00:00, 16.56it/s]100%|██████████| 2/2 [00:00<00:00, 16.53it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.78it/s][A100%|██████████| 6/6 [00:00<00:00, 28.27it/s]
+ 20%|██        | 1/5 [00:00<00:00,  4.55it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.60it/s][A100%|██████████| 6/6 [00:00<00:00, 28.99it/s]
+ 40%|████      | 2/5 [00:00<00:00,  4.60it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.09it/s][A100%|██████████| 6/6 [00:00<00:00, 25.85it/s]
+ 60%|██████    | 3/5 [00:00<00:00,  4.39it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:02,  1.92it/s][A
+ 67%|██████▋   | 4/6 [00:00<00:00,  5.94it/s][A100%|██████████| 6/6 [00:00<00:00,  6.98it/s]
+ 80%|████████  | 4/5 [00:01<00:00,  2.05it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.46it/s][A100%|██████████| 6/6 [00:00<00:00, 26.88it/s]
+100%|██████████| 5/5 [00:01<00:00,  2.52it/s]100%|██████████| 5/5 [00:01<00:00,  2.78it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.84it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 250.56it/s]
+100%|██████████| 2/2 [00:00<00:00, 16.17it/s]100%|██████████| 2/2 [00:00<00:00, 16.15it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.15it/s][A100%|██████████| 6/6 [00:00<00:00, 25.41it/s]
+ 20%|██        | 1/5 [00:00<00:00,  4.10it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.37it/s][A100%|██████████| 6/6 [00:00<00:00, 29.81it/s]
+ 40%|████      | 2/5 [00:00<00:00,  4.47it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.19it/s][A100%|██████████| 6/6 [00:00<00:00, 27.90it/s]
+ 60%|██████    | 3/5 [00:00<00:00,  4.47it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:01,  3.41it/s][A
+ 50%|█████     | 3/6 [00:00<00:00,  4.07it/s][A100%|██████████| 6/6 [00:00<00:00,  7.66it/s]
+ 80%|████████  | 4/5 [00:01<00:00,  2.20it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.14it/s][A100%|██████████| 6/6 [00:00<00:00, 25.64it/s]
+100%|██████████| 5/5 [00:01<00:00,  2.65it/s]100%|██████████| 5/5 [00:01<00:00,  2.90it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 45.15it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 230.59it/s]
+100%|██████████| 2/2 [00:00<00:00, 17.33it/s]100%|██████████| 2/2 [00:00<00:00, 17.31it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.27it/s][A100%|██████████| 6/6 [00:00<00:00, 29.88it/s]
+ 20%|██        | 1/5 [00:00<00:00,  4.88it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.25it/s][A100%|██████████| 6/6 [00:00<00:00, 29.74it/s]
+ 40%|████      | 2/5 [00:00<00:00,  4.85it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.24it/s][A100%|██████████| 6/6 [00:00<00:00, 25.79it/s]
+ 60%|██████    | 3/5 [00:00<00:00,  4.53it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:01,  3.47it/s][A
+ 50%|█████     | 3/6 [00:00<00:00,  6.54it/s][A
+ 83%|████████▎ | 5/6 [00:00<00:00,  7.23it/s][A100%|██████████| 6/6 [00:00<00:00,  7.95it/s]
+ 80%|████████  | 4/5 [00:01<00:00,  2.27it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00,  9.88it/s][A
+ 50%|█████     | 3/6 [00:00<00:00, 14.73it/s][A100%|██████████| 6/6 [00:00<00:00, 25.91it/s]
+100%|██████████| 5/5 [00:01<00:00,  2.71it/s]100%|██████████| 5/5 [00:01<00:00,  3.00it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 45.75it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 235.66it/s]
+100%|██████████| 2/2 [00:00<00:00, 16.30it/s]100%|██████████| 2/2 [00:00<00:00, 16.27it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.71it/s][A100%|██████████| 6/6 [00:00<00:00, 27.21it/s]
+ 20%|██        | 1/5 [00:00<00:00,  4.38it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.30it/s][A100%|██████████| 6/6 [00:00<00:00, 29.43it/s]
+ 40%|████      | 2/5 [00:00<00:00,  4.59it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.88it/s][A100%|██████████| 6/6 [00:00<00:00, 27.99it/s]
+ 60%|██████    | 3/5 [00:00<00:00,  4.56it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:01,  2.95it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00,  4.11it/s][A
+ 67%|██████▋   | 4/6 [00:00<00:00,  5.39it/s][A100%|██████████| 6/6 [00:00<00:00,  7.46it/s]
+ 80%|████████  | 4/5 [00:01<00:00,  2.17it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.49it/s][A100%|██████████| 6/6 [00:00<00:00, 27.31it/s]
+100%|██████████| 5/5 [00:01<00:00,  2.65it/s]100%|██████████| 5/5 [00:01<00:00,  2.90it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 45.45it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 272.52it/s]
+100%|██████████| 2/2 [00:00<00:00, 17.48it/s]100%|██████████| 2/2 [00:00<00:00, 17.47it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.60it/s][A100%|██████████| 6/6 [00:00<00:00, 29.48it/s]
+ 20%|██        | 1/5 [00:00<00:00,  4.77it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.74it/s][A100%|██████████| 6/6 [00:00<00:00, 28.17it/s]
+ 40%|████      | 2/5 [00:00<00:00,  4.62it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.82it/s][A100%|██████████| 6/6 [00:00<00:00, 27.07it/s]
+ 60%|██████    | 3/5 [00:00<00:00,  4.49it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:02,  1.74it/s][A
+ 67%|██████▋   | 4/6 [00:00<00:00,  5.59it/s][A100%|██████████| 6/6 [00:00<00:00,  7.04it/s]
+ 80%|████████  | 4/5 [00:01<00:00,  2.09it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.65it/s][A100%|██████████| 6/6 [00:00<00:00, 27.40it/s]
+100%|██████████| 5/5 [00:01<00:00,  2.57it/s]100%|██████████| 5/5 [00:01<00:00,  2.84it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 46.14it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 263.34it/s]
+100%|██████████| 2/2 [00:00<00:00, 17.98it/s]100%|██████████| 2/2 [00:00<00:00, 17.97it/s]
+  0%|          | 0/238 [00:00<?, ?it/s] 10%|█         | 24/238 [00:00<00:00, 234.82it/s] 20%|██        | 48/238 [00:00<00:00, 237.14it/s] 30%|███       | 72/238 [00:00<00:00, 238.36it/s] 41%|████      | 97/238 [00:00<00:00, 241.73it/s] 51%|█████▏    | 122/238 [00:00<00:00, 242.17it/s] 62%|██████▏   | 147/238 [00:00<00:00, 240.88it/s] 72%|███████▏  | 172/238 [00:00<00:00, 237.55it/s] 83%|████████▎ | 197/238 [00:00<00:00, 239.91it/s] 93%|█████████▎| 222/238 [00:00<00:00, 237.01it/s]100%|██████████| 238/238 [00:01<00:00, 237.41it/s]
+ok
+test_missing_duplicate_and_nonfinite_fail_closed (test_baselines.BaselineTests) ... /work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+ok
+test_present_intensities_do_not_read_or_replace_from_full (test_baselines.BaselineTests) ... /work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+ok
+test_rescue_and_exact_feature_sets (test_baselines.BaselineTests) ... /work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+ok
+test_shuffle_uses_shuffled_labels (test_baselines.BaselineTests) ... ok
+test_splits_do_not_share_count_sites (test_baselines.BaselineTests) ... ok
+test_splitter_layout_exclusions_are_explicit (test_baselines.BaselineTests) ... /work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.38it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+ 75%|███████▌  | 3/4 [00:00<00:00, 29.47it/s][A100%|██████████| 4/4 [00:00<00:00, 36.28it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 41.16it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.57it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.44it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.49it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.63it/s]100%|██████████| 1/1 [00:00<00:00,  1.62it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.22it/s]
+ 50%|█████     | 1/2 [00:00<00:00,  9.55it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 105.43it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 462.32it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 492.56it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 103.24it/s]
+100%|██████████| 2/2 [00:00<00:00,  9.19it/s]100%|██████████| 2/2 [00:00<00:00,  9.23it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.85it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+100%|██████████| 4/4 [00:00<00:00, 38.95it/s][A100%|██████████| 4/4 [00:00<00:00, 38.84it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.71it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.41it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.18it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.18it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.64it/s]100%|██████████| 1/1 [00:00<00:00,  1.64it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.31it/s]
+ 50%|█████     | 1/2 [00:00<00:00,  9.77it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 94.63it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 462.93it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 454.84it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 96.74it/s]
+100%|██████████| 2/2 [00:00<00:00,  8.86it/s]100%|██████████| 2/2 [00:00<00:00,  8.98it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.91it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.01it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 41.50it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.84it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.79it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.62it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.66it/s]100%|██████████| 1/1 [00:00<00:00,  1.66it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.49it/s]
+ 50%|█████     | 1/2 [00:00<00:00,  9.57it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 92.01it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 405.02it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 458.12it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 88.89it/s]
+100%|██████████| 2/2 [00:00<00:00,  8.49it/s]100%|██████████| 2/2 [00:00<00:00,  8.62it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.30it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+100%|██████████| 4/4 [00:00<00:00, 39.55it/s][A100%|██████████| 4/4 [00:00<00:00, 39.44it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+ 25%|██▌       | 1/4 [00:00<00:00,  9.82it/s][A100%|██████████| 4/4 [00:00<00:00, 32.90it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.46it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.58it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 40.01it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.54it/s]100%|██████████| 1/1 [00:00<00:00,  1.54it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.21it/s]
+ 50%|█████     | 1/2 [00:00<00:00,  9.98it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 97.91it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 494.99it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 554.16it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 90.28it/s]
+100%|██████████| 2/2 [00:00<00:00,  8.97it/s]100%|██████████| 2/2 [00:00<00:00,  9.10it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.30it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 40.79it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.58it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 56.06it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.15it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.74it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.73it/s]100%|██████████| 1/1 [00:00<00:00,  1.72it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.50it/s]
+ 50%|█████     | 1/2 [00:00<00:00,  9.81it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 101.81it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 446.10it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 496.69it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 92.79it/s]
+100%|██████████| 2/2 [00:00<00:00,  9.04it/s]100%|██████████| 2/2 [00:00<00:00,  9.14it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.25it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.21it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.13it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 41.16it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 44.11it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 41.89it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.68it/s]100%|██████████| 1/1 [00:00<00:00,  1.68it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 55.56it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 94.90it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 459.70it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 539.82it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 67.22it/s]
+100%|██████████| 2/2 [00:00<00:00,  9.21it/s]100%|██████████| 2/2 [00:00<00:00,  9.20it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A
+100%|██████████| 4/4 [00:00<00:00, 39.79it/s][A100%|██████████| 4/4 [00:00<00:00, 39.71it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+ 50%|█████     | 2/4 [00:00<00:00, 19.25it/s][A100%|██████████| 4/4 [00:00<00:00, 33.27it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.08it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.39it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.23it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.56it/s]
+100%|██████████| 1/1 [00:00<00:00,  1.56it/s]100%|██████████| 1/1 [00:00<00:00,  1.56it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 43.64it/s]
+ 50%|█████     | 1/2 [00:00<00:00,  9.87it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 95.87it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 375.38it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 539.37it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 89.68it/s]
+100%|██████████| 2/2 [00:00<00:00,  8.77it/s]100%|██████████| 2/2 [00:00<00:00,  8.91it/s]
+  0%|          | 0/224 [00:00<?, ?it/s]  8%|▊         | 19/224 [00:00<00:01, 186.73it/s] 20%|██        | 45/224 [00:00<00:00, 224.76it/s] 32%|███▏      | 71/224 [00:00<00:00, 237.01it/s] 43%|████▎     | 97/224 [00:00<00:00, 242.48it/s] 55%|█████▍    | 123/224 [00:00<00:00, 245.41it/s] 66%|██████▌   | 148/224 [00:00<00:00, 246.72it/s] 78%|███████▊  | 174/224 [00:00<00:00, 248.87it/s] 89%|████████▉ | 200/224 [00:00<00:00, 249.92it/s]100%|██████████| 224/224 [00:00<00:00, 244.19it/s]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/3 [00:00<?, ?it/s][A100%|██████████| 3/3 [00:00<00:00, 1184.05it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.04it/s][A100%|██████████| 6/6 [00:00<00:00, 28.42it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  9.01it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 12.14it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 12.06it/s][A100%|██████████| 6/6 [00:00<00:00, 27.05it/s]
+100%|██████████| 3/3 [00:00<00:00,  6.18it/s]100%|██████████| 3/3 [00:00<00:00,  6.59it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 41.02it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.19it/s]100%|██████████| 1/1 [00:00<00:00,  9.17it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/3 [00:00<?, ?it/s][A100%|██████████| 3/3 [00:00<00:00, 2741.97it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.45it/s][A100%|██████████| 6/6 [00:00<00:00, 26.52it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  8.32it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.64it/s][A100%|██████████| 6/6 [00:00<00:00, 26.70it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.93it/s]100%|██████████| 3/3 [00:00<00:00,  6.29it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 49.87it/s]
+100%|██████████| 1/1 [00:00<00:00, 11.00it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/3 [00:00<?, ?it/s][A100%|██████████| 3/3 [00:00<00:00, 2266.37it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.64it/s][A100%|██████████| 6/6 [00:00<00:00, 29.19it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  9.18it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.52it/s][A100%|██████████| 6/6 [00:00<00:00, 30.35it/s]
+100%|██████████| 3/3 [00:00<00:00,  6.72it/s]100%|██████████| 3/3 [00:00<00:00,  7.10it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 41.69it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.57it/s]100%|██████████| 1/1 [00:00<00:00,  9.55it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/3 [00:00<?, ?it/s][A100%|██████████| 3/3 [00:00<00:00, 1795.51it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.67it/s][A100%|██████████| 6/6 [00:00<00:00, 25.64it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  8.07it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.31it/s][A100%|██████████| 6/6 [00:00<00:00, 27.63it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.97it/s]100%|██████████| 3/3 [00:00<00:00,  6.30it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 40.95it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.24it/s]100%|██████████| 1/1 [00:00<00:00,  9.22it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/3 [00:00<?, ?it/s][A100%|██████████| 3/3 [00:00<00:00, 1819.13it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.58it/s][A100%|██████████| 6/6 [00:00<00:00, 26.25it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  8.26it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 11.97it/s][A
+ 50%|█████     | 3/6 [00:00<00:00, 17.30it/s][A100%|██████████| 6/6 [00:00<00:00, 29.86it/s]
+100%|██████████| 3/3 [00:00<00:00,  6.31it/s]100%|██████████| 3/3 [00:00<00:00,  6.62it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 41.93it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.36it/s]100%|██████████| 1/1 [00:00<00:00,  9.34it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/3 [00:00<?, ?it/s][A100%|██████████| 3/3 [00:00<00:00, 2853.27it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.61it/s][A100%|██████████| 6/6 [00:00<00:00, 27.74it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  8.71it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.60it/s][A100%|██████████| 6/6 [00:00<00:00, 26.98it/s]
+100%|██████████| 3/3 [00:00<00:00,  6.09it/s]100%|██████████| 3/3 [00:00<00:00,  6.48it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.89it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.52it/s]100%|██████████| 1/1 [00:00<00:00,  9.50it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/3 [00:00<?, ?it/s][A100%|██████████| 3/3 [00:00<00:00, 2193.67it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.52it/s][A100%|██████████| 6/6 [00:00<00:00, 24.63it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  7.83it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.36it/s][A100%|██████████| 6/6 [00:00<00:00, 24.70it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.59it/s]100%|██████████| 3/3 [00:00<00:00,  5.93it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 50.99it/s]
+100%|██████████| 1/1 [00:00<00:00, 11.66it/s]
+  0%|          | 0/112 [00:00<?, ?it/s] 26%|██▌       | 29/112 [00:00<00:00, 282.23it/s] 52%|█████▏    | 58/112 [00:00<00:00, 284.07it/s] 78%|███████▊  | 87/112 [00:00<00:00, 284.68it/s]100%|██████████| 112/112 [00:00<00:00, 284.14it/s]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/classification/classify_baselines.py:38: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  present = [c for c in INTENSITY_COLUMNS.values() if c in selected.columns]
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:14: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  deprecated = set(deprecated_columns(lframe.columns))
+/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/utils.py:15: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+  return [col for col in lframe.columns if col.startswith('Metadata_') and col not in deprecated]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/28 [00:00<?, ?it/s][A100%|██████████| 28/28 [00:00<00:00, 3892.75it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.07it/s][A100%|██████████| 6/6 [00:00<00:00, 29.28it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  9.03it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.18it/s][A100%|██████████| 6/6 [00:00<00:00, 23.98it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.76it/s]100%|██████████| 3/3 [00:00<00:00,  6.21it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 41.53it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.24it/s]100%|██████████| 1/1 [00:00<00:00,  9.23it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/28 [00:00<?, ?it/s][A100%|██████████| 28/28 [00:00<00:00, 3542.91it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.85it/s][A100%|██████████| 6/6 [00:00<00:00, 26.61it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  8.10it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.07it/s][A100%|██████████| 6/6 [00:00<00:00, 26.97it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.91it/s]100%|██████████| 3/3 [00:00<00:00,  6.24it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 39.94it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.00it/s]100%|██████████| 1/1 [00:00<00:00,  8.98it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/28 [00:00<?, ?it/s][A100%|██████████| 28/28 [00:00<00:00, 3844.33it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.22it/s][A100%|██████████| 6/6 [00:00<00:00, 26.71it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  8.13it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.36it/s][A100%|██████████| 6/6 [00:00<00:00, 24.04it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.55it/s]100%|██████████| 3/3 [00:00<00:00,  5.93it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.77it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.95it/s]100%|██████████| 1/1 [00:00<00:00,  9.94it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/28 [00:00<?, ?it/s][A100%|██████████| 28/28 [00:00<00:00, 3278.90it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 11.53it/s][A
+ 33%|███▎      | 2/6 [00:00<00:00, 11.47it/s][A100%|██████████| 6/6 [00:00<00:00, 27.17it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  8.39it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.73it/s][A100%|██████████| 6/6 [00:00<00:00, 26.07it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.93it/s]100%|██████████| 3/3 [00:00<00:00,  6.30it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 47.07it/s]
+100%|██████████| 1/1 [00:00<00:00, 10.86it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/28 [00:00<?, ?it/s][A100%|██████████| 28/28 [00:00<00:00, 3339.13it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.75it/s][A100%|██████████| 6/6 [00:00<00:00, 26.42it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  8.16it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.35it/s][A100%|██████████| 6/6 [00:00<00:00, 25.46it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.79it/s]100%|██████████| 3/3 [00:00<00:00,  6.15it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 41.10it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.62it/s]100%|██████████| 1/1 [00:00<00:00,  9.61it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/28 [00:00<?, ?it/s][A100%|██████████| 28/28 [00:00<00:00, 3711.42it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  6.24it/s][A100%|██████████| 6/6 [00:00<00:00, 26.42it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  8.21it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.22it/s][A100%|██████████| 6/6 [00:00<00:00, 24.91it/s]
+100%|██████████| 3/3 [00:00<00:00,  5.72it/s]100%|██████████| 3/3 [00:00<00:00,  6.09it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A
+ 75%|███████▌  | 3/4 [00:00<00:00, 29.40it/s][A
+100%|██████████| 4/4 [00:00<00:00, 39.09it/s][A100%|██████████| 4/4 [00:00<00:00, 38.99it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.13it/s]100%|██████████| 1/1 [00:00<00:00,  9.12it/s]
+  0%|          | 0/3 [00:00<?, ?it/s]
+  0%|          | 0/28 [00:00<?, ?it/s][A100%|██████████| 28/28 [00:00<00:00, 3320.25it/s]
+
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  8.24it/s][A100%|██████████| 6/6 [00:00<00:00, 32.62it/s]
+ 67%|██████▋   | 2/3 [00:00<00:00,  9.94it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 17%|█▋        | 1/6 [00:00<00:00,  5.57it/s][A100%|██████████| 6/6 [00:00<00:00, 25.30it/s]
+100%|██████████| 3/3 [00:00<00:00,  6.17it/s]100%|██████████| 3/3 [00:00<00:00,  6.68it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:00<?, ?it/s][A100%|██████████| 4/4 [00:00<00:00, 42.17it/s]
+100%|██████████| 1/1 [00:00<00:00,  9.44it/s]100%|██████████| 1/1 [00:00<00:00,  9.42it/s]
+  0%|          | 0/112 [00:00<?, ?it/s] 18%|█▊        | 20/112 [00:00<00:00, 199.67it/s] 44%|████▍     | 49/112 [00:00<00:00, 251.45it/s] 70%|██████▉   | 78/112 [00:00<00:00, 267.90it/s] 96%|█████████▌| 107/112 [00:00<00:00, 274.01it/s]100%|██████████| 112/112 [00:00<00:00, 265.41it/s]
+ok
+test_support_policy_requires_both_classes_and_preserves_imbalance_bounds (test_baselines.BaselineTests) ... ok
+test_changed_input_invalidates_run (test_launch_provenance.LaunchProvenanceTests) ... Pre-launch provenance recorded: /tmp/tmppv572zj3/pipeline/outputs/launch_provenance/test_Batch_7/20261207T070049-oscio2gh/launch.json
+ok
+test_dirty_or_untracked_execution_code_prevents_child (test_launch_provenance.LaunchProvenanceTests) ... ok
+test_manifest_precedes_child_and_hashes_match (test_launch_provenance.LaunchProvenanceTests) ... Pre-launch provenance recorded: /tmp/tmpmm2myvf5/pipeline/outputs/launch_provenance/test_Batch_7/20261207T070050-yu1w7j0y/launch.json
+ok
+test_missing_input_prevents_child_and_nonzero_exit_is_preserved (test_launch_provenance.LaunchProvenanceTests) ... Pre-launch provenance recorded: /tmp/tmp7v3hg1fx/pipeline/outputs/launch_provenance/test_Batch_7/20261207T070050-mn6ag29w/launch.json
+ok
+test_platemap_content_change_invalidates_annotation_with_preserved_mtime (test_launch_provenance.LaunchProvenanceTests) ... ok
+test_sqlite_selection_matches_platemap_and_excludes_widefield (test_launch_provenance.LaunchProvenanceTests) ... Pre-launch provenance recorded: /tmp/tmphbosxkxp/pipeline/outputs/launch_provenance/test_Batch_7/20261207T070054-vmnybn1o/launch.json
+ok
+test_all_three_outputs_and_no_overwrite (test_rerun_classification.RerunTests) ...   0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 127.88it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 141.11it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 139.99it/s]
+ok
+test_conversion_publishes_only_success_and_reaps_on_interrupt (test_runtime_safety.RuntimeSafetyTests) ... ok
+test_launcher_rejects_duplicate_jobs_and_invalid_budgets (test_runtime_safety.RuntimeSafetyTests) ... ok
+test_parent_death_watchdog (test_runtime_safety.RuntimeSafetyTests) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 53.231s
+
+OK

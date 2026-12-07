@@ -1,0 +1,11 @@
+.....................
+----------------------------------------------------------------------
+Ran 21 tests in 0.953s
+
+OK
+Installed eight ledger-derived PC corrections: /tmp/tmpar1lwcie/2.snakemake_pipeline/inputs/metadata/oneperc_platemaps.tsv. Rerun audit before publishing.
+(dryrun) upload: fixture
+Dry-run passed for 1 pending objects; no writes or write-permission test. Receipts: /tmp/tmpuwu1yfj_/evidence
+Dry-run passed for 1 pending objects; no writes or write-permission test. Receipts: /tmp/tmpuwu1yfj_/evidence
+Verified 24 objects; uploaded 1. Receipts: /tmp/tmpuwu1yfj_/evidence
+Verified 24 objects; uploaded 0. Receipts: /tmp/tmpuwu1yfj_/evidence

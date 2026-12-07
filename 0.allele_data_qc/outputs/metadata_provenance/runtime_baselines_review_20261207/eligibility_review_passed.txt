@@ -1,0 +1,11 @@
+**No findings** in `80ead260470821f33ef5278aa9e53ef62a6592f4` versus parent `9634f13`, subject to these execution conditions:
+
+- Preserve the original plan, repin to reviewed HEAD and `source_with_fold_eligibility`, commit the final recipe/plan, and use the updated plan hash.
+- Keep that dedicated source checkout unchanged throughout waiting and execution.
+- Retain both input pins, prior-process waits, and fresh output destinations.
+
+Checked all four runners, eligibility/logger helpers, metric reconciliation, tests, and operational files. Independent in-memory CPU checks passed for supported folds, missing-class and imbalance exclusions, unexpected exceptions, and missing classifier results. Reconciliation rejected missing metrics and inconsistent eligibility. Standard `strict=False` paths remain equivalent to the parent.
+
+Both CLI parsers accept the recipe’s arguments; output paths correctly resolve to `<root>/<batch>`. The recipe enforces ten batches, two disjoint 64-core affinities, GPU visibility `0,1,2`, committed recipe/plan bytes, and per-launch source/input provenance checks. The replacement checkout is clean at reviewed HEAD; the planned output root is absent. Current uncommitted recipe/plan files correctly block execution.
+
+Not checked: full-suite rerun, GPU/production execution, or recomputation of large input hashes. Historical preprocessing lineage remains explicitly unattested; no files were changed.

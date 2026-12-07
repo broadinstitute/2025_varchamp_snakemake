@@ -1,0 +1,13 @@
+**No findings** in `040fd229` versus `80ead26`.
+
+The changes log the two splitter constraints as unsupported only under `strict=True`; default `strict=False` behavior remains unchanged.
+
+Verified:
+
+- All three regression layouts across seven feature sets: 448 supported CPU folds passed, with expected exclusions recorded.
+- Metadata checker: patched classifier, no model training, empty Arrow tables discarded, no prediction/metric files. Only eligibility JSON is written.
+- Refresh recipe: ten-batch scope, input pins, process waits, resource limits, provenance checks, and fresh destinations remain intact.
+
+Pass conditions: preserve the earlier plan; repin the source/plan to this HEAD; commit the final recipe/plan and use its updated hash; keep the source checkout unchanged throughout waiting and execution. Current uncommitted recipe/plan bytes correctly block launch.
+
+Not checked: full-suite rerun, real-data preflight, GPU/production execution, or large-input hash recomputation. No files changed; historical preprocessing lineage remains unattested.

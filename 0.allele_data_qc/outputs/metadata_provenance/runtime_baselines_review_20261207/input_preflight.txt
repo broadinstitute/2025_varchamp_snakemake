@@ -1,0 +1,10 @@
+2024_01_23_Batch_7 preflight passed 1085063 cells
+2024_02_06_Batch_8 preflight passed 355364 cells
+2024_12_09_Batch_11 preflight passed 194770 cells
+2024_12_09_Batch_12 preflight passed 168515 cells
+2025_01_27_Batch_13 preflight passed 911287 cells
+2025_01_28_Batch_14 preflight passed 866130 cells
+2025_03_17_Batch_15 preflight passed 476100 cells
+2025_03_17_Batch_16 preflight passed 551131 cells
+2025_06_10_Batch_18 preflight passed 1353285 cells
+2025_06_10_Batch_19 preflight passed 1401194 cells

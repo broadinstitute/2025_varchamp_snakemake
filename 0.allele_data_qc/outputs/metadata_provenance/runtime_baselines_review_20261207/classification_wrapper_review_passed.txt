@@ -1,0 +1,7 @@
+**No findings.**
+
+Verified HEAD versus parent: positional/keyword wiring, both layouts, all three result sets, shared metrics, artifact hashes, provenance input handling, and refusal to overwrite existing batch directories. No profile preprocessing is launched.
+
+The wrapper test passed with in-memory file adapters. Injected workflow, metric, and hashing failures propagated without producing a summary. Working tree remains clean.
+
+Not checked: filesystem-backed integration, production-scale execution, or CUDA training. Existing workflow handlers can still swallow individual comparison failures; that behavior predates this wrapper.

@@ -1,0 +1,29 @@
+**[P1] Reject runs that silently lose comparisons — [classification/classify_baselines.py:101](/tmp/varchamp-baseline-review/2.snakemake_pipeline/classification/classify_baselines.py:101)**
+
+The coverage check examines only classifiers that produced metrics. The reused runners catch comparison-level exceptions and continue. If one eligible comparison fails across all seven feature sets, it disappears entirely, so this check passes and the run produces a success summary.
+
+I reproduced this in both layouts using real runners and metric aggregation with in-memory I/O and injected fit failures. One eligible gene vanished while `run_baselines()` returned successfully: single-rep metric rows fell from 224 to 196; multi-rep rows fell from 266 to 154. Existing tests do not exercise this failure. Make unexpected runner errors fail the baseline run, and validate expected comparisons/folds rather than only surviving metrics. Add this failure-injection regression.
+
+**Verdict: fix this before a production baseline run.** The outputs are isolated, but a successful exit currently cannot establish complete results.
+
+I inspected all nine changed files in `393be15..HEAD`, their relevant callers, feature-selection code, tests, and the supplied reference implementation. No other qualifying introduced defect was found:
+
+- Counts use final post-QC cells per site and broadcast correctly.
+- Exact GFP/DNA/AGP/Mito and combined intensity allowlists are correct.
+- Partial restoration preserves final metadata and row order, including when source metadata conflicts and source rows are reversed.
+- Existing holdout and null-control runners are reused; inspected splits keep sites disjoint.
+- A real CPU XGBoost fit passed.
+- The provenance gate accepted committed inputs and rejected a simulated source edit before child execution; output writes and child execution were mocked.
+
+The four earlier runtime findings are addressed:
+
+| Finding | Recheck |
+|---|---|
+| Locking | `--nolock` removed; duplicate batch invocation rejected. |
+| Cancellation / parent death | Mocked interruption terminated and reaped the worker; an isolated spawned watchdog exited after parent SIGTERM. Publication occurs only after successful conversion. |
+| GPU CPU threads | GPU and CPU paths both specify `n_jobs=2`; GPU construction checked with mocks. |
+| Empty CUDA mask | Both launchers preserve empty and explicit masks; defaults apply only when unset. |
+
+Material residual risks remain: `CORES` limits Snakemake scheduling, but classifier `thread_map` concurrency is not tied to that budget, so aggregate CPU usage can exceed it. Provenance records input bytes and committed source; it does not prove cached profiles’ normalization or historical lineage.
+
+Not checked: production data, actual CUDA training, full conversion under load, or file-writing test suites. No files changed, pushes, or production jobs; the working tree remains clean.
