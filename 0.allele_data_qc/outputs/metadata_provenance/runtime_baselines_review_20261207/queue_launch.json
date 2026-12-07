@@ -1,0 +1,20 @@
+{
+  "launched_utc": "2026-12-07T07:17:08.322590+00:00",
+  "pid": 2588180,
+  "create_time": 1796627828.23,
+  "command": [
+    "pixi",
+    "run",
+    "--locked",
+    "python",
+    "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/0.allele_data_qc/outputs/metadata_provenance/runtime_baselines_review_20261207/run_reviewed_refresh.py",
+    "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/0.allele_data_qc/outputs/metadata_provenance/runtime_baselines_review_20261207/run_plan.json",
+    "ae7ea67137e03fddde77bd3dc73a53918abd17ff585f0fabd33fae1c736e7edf"
+  ],
+  "plan_sha256": "ae7ea67137e03fddde77bd3dc73a53918abd17ff585f0fabd33fae1c736e7edf",
+  "source_commit": "040fd2290d2f3f8a6a01350f349993dea51f747a",
+  "evidence_commit": "858e192bb3df80357f1430c85c6260fd99b9b08b",
+  "status": "queue_started_waiting_for_prior_workers",
+  "not_production_completion": true,
+  "log": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/queue.log"
+}
