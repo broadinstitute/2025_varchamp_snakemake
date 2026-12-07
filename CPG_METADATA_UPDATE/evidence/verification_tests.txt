@@ -1,0 +1,14 @@
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.111s
+
+OK
+{
+  "existing_semantic_validator_errors": [],
+  "findings_by_code": {
+    "excluded_well_retains_type": 650,
+    "missing_symbol": 34
+  }
+}
+Additional source comparison: both warning multisets are unchanged before/after cleanup.
+All 34 missing-symbol warnings are EGFP / TC records; none is a named disease variant.

@@ -1,0 +1,1394 @@
+{
+  "checked_utc": "2026-12-07T14:21:55.400858+00:00",
+  "limitations": [
+    "Snapshot only; the queue can advance while this audit runs.",
+    "These outputs use pre-handoff metadata and frozen source 040fd229, not the new GBA canonical grouping.",
+    "Artifact integrity, finite AUROCs and baseline fold reconciliation do not establish numerical or hit-call equivalence.",
+    "Old B13/B14 receipts confirm successful exits/input checks, not independent validation of every older output.",
+    "No downstream notebooks, model training, retries, overwrites or S3 writes were performed by this verifier."
+  ],
+  "older_refresh_exit_receipts": {
+    "13": {
+      "exit_code": 0,
+      "finished_utc": "2026-12-07T07:18:03Z",
+      "requires_post_run_verification": true
+    },
+    "14": {
+      "exit_code": 0,
+      "finished_utc": "2026-12-07T07:27:55Z",
+      "requires_post_run_verification": true
+    }
+  },
+  "older_refresh_provenance_completions": [
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T07:16:21.012238+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/launch_provenance/2025_01_27_Batch_13/20261207T035711-1flp3eze/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T07:18:03.938567+00:00",
+      "legacy_cache_reuse_possible": true,
+      "path": "2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/launch_provenance/2025_01_27_Batch_13/20261207T071621-5uujcvd8/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T07:24:38.643631+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/launch_provenance/2025_01_28_Batch_14/20261207T035711-7a5noao9/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T07:27:55.238314+00:00",
+      "legacy_cache_reuse_possible": true,
+      "path": "2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/launch_provenance/2025_01_28_Batch_14/20261207T072438-700pdinq/completion.json",
+      "status": "completed_input_hash_checks"
+    }
+  ],
+  "provenance_completions": [
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T08:53:32.869587+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2024_01_23_Batch_7/20261207T072849-fm0q3g_x/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T08:34:33.513066+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2024_02_06_Batch_8/20261207T072823-omg_uq32/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T13:56:05.744512+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2024_02_06_Batch_8/20261207T132255-xqzaeudz/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T09:10:49.484121+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2024_12_09_Batch_11/20261207T085344-u953eqyw/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T08:49:11.142408+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2024_12_09_Batch_12/20261207T083445-xuauer8m/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T14:16:12.247962+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2024_12_09_Batch_12/20261207T135616-i2e8j604/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T11:59:31.328506+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2025_01_27_Batch_13/20261207T091104-30bxx6bi/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T11:47:38.803331+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2025_01_28_Batch_14/20261207T084927-mswcp35d/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T12:30:36.383317+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2025_03_17_Batch_15/20261207T115939-it9ig44b/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T12:01:42.365728+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2025_03_17_Batch_16/20261207T114748-4s8g2bk0/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T13:41:38.688563+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2025_06_10_Batch_18/20261207T123054-dopgnqxz/completion.json",
+      "status": "completed_input_hash_checks"
+    },
+    {
+      "changed_inputs": [],
+      "command_exit_code": 0,
+      "completed_utc": "2026-12-07T13:22:41.526502+00:00",
+      "legacy_cache_reuse_possible": false,
+      "path": "2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/outputs/launch_provenance/2025_06_10_Batch_19/20261207T120203-rpil_52f/completion.json",
+      "status": "completed_input_hash_checks"
+    }
+  ],
+  "queue_events": [
+    {
+      "event": "queued",
+      "evidence_commit": "858e192bb3df80357f1430c85c6260fd99b9b08b",
+      "jobs": [
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19
+      ],
+      "plan_sha256": "ae7ea67137e03fddde77bd3dc73a53918abd17ff585f0fabd33fae1c736e7edf",
+      "recipe_sha256": "894298090ec3c3c070cc16807f52ad81dd52c8496b15e12cef692499bdaf01ea",
+      "source_commit": "040fd2290d2f3f8a6a01350f349993dea51f747a",
+      "utc": "2026-12-07T07:17:08.521196+00:00"
+    },
+    {
+      "event": "prior_workers_exited",
+      "utc": "2026-12-07T07:28:09.205789+00:00"
+    },
+    {
+      "batch": "2024_02_06_Batch_8",
+      "cpu_utilization_pct": 1.1,
+      "event": "resources_checked",
+      "memory_available_bytes": 724691103744,
+      "phase": "baselines",
+      "utc": "2026-12-07T07:28:10.210966+00:00"
+    },
+    {
+      "batch": "2024_01_23_Batch_7",
+      "cpu_utilization_pct": 1.1,
+      "event": "resources_checked",
+      "memory_available_bytes": 724685942784,
+      "phase": "baselines",
+      "utc": "2026-12-07T07:28:10.211604+00:00"
+    },
+    {
+      "affinity": "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+      "batch": "2024_02_06_Batch_8",
+      "command": [
+        "taskset",
+        "-c",
+        "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "8",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/classify_baselines.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "baselines",
+      "utc": "2026-12-07T07:28:23.437684+00:00"
+    },
+    {
+      "affinity": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+      "batch": "2024_01_23_Batch_7",
+      "command": [
+        "taskset",
+        "-c",
+        "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "7",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/classify_baselines.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "baselines",
+      "utc": "2026-12-07T07:28:49.224833+00:00"
+    },
+    {
+      "batch": "2024_02_06_Batch_8",
+      "event": "job_completed",
+      "phase": "baselines",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2024_02_06_Batch_8/baseline_summary.json",
+      "summary_sha256": "551170ba40d360e7d7750b437a3df731b20574621b94e02da8371e9f53792e0d",
+      "utc": "2026-12-07T08:34:33.520447+00:00"
+    },
+    {
+      "batch": "2024_12_09_Batch_12",
+      "cpu_utilization_pct": 6.9,
+      "event": "resources_checked",
+      "memory_available_bytes": 439612719104,
+      "phase": "baselines",
+      "utc": "2026-12-07T08:34:34.525230+00:00"
+    },
+    {
+      "affinity": "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+      "batch": "2024_12_09_Batch_12",
+      "command": [
+        "taskset",
+        "-c",
+        "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "12",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/classify_baselines.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+        "--plate_layout",
+        "multi_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "baselines",
+      "utc": "2026-12-07T08:34:45.028733+00:00"
+    },
+    {
+      "batch": "2024_12_09_Batch_12",
+      "event": "job_completed",
+      "phase": "baselines",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2024_12_09_Batch_12/baseline_summary.json",
+      "summary_sha256": "defd7f56b0b8e6104faca07484be113bd141636f70f9e8e7169da6201b6a314f",
+      "utc": "2026-12-07T08:49:11.149655+00:00"
+    },
+    {
+      "batch": "2025_01_28_Batch_14",
+      "cpu_utilization_pct": 6.3,
+      "event": "resources_checked",
+      "memory_available_bytes": 614143422464,
+      "phase": "baselines",
+      "utc": "2026-12-07T08:49:12.153529+00:00"
+    },
+    {
+      "affinity": "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+      "batch": "2025_01_28_Batch_14",
+      "command": [
+        "taskset",
+        "-c",
+        "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "14",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/classify_baselines.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "baselines",
+      "utc": "2026-12-07T08:49:27.571318+00:00"
+    },
+    {
+      "batch": "2024_01_23_Batch_7",
+      "event": "job_completed",
+      "phase": "baselines",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2024_01_23_Batch_7/baseline_summary.json",
+      "summary_sha256": "e3e7265d520b54acfd8ea69e2962d02bcb642b597b59bc80191926dc139b7c26",
+      "utc": "2026-12-07T08:53:32.876921+00:00"
+    },
+    {
+      "batch": "2024_12_09_Batch_11",
+      "cpu_utilization_pct": 0.7,
+      "event": "resources_checked",
+      "memory_available_bytes": 632460382208,
+      "phase": "baselines",
+      "utc": "2026-12-07T08:53:33.880665+00:00"
+    },
+    {
+      "affinity": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+      "batch": "2024_12_09_Batch_11",
+      "command": [
+        "taskset",
+        "-c",
+        "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "11",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/classify_baselines.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_12_09_Batch_11/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+        "--plate_layout",
+        "multi_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "baselines",
+      "utc": "2026-12-07T08:53:44.455484+00:00"
+    },
+    {
+      "batch": "2024_12_09_Batch_11",
+      "event": "job_completed",
+      "phase": "baselines",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2024_12_09_Batch_11/baseline_summary.json",
+      "summary_sha256": "6875704117c8e1ec35b342359730b2309415f36f1428dd8be4ff4c1893772824",
+      "utc": "2026-12-07T09:10:49.491454+00:00"
+    },
+    {
+      "batch": "2025_01_27_Batch_13",
+      "cpu_utilization_pct": 1.1,
+      "event": "resources_checked",
+      "memory_available_bytes": 602646003712,
+      "phase": "baselines",
+      "utc": "2026-12-07T09:10:50.495632+00:00"
+    },
+    {
+      "affinity": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+      "batch": "2025_01_27_Batch_13",
+      "command": [
+        "taskset",
+        "-c",
+        "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "13",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/classify_baselines.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/batch_profiles/2025_01_27_Batch_13/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "baselines",
+      "utc": "2026-12-07T09:11:04.479175+00:00"
+    },
+    {
+      "batch": "2025_01_28_Batch_14",
+      "event": "job_completed",
+      "phase": "baselines",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_01_28_Batch_14/baseline_summary.json",
+      "summary_sha256": "f256573a31989ed3bb607bf86ccc56e9e736e306506a6eec2752200b3f1458e8",
+      "utc": "2026-12-07T11:47:38.811590+00:00"
+    },
+    {
+      "batch": "2025_03_17_Batch_16",
+      "cpu_utilization_pct": 2.0,
+      "event": "resources_checked",
+      "memory_available_bytes": 339535073280,
+      "phase": "baselines",
+      "utc": "2026-12-07T11:47:39.815691+00:00"
+    },
+    {
+      "affinity": "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+      "batch": "2025_03_17_Batch_16",
+      "command": [
+        "taskset",
+        "-c",
+        "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "16",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/classify_baselines.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_03_17_Batch_16/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "baselines",
+      "utc": "2026-12-07T11:47:48.224643+00:00"
+    },
+    {
+      "batch": "2025_01_27_Batch_13",
+      "event": "job_completed",
+      "phase": "baselines",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_01_27_Batch_13/baseline_summary.json",
+      "summary_sha256": "5714b474e9cd206129bfece9e438d756dfba3ec3517bed822f4f0ac22d6d90aa",
+      "utc": "2026-12-07T11:59:31.335895+00:00"
+    },
+    {
+      "batch": "2025_03_17_Batch_15",
+      "cpu_utilization_pct": 1.0,
+      "event": "resources_checked",
+      "memory_available_bytes": 326352670720,
+      "phase": "baselines",
+      "utc": "2026-12-07T11:59:32.339659+00:00"
+    },
+    {
+      "affinity": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+      "batch": "2025_03_17_Batch_15",
+      "command": [
+        "taskset",
+        "-c",
+        "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "15",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/classify_baselines.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_03_17_Batch_15/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "baselines",
+      "utc": "2026-12-07T11:59:39.472965+00:00"
+    },
+    {
+      "batch": "2025_03_17_Batch_16",
+      "event": "job_completed",
+      "phase": "baselines",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_03_17_Batch_16/baseline_summary.json",
+      "summary_sha256": "4aa00295400e9f6c82df62aad190c06547cc78d4b0ce573bcbd592d6a5114879",
+      "utc": "2026-12-07T12:01:42.373193+00:00"
+    },
+    {
+      "batch": "2025_06_10_Batch_19",
+      "cpu_utilization_pct": 1.2,
+      "event": "resources_checked",
+      "memory_available_bytes": 327672987648,
+      "phase": "baselines",
+      "utc": "2026-12-07T12:01:43.377881+00:00"
+    },
+    {
+      "affinity": "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+      "batch": "2025_06_10_Batch_19",
+      "command": [
+        "taskset",
+        "-c",
+        "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "19",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/classify_baselines.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_06_10_Batch_19/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "baselines",
+      "utc": "2026-12-07T12:02:03.700280+00:00"
+    },
+    {
+      "batch": "2025_03_17_Batch_15",
+      "event": "job_completed",
+      "phase": "baselines",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_03_17_Batch_15/baseline_summary.json",
+      "summary_sha256": "045e27bae3ff10dcd4a5aab191c320bbf2cd530d553aceb729fa89db1adb45ea",
+      "utc": "2026-12-07T12:30:36.390737+00:00"
+    },
+    {
+      "batch": "2025_06_10_Batch_18",
+      "cpu_utilization_pct": 3.5,
+      "event": "resources_checked",
+      "memory_available_bytes": 475775123456,
+      "phase": "baselines",
+      "utc": "2026-12-07T12:30:37.395533+00:00"
+    },
+    {
+      "affinity": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+      "batch": "2025_06_10_Batch_18",
+      "command": [
+        "taskset",
+        "-c",
+        "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "18",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/classify_baselines.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_06_10_Batch_18/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "baselines",
+      "utc": "2026-12-07T12:30:54.694877+00:00"
+    },
+    {
+      "batch": "2025_06_10_Batch_19",
+      "event": "job_completed",
+      "phase": "baselines",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_06_10_Batch_19/baseline_summary.json",
+      "summary_sha256": "e18728abfe1a0a496d3f138ffcb598bced0ec286b9272aadfa2bea0d15100e45",
+      "utc": "2026-12-07T13:22:41.533743+00:00"
+    },
+    {
+      "batch": "2024_02_06_Batch_8",
+      "cpu_utilization_pct": 2.5,
+      "event": "resources_checked",
+      "memory_available_bytes": 613786132480,
+      "phase": "classification",
+      "utc": "2026-12-07T13:22:42.537662+00:00"
+    },
+    {
+      "affinity": "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+      "batch": "2024_02_06_Batch_8",
+      "command": [
+        "taskset",
+        "-c",
+        "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "8",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/rerun_classification.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "classification",
+      "utc": "2026-12-07T13:22:55.194827+00:00"
+    },
+    {
+      "batch": "2025_06_10_Batch_18",
+      "event": "job_completed",
+      "phase": "baselines",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_06_10_Batch_18/baseline_summary.json",
+      "summary_sha256": "cf3406860ddd8b489ef0c6523217b8b1dab680d97760ecaecef8587631467591",
+      "utc": "2026-12-07T13:41:38.695862+00:00"
+    },
+    {
+      "batch": "2024_01_23_Batch_7",
+      "cpu_utilization_pct": 0.7,
+      "event": "resources_checked",
+      "memory_available_bytes": 543353270272,
+      "phase": "classification",
+      "utc": "2026-12-07T13:41:39.699459+00:00"
+    },
+    {
+      "affinity": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+      "batch": "2024_01_23_Batch_7",
+      "command": [
+        "taskset",
+        "-c",
+        "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "7",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/rerun_classification.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_01_23_Batch_7/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "classification",
+      "utc": "2026-12-07T13:42:18.715707+00:00"
+    },
+    {
+      "batch": "2024_02_06_Batch_8",
+      "event": "job_completed",
+      "phase": "classification",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2024_02_06_Batch_8/classification_summary.json",
+      "summary_sha256": "74bf65e75f2039d49b45a37f9487fb6bf994bfb02fc7c937091de0ead6322e26",
+      "utc": "2026-12-07T13:56:05.751947+00:00"
+    },
+    {
+      "batch": "2024_12_09_Batch_12",
+      "cpu_utilization_pct": 2.5,
+      "event": "resources_checked",
+      "memory_available_bytes": 491578757120,
+      "phase": "classification",
+      "utc": "2026-12-07T13:56:06.756900+00:00"
+    },
+    {
+      "affinity": "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+      "batch": "2024_12_09_Batch_12",
+      "command": [
+        "taskset",
+        "-c",
+        "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "12",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/rerun_classification.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_12_09_Batch_12/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification",
+        "--plate_layout",
+        "multi_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "classification",
+      "utc": "2026-12-07T13:56:16.334117+00:00"
+    },
+    {
+      "batch": "2024_12_09_Batch_12",
+      "event": "job_completed",
+      "phase": "classification",
+      "summary": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2024_12_09_Batch_12/classification_summary.json",
+      "summary_sha256": "77c75a82ee6bdc3eefe41dd15e1e9a120c524ec481a0b134ce00e18cdec8a272",
+      "utc": "2026-12-07T14:16:12.255298+00:00"
+    },
+    {
+      "batch": "2025_01_28_Batch_14",
+      "cpu_utilization_pct": 0.8,
+      "event": "resources_checked",
+      "memory_available_bytes": 656963981312,
+      "phase": "classification",
+      "utc": "2026-12-07T14:16:13.259476+00:00"
+    },
+    {
+      "affinity": "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+      "batch": "2025_01_28_Batch_14",
+      "command": [
+        "taskset",
+        "-c",
+        "64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "launch_provenance.py",
+        "--batch",
+        "14",
+        "--",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+        "classification/rerun_classification.py",
+        "--input_path",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+        "--input_path_orig",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/wt_role_refresh_20261206/workspace/2.snakemake_pipeline/outputs/batch_profiles/2025_01_28_Batch_14/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+        "--output_dir",
+        "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification",
+        "--plate_layout",
+        "single_rep",
+        "--cc_threshold",
+        "20"
+      ],
+      "event": "job_started",
+      "phase": "classification",
+      "utc": "2026-12-07T14:16:27.060291+00:00"
+    }
+  ],
+  "queue_snapshot_sha256": "f8abc3f82fcf0aee43254d85660180c536f00093e43eafd0ca884cc22fccab27",
+  "verified_completed_summaries": [
+    {
+      "artifacts_checked": {
+        "auroc_baselines.csv": {
+          "bytes": 71978,
+          "sha256": "4a3cb626617b9e7ae3a98f814b5467c22af55d5490e9cae1471db7d927a2b8ec"
+        },
+        "classifier_info_baselines.csv": {
+          "bytes": 1635133,
+          "sha256": "3b6a21354186a8bb403e1ee1991d0ac7a4838f2ee74d6b31ac013bac787beb53"
+        },
+        "classify_baselines.log": {
+          "bytes": 3538934,
+          "sha256": "4f39b86a7f7719add264d8928225e327ffb0e70db675a63edc6cc17c0cde4886"
+        },
+        "feat_importance_baselines.csv": {
+          "bytes": 832390,
+          "sha256": "18b0b954c0e2b1648ad0adeda91ddcb270467750610c65deaff15cedb1dca4f3"
+        },
+        "fold_eligibility.csv": {
+          "bytes": 1567462,
+          "sha256": "7ae99f5f80f4abec195450cd08e47b31b1f8a8847444f1788d26f68110baf385"
+        },
+        "metrics_baselines.csv": {
+          "bytes": 5167198,
+          "sha256": "9f8c8a28e4786ce61cd93be99575c2ab16353e39330fbcf5059eb1178fb5289b"
+        },
+        "predictions_baselines.parquet": {
+          "bytes": 90217706,
+          "sha256": "d96917be0d750759bc5959de27728a054119fd3a2d3e402237ab3871d36b3367"
+        }
+      },
+      "batch": "2024_01_23_Batch_7",
+      "eligibility_reconciled": true,
+      "metric_rows": 13972,
+      "phase": "baselines",
+      "summary": {
+        "bytes": 4124,
+        "sha256": "e3e7265d520b54acfd8ea69e2962d02bcb642b597b59bc80191926dc139b7c26"
+      },
+      "supported_folds_per_feature": 1996,
+      "unsupported_folds_per_feature": {
+        "missing_training_class": 4
+      }
+    },
+    {
+      "artifacts_checked": {
+        "auroc_baselines.csv": {
+          "bytes": 67936,
+          "sha256": "d4156152a9782817035113f68f2f5d0847a7e43deb70829bfaf04005613eaebe"
+        },
+        "classifier_info_baselines.csv": {
+          "bytes": 1308763,
+          "sha256": "8327fb78a1a3ecc8c3f23ce7da4c642b0129ceb1e0efe7a70903bf1adbefb9ba"
+        },
+        "classify_baselines.log": {
+          "bytes": 2890299,
+          "sha256": "33284639bde1f394f1c8c09b97825749d05331778f3d9ecca0958a1c87a85c11"
+        },
+        "feat_importance_baselines.csv": {
+          "bytes": 679255,
+          "sha256": "055097d635e6386f49ccd847865fed0bf8a583a166bff8c338feb4ae90462950"
+        },
+        "fold_eligibility.csv": {
+          "bytes": 1277053,
+          "sha256": "f2a451fa494e0e7809a3edf00ccbec483dec4c86ea8760ac528098fbb9609e5c"
+        },
+        "metrics_baselines.csv": {
+          "bytes": 4142104,
+          "sha256": "a531f7f543899b33a470adbddc964c3dd7d17261a18c265cea7866bfdb9121e6"
+        },
+        "predictions_baselines.parquet": {
+          "bytes": 29478761,
+          "sha256": "d8a62e1698249a80c0f5f7efa8e9aab9dee48d52712d668df9fa584d81ca56b6"
+        }
+      },
+      "batch": "2024_02_06_Batch_8",
+      "eligibility_reconciled": true,
+      "metric_rows": 11340,
+      "phase": "baselines",
+      "summary": {
+        "bytes": 4122,
+        "sha256": "551170ba40d360e7d7750b437a3df731b20574621b94e02da8371e9f53792e0d"
+      },
+      "supported_folds_per_feature": 1620,
+      "unsupported_folds_per_feature": {
+        "missing_test_class": 3,
+        "missing_training_class": 6
+      }
+    },
+    {
+      "artifacts_checked": {
+        "auroc_baselines.csv": {
+          "bytes": 15672,
+          "sha256": "27698d73b49df92ab165e0c2da3d69d5c4efee43c206204dc4b969103bc4092b"
+        },
+        "classifier_info_baselines.csv": {
+          "bytes": 371780,
+          "sha256": "c7542b7bdbfa3d1ea29e9765358da8d70228b54a23f52f6bdfead119f670bd15"
+        },
+        "classify_baselines.log": {
+          "bytes": 805203,
+          "sha256": "fd6b94c0e4fd33eed8f41d5f3ee709fb6862c346108b5c3fb573dfd5dd41359d"
+        },
+        "feat_importance_baselines.csv": {
+          "bytes": 196710,
+          "sha256": "f1d9f3f1bb3e4fd15451cb38c824d607dfd21f1c92b3651234274185d0bcc8b8"
+        },
+        "fold_eligibility.csv": {
+          "bytes": 320942,
+          "sha256": "1f98a54caa83ab29a0791da1e25f7e8f8d300f98af268be92bf6d7c59b773576"
+        },
+        "metrics_baselines.csv": {
+          "bytes": 1178736,
+          "sha256": "19a6a720b475e190a1d6f100e188415ea357345b8159da0297c1d4485a3ca3e0"
+        },
+        "predictions_baselines.parquet": {
+          "bytes": 34535100,
+          "sha256": "c7a5b41b08f8e52afe50730e97a5366626e0dc4782adc0d00ee6ff9bdec3b8bd"
+        }
+      },
+      "batch": "2024_12_09_Batch_11",
+      "eligibility_reconciled": true,
+      "metric_rows": 3192,
+      "phase": "baselines",
+      "summary": {
+        "bytes": 4085,
+        "sha256": "6875704117c8e1ec35b342359730b2309415f36f1428dd8be4ff4c1893772824"
+      },
+      "supported_folds_per_feature": 456,
+      "unsupported_folds_per_feature": {
+        "unsupported_control_well_count": 34
+      }
+    },
+    {
+      "artifacts_checked": {
+        "auroc_baselines.csv": {
+          "bytes": 15887,
+          "sha256": "9988ebd407eb6a57224a18ce08a451ba7ab2427f425727c4d1b6a2435214d42c"
+        },
+        "classifier_info_baselines.csv": {
+          "bytes": 375225,
+          "sha256": "ad370cb1354003d3afda59d20a326f28c771569e96970e8beda812e5f05754ce"
+        },
+        "classify_baselines.log": {
+          "bytes": 804965,
+          "sha256": "9c1c126631d9b99b025a78e08e5394de53d5c3099670aa06d17cb51cc62143f9"
+        },
+        "feat_importance_baselines.csv": {
+          "bytes": 199388,
+          "sha256": "9feb9ba40ec7d2c94f633160a703389b521f1bfcdfddd5af446c593d5dae3ede"
+        },
+        "fold_eligibility.csv": {
+          "bytes": 320753,
+          "sha256": "e1b1a9a2e9bc9e7e4cb65f15b66553bdafe093a4606a2a5fdd6968395d4a2697"
+        },
+        "metrics_baselines.csv": {
+          "bytes": 1190447,
+          "sha256": "84f63353100b0caa88103a40d8cda9dd014442f6d46e98e11f9b7cac39fa8a78"
+        },
+        "predictions_baselines.parquet": {
+          "bytes": 29948457,
+          "sha256": "3ae3420fd827b4326c3a1d375854679b99a05d40c4954d2215b25c559831d9d7"
+        }
+      },
+      "batch": "2024_12_09_Batch_12",
+      "eligibility_reconciled": true,
+      "metric_rows": 3234,
+      "phase": "baselines",
+      "summary": {
+        "bytes": 4085,
+        "sha256": "defd7f56b0b8e6104faca07484be113bd141636f70f9e8e7169da6201b6a314f"
+      },
+      "supported_folds_per_feature": 462,
+      "unsupported_folds_per_feature": {
+        "unsupported_control_well_count": 28
+      }
+    },
+    {
+      "artifacts_checked": {
+        "auroc_baselines.csv": {
+          "bytes": 82850,
+          "sha256": "0c87b69a28a65fdba7e2b1bbe62184ccf9ddb59f77a059b3632429d6ca6de164"
+        },
+        "classifier_info_baselines.csv": {
+          "bytes": 3130390,
+          "sha256": "7c9778fe908025c9ffc1eac3885daed7ac131d98a19b35277d38033b93809e18"
+        },
+        "classify_baselines.log": {
+          "bytes": 6720668,
+          "sha256": "da947bfb68bfc60fc2fc01aabc34d170e5e2c40d9fdcbbcd2cd2df1f42ff3076"
+        },
+        "feat_importance_baselines.csv": {
+          "bytes": 1579844,
+          "sha256": "13e12ed087d2105f85856da28481eada5bbf708e792d324511c647c076d19ddb"
+        },
+        "fold_eligibility.csv": {
+          "bytes": 3020825,
+          "sha256": "c2a805541624d00ff0a56514b6d18eb5462be65175737eb769d528c223076723"
+        },
+        "metrics_baselines.csv": {
+          "bytes": 9790151,
+          "sha256": "aabffeeea57768fea6d1c9ebf80cde8204c8a854d5e8d63411e908400f10acfb"
+        },
+        "predictions_baselines.parquet": {
+          "bytes": 203743532,
+          "sha256": "3dab4ff3814d985ad8d8034be01458161177c93089f0ab251dc4ce718d44d246"
+        }
+      },
+      "batch": "2025_01_27_Batch_13",
+      "eligibility_reconciled": true,
+      "metric_rows": 26019,
+      "phase": "baselines",
+      "summary": {
+        "bytes": 4092,
+        "sha256": "5714b474e9cd206129bfece9e438d756dfba3ec3517bed822f4f0ac22d6d90aa"
+      },
+      "supported_folds_per_feature": 3717,
+      "unsupported_folds_per_feature": {
+        "missing_test_plate": 16,
+        "missing_training_class": 36
+      }
+    },
+    {
+      "artifacts_checked": {
+        "auroc_baselines.csv": {
+          "bytes": 82500,
+          "sha256": "9a980f3debc90949d17f0b90e53bc31725170e6864031d9d58fa71b16a32c206"
+        },
+        "classifier_info_baselines.csv": {
+          "bytes": 3107267,
+          "sha256": "1d247098bce26f53144f5a075f52339fc671788956f5a72a453e3b740df4d4a2"
+        },
+        "classify_baselines.log": {
+          "bytes": 6674702,
+          "sha256": "4c860bc3b45ee1b5bc1daf18faa1a03991f385b26e07e7394e71495ff8b18c04"
+        },
+        "feat_importance_baselines.csv": {
+          "bytes": 1569824,
+          "sha256": "c546480779a8e03e7998d89f305eaf1572198221f5d509e31431cc24c80ed3f1"
+        },
+        "fold_eligibility.csv": {
+          "bytes": 3000138,
+          "sha256": "4624fc2981b72390a3d01846f405c97df60d1f960c7bc2dc012a694857df20b7"
+        },
+        "metrics_baselines.csv": {
+          "bytes": 9669816,
+          "sha256": "7018901913a941b2b866a9814af34bba156183ef6dc62a2ab048bf29c660b46f"
+        },
+        "predictions_baselines.parquet": {
+          "bytes": 192127060,
+          "sha256": "aa087bff18e374702e8d900c3e90073ed6c08ea3d7eb09b4fc9cee88777fe235"
+        }
+      },
+      "batch": "2025_01_28_Batch_14",
+      "eligibility_reconciled": true,
+      "metric_rows": 25837,
+      "phase": "baselines",
+      "summary": {
+        "bytes": 4133,
+        "sha256": "f256573a31989ed3bb607bf86ccc56e9e736e306506a6eec2752200b3f1458e8"
+      },
+      "supported_folds_per_feature": 3691,
+      "unsupported_folds_per_feature": {
+        "missing_test_plate": 16,
+        "missing_training_class": 36
+      }
+    },
+    {
+      "artifacts_checked": {
+        "auroc_baselines.csv": {
+          "bytes": 27107,
+          "sha256": "65360a29dd3254905dba23e00cf0bec33a98f3b227efda54a1e7db94b78acc4a"
+        },
+        "classifier_info_baselines.csv": {
+          "bytes": 693306,
+          "sha256": "9dbb0bb687e0f5ef51ba9b6146b9ff114b0b2156964b6cf7d47edc2a769fce96"
+        },
+        "classify_baselines.log": {
+          "bytes": 1473755,
+          "sha256": "905eda0ff2f3f43ea20c59b46380eba430dc6796d9f45fee4f78f9a12fdaa855"
+        },
+        "feat_importance_baselines.csv": {
+          "bytes": 350111,
+          "sha256": "123de653e3b495da50cbb1606b35664557ac8bd23515e0d6ae012d9d4ef3b3b4"
+        },
+        "fold_eligibility.csv": {
+          "bytes": 664282,
+          "sha256": "843bd83d78b47f72e86cab9626ee8ed63c537c0781f034acf5fcc575f9bf802d"
+        },
+        "metrics_baselines.csv": {
+          "bytes": 2160984,
+          "sha256": "33dacc489f468abfe168fa8d08384ad0a8bdd97256c0ab179b271096d21a21fd"
+        },
+        "predictions_baselines.parquet": {
+          "bytes": 61439830,
+          "sha256": "d1da30094aed8fe68847ff5ad3ab9444fe7a4c0930aedcf371245fd3b97a50ad"
+        }
+      },
+      "batch": "2025_03_17_Batch_15",
+      "eligibility_reconciled": true,
+      "metric_rows": 5726,
+      "phase": "baselines",
+      "summary": {
+        "bytes": 4086,
+        "sha256": "045e27bae3ff10dcd4a5aab191c320bbf2cd530d553aceb729fa89db1adb45ea"
+      },
+      "supported_folds_per_feature": 818,
+      "unsupported_folds_per_feature": {
+        "missing_test_class": 1,
+        "missing_training_class": 3
+      }
+    },
+    {
+      "artifacts_checked": {
+        "auroc_baselines.csv": {
+          "bytes": 27497,
+          "sha256": "fa8e0a4d6066cee57e2cbbc0341a1b833958c35513e1c87049d7c9b4fefed4df"
+        },
+        "classifier_info_baselines.csv": {
+          "bytes": 706172,
+          "sha256": "f7bf093309420ffe5430e22fdfe036b892e2e25cdcbcb8532bc1fffc1a4a4df0"
+        },
+        "classify_baselines.log": {
+          "bytes": 1493546,
+          "sha256": "736da3caa5592d36de274377714a4c0fcd78190d84e91939c19f004a367a9906"
+        },
+        "feat_importance_baselines.csv": {
+          "bytes": 356345,
+          "sha256": "0b0e3c414b41fd8e43e342e62e1f951777e14d54ca2168a09f8d8642d46124c1"
+        },
+        "fold_eligibility.csv": {
+          "bytes": 673441,
+          "sha256": "b3f8e2ebc5a0a912c35a264ca4c02cb8e81365c44d2b9309267d5782cfe71d5b"
+        },
+        "metrics_baselines.csv": {
+          "bytes": 2197956,
+          "sha256": "e90f40f53357fe6c8e912bb71bbc0f4f085a2405472b3ee490979a539e21b682"
+        },
+        "predictions_baselines.parquet": {
+          "bytes": 66955730,
+          "sha256": "b973ce2a7fbb43a79dc67e6773915880b10e3db18b4b47ebc33fb03a8919cf5f"
+        }
+      },
+      "batch": "2025_03_17_Batch_16",
+      "eligibility_reconciled": true,
+      "metric_rows": 5824,
+      "phase": "baselines",
+      "summary": {
+        "bytes": 4085,
+        "sha256": "4aa00295400e9f6c82df62aad190c06547cc78d4b0ce573bcbd592d6a5114879"
+      },
+      "supported_folds_per_feature": 832,
+      "unsupported_folds_per_feature": {
+        "missing_training_class": 1
+      }
+    },
+    {
+      "artifacts_checked": {
+        "auroc_baselines.csv": {
+          "bytes": 63130,
+          "sha256": "adf6271b37c967d0a1544d05b5ced7af34b9c8935180a75c53877f7cab033496"
+        },
+        "classifier_info_baselines.csv": {
+          "bytes": 1561154,
+          "sha256": "44d67baed47e4375dcfc7d1c7ab3df88eaaf94710cb93bf077ea1f3fd854efa7"
+        },
+        "classify_baselines.log": {
+          "bytes": 3205289,
+          "sha256": "fb6e7d1ba391c893ec6934dbaf6c85a2714b443a8672a6975cca9e53ec2bbc86"
+        },
+        "feat_importance_baselines.csv": {
+          "bytes": 753200,
+          "sha256": "f8ea4a009f5bf8f116ccdcd38e55a86618e7cd7f0b5167e37de48f337eb0866a"
+        },
+        "fold_eligibility.csv": {
+          "bytes": 1485399,
+          "sha256": "13a2c851bacdda950a7a61e9c51abfd4daa5534811c4f120bd5ee938d6a33e29"
+        },
+        "metrics_baselines.csv": {
+          "bytes": 4696593,
+          "sha256": "92282bd5cb407e7293cb4f2dede000831c42be4ae48b6d3b13d0cab08de1e757"
+        },
+        "predictions_baselines.parquet": {
+          "bytes": 178364393,
+          "sha256": "47beb7e06eaf2e408e0fc55748a9ec3d5276698e2d4e22d624b99a9f0669a7f7"
+        }
+      },
+      "batch": "2025_06_10_Batch_18",
+      "eligibility_reconciled": true,
+      "metric_rows": 12229,
+      "phase": "baselines",
+      "summary": {
+        "bytes": 4092,
+        "sha256": "cf3406860ddd8b489ef0c6523217b8b1dab680d97760ecaecef8587631467591"
+      },
+      "supported_folds_per_feature": 1747,
+      "unsupported_folds_per_feature": {
+        "missing_training_class": 3
+      }
+    },
+    {
+      "artifacts_checked": {
+        "auroc_baselines.csv": {
+          "bytes": 63094,
+          "sha256": "44da6d89863765b87ffdab5772546df7e68ef08be66f8da5a8fd67fa7c75aabe"
+        },
+        "classifier_info_baselines.csv": {
+          "bytes": 1552315,
+          "sha256": "bd2b4477bfd73b9406bc19a16d368d0688fd655b85c4e1067354581978e31b44"
+        },
+        "classify_baselines.log": {
+          "bytes": 3174567,
+          "sha256": "a461475dfa1923d9c91f7fad8a59b2cfd620c4a8843137bd8ae44320d6d1ed55"
+        },
+        "feat_importance_baselines.csv": {
+          "bytes": 746648,
+          "sha256": "b8ed9bfdbf53a0de41f89f762377c320763d3657923b22924fffbeb1ae9c0a1c"
+        },
+        "fold_eligibility.csv": {
+          "bytes": 1471185,
+          "sha256": "5253ec30a778ba596aeface5dca479b5d4d470180acd5ccf5da63daba99bc7e3"
+        },
+        "metrics_baselines.csv": {
+          "bytes": 4653194,
+          "sha256": "34d07c33db29b19427e7e8098213e3d5b19ddd2b461b609e84689bd2f238985a"
+        },
+        "predictions_baselines.parquet": {
+          "bytes": 201441546,
+          "sha256": "011a78077f3304581c3339333bf199681f2867e1c272cc7a1c97919299f9d8f1"
+        }
+      },
+      "batch": "2025_06_10_Batch_19",
+      "eligibility_reconciled": true,
+      "metric_rows": 12117,
+      "phase": "baselines",
+      "summary": {
+        "bytes": 4092,
+        "sha256": "e18728abfe1a0a496d3f138ffcb598bced0ec286b9272aadfa2bea0d15100e45"
+      },
+      "supported_folds_per_feature": 1731,
+      "unsupported_folds_per_feature": {
+        "missing_training_class": 2
+      }
+    },
+    {
+      "artifacts_checked": {
+        "classifier_info.csv": {
+          "bytes": 859887,
+          "sha256": "f08c6cb6e89399c80538c42426c4c16a7a7b7cb297ecf1cc859fd9dd70d97fbe"
+        },
+        "classifier_info_control_gfp_adj.csv": {
+          "bytes": 20846,
+          "sha256": "3005e8a6a4915a5bf8efcd5ee051eb770e268704b094fc9762e1a06e72f9357b"
+        },
+        "classifier_info_gfp_adj.csv": {
+          "bytes": 96479,
+          "sha256": "9d9f0dd0067d99d92e64369764396b09e9b638435e0409a4fdcda4116b658ff3"
+        },
+        "classify.log": {
+          "bytes": 1034275,
+          "sha256": "3c3b4fbae92fef0ca6295a331225d8f935908ea41f44ae9345f3265cae5d5092"
+        },
+        "feat_importance.csv": {
+          "bytes": 50131422,
+          "sha256": "124e0957db30c8955b8dfd1cd5cd54dfbb39c63df7fbb2f75f424820b4bebabf"
+        },
+        "feat_importance_control_gfp_adj.csv": {
+          "bytes": 372968,
+          "sha256": "cc9c3716c058cae455e8bfd76a789d091eefe52972a63d736bf31b25ff69c1de"
+        },
+        "feat_importance_gfp_adj.csv": {
+          "bytes": 2591037,
+          "sha256": "8fe81825419c9b388825558c9a9ecd1d7e5354ae5ffb1500c51e12a0c1baef2c"
+        },
+        "filtered_cells_control_gfp_adj.parquet": {
+          "bytes": 11807973,
+          "sha256": "f27439449bbf5eda0f9cfbbe89bfc49a38d769b883e1ecc82b7c59513a14209e"
+        },
+        "filtered_cells_gfp_adj.parquet": {
+          "bytes": 62054870,
+          "sha256": "952d746276782835592f0f72f50fddc81fdd6abe3951f9f162a1029299cacfa5"
+        },
+        "metrics.csv": {
+          "bytes": 2806684,
+          "sha256": "c8212809377a0897969ec5bbede750730f328d1dd06ee5ade11f09eef9dd3f40"
+        },
+        "metrics_control_gfp_adj.csv": {
+          "bytes": 70759,
+          "sha256": "0ab61ceb75e92a6f31bc163a4dd6c6b3898d1f7d6656addf4e0e61163ffd3f48"
+        },
+        "metrics_gfp_adj.csv": {
+          "bytes": 311350,
+          "sha256": "5181193f827f3daddc26d972056755f79f072811f2d8d94a4a809aa0dbd99bb1"
+        },
+        "predictions.parquet": {
+          "bytes": 20383220,
+          "sha256": "3f904facf8f3161f4efbe96d354a08340a8f5b0b8d0c1c2802ee6b69d0a38143"
+        },
+        "predictions_control_gfp_adj.parquet": {
+          "bytes": 311919,
+          "sha256": "c24a99d11ebeb36ad3a2ee9fd409ad45b953ea6a946b88b0b5e422c5bd6c3d59"
+        },
+        "predictions_gfp_adj.parquet": {
+          "bytes": 1272917,
+          "sha256": "ee0549c2fd4f3160fa485397cc0bb532ffeae780423363c11cee1e360d405ed6"
+        }
+      },
+      "batch": "2024_02_06_Batch_8",
+      "comparison_coverage_review": "still_required_legacy_handlers_can_skip_comparisons",
+      "metric_rows": {
+        "_control_gfp_adj": 212,
+        "_gfp_adj": 918,
+        "standard": 8100
+      },
+      "phase": "classification",
+      "summary": {
+        "bytes": 5879,
+        "sha256": "74bf65e75f2039d49b45a37f9487fb6bf994bfb02fc7c937091de0ead6322e26"
+      }
+    },
+    {
+      "artifacts_checked": {
+        "classifier_info.csv": {
+          "bytes": 246673,
+          "sha256": "d880e21e0bdd8a350d2318a8f374f4799254709e08668f67a34646eb635e1dc1"
+        },
+        "classifier_info_control_gfp_adj.csv": {
+          "bytes": 39235,
+          "sha256": "22a4a3113f3cb5340d6e83a1c44fdcd0f65a02b71dd5c8b79d179ab51f99b7c0"
+        },
+        "classifier_info_gfp_adj.csv": {
+          "bytes": 9295,
+          "sha256": "5f103dd3d344f6c2ad56ff874be945937a759a52c04b8e3154009155532f9222"
+        },
+        "classify.log": {
+          "bytes": 912134,
+          "sha256": "616bdc37b19bd165ce5cf0d15d892b439f1f345210f0d76d3385de47a78b2c5f"
+        },
+        "feat_importance.csv": {
+          "bytes": 10611551,
+          "sha256": "842ce59871ab02f2884f22f499f4213e406a5e6b5eb5eb5591a1589812b822dd"
+        },
+        "feat_importance_control_gfp_adj.csv": {
+          "bytes": 536079,
+          "sha256": "cdaa95d70814b02d2e7320b5ffe32b53c96afc336fcb042a0813ff3759b5904a"
+        },
+        "feat_importance_gfp_adj.csv": {
+          "bytes": 134979,
+          "sha256": "e99d92f98cb9d1321cf3cd1ae891cd94e73ff5b13c814716aa24f066d544b8c1"
+        },
+        "filtered_cells_control_gfp_adj.parquet": {
+          "bytes": 133222091,
+          "sha256": "0b37639e60aaa36c39bdf12c57749458f45f66e2e0296d01be5b564dd4d2907a"
+        },
+        "filtered_cells_gfp_adj.parquet": {
+          "bytes": 41792649,
+          "sha256": "4aadb21505664d380fd934ad51a3c011ce4b890cbf837cbba428ff19c1ed54fd"
+        },
+        "metrics.csv": {
+          "bytes": 807818,
+          "sha256": "65fbe98c34d5f3a9768816b4438c097212644bb311d1807cf89a5238ef7bf512"
+        },
+        "metrics_control_gfp_adj.csv": {
+          "bytes": 127962,
+          "sha256": "a067855d04d6fb8c4bfb3fd164ff4c0c346e9d67f929714c81b3852ff74c7e8b"
+        },
+        "metrics_gfp_adj.csv": {
+          "bytes": 31358,
+          "sha256": "88ab1b3ea3898059f17449609de8b0225579246edb4cf4aa24851a96930e55db"
+        },
+        "predictions.parquet": {
+          "bytes": 24368131,
+          "sha256": "930a4cab77554f05e9f4346cbe5fd459e5cd6bdc16f9c3ca3a253622ca585994"
+        },
+        "predictions_control_gfp_adj.parquet": {
+          "bytes": 1777036,
+          "sha256": "42681a648a133a4fe5e38513e3fa114a83593b8ec60ca05b38168020b8aa0d2a"
+        },
+        "predictions_gfp_adj.parquet": {
+          "bytes": 424872,
+          "sha256": "35c6c6d132f5190270d5c94c0514ef9e67b5fc9c93da55a2e1ff6fb6f3451fb8"
+        }
+      },
+      "batch": "2024_12_09_Batch_12",
+      "comparison_coverage_review": "still_required_legacy_handlers_can_skip_comparisons",
+      "metric_rows": {
+        "_control_gfp_adj": 366,
+        "_gfp_adj": 92,
+        "standard": 2310
+      },
+      "phase": "classification",
+      "summary": {
+        "bytes": 5890,
+        "sha256": "77c75a82ee6bdc3eefe41dd15e1e9a120c524ec481a0b134ce00e18cdec8a272"
+      }
+    }
+  ],
+  "verifier_sha256": "7c1d65db6cdefd1ea57d552ef614adc65c92bfc09d2bd3229aaa2461abd0fefe"
+}

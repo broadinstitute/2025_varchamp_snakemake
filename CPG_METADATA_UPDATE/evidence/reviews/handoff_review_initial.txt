@@ -1,0 +1,16 @@
+Found **one delivery defect**, with no unintended metadata loss or reassignment found.
+
+1. **[P2] Add the promised checksum manifest before finalizing the payload.** [README.md:25](/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_metadata_handoff/CPG_METADATA_UPDATE/README.md:25) advertises `CHECKSUMS.sha256`, but that file is absent. The maintainer’s prescribed verification command fails with “No such file or directory.” Include checksums for the finalized payload, scripts, and evidence, excluding the subsequent README as documented. The five passing tests do not establish this package-wide seal.
+
+Verified locally against `47809d8`, including untracked files:
+
+- **34 objects: 23 replacements, 11 unchanged**; manifest hashes, source Git blobs, and recorded differences agree.
+- **7,274 mapped rows and 4,726 named variant wells preserved** relative to the reviewed source. Four unmapped records remain archived; K11 remains mapped.
+- Earlier MVK exclusions, 86 carried-forward cell edits, and all **68 retained policy differences** match the evidence.
+- **372 unified-cohort absences**, all 3,181 report crosswalk rows, batch-specific roles, and 756/736 measured-label coverage reconcile.
+- GBA’s 134 case edits and 14 collision groups reconcile; USP10 assignments remain unchanged and explicitly unresolved.
+- All **five tests passed** using the requested Python; all **100 recorded run artifacts** passed independent hash checks, with metric/fold checks also passing.
+
+The intentional payload-commit placeholder is **not a finding**. Fix item 1 before finalizing delivery.
+
+Not checked: live CPG state, physical construct identity, or recomputed scientific results. No files changed; no preparation, network/AWS operations, commits, or pushes.

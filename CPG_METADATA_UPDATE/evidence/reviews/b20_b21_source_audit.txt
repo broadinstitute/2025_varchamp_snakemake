@@ -1,0 +1,107 @@
+**The justified handoff is the four metadata files, with deprecated-column cleanup. No variant identity or disease-reference-role correction is supported by this audit.** The substantive reporting issues are missing B20/B21 coverage in the global summary and single-batch results labeled `both_batches`.
+
+Audited detached HEAD `253755110d92b2a83302f1eb726377a1520e32f6`. Read repository guidance in `CLAUDE.md`; no applicable `AGENTS.md` was found. The worktree remains clean.
+
+1. **Inputs and provenance**
+
+   Copy only these files into the separate handoff branch:
+
+   | Batch | Platemap | Barcode map |
+   |---|---|---|
+   | B20 | [B20_A11_P1.txt](/tmp/varchamp-b20-b21-audit/2.snakemake_pipeline/inputs/metadata/platemaps/2026_01_05_Batch_20/platemap/B20_A11_P1.txt) | [barcode_platemap.csv](/tmp/varchamp-b20-b21-audit/2.snakemake_pipeline/inputs/metadata/platemaps/2026_01_05_Batch_20/barcode_platemap.csv) |
+   | B21 | [B21_A11_P1.txt](/tmp/varchamp-b20-b21-audit/2.snakemake_pipeline/inputs/metadata/platemaps/2026_01_05_Batch_21/platemap/B21_A11_P1.txt) | [barcode_platemap.csv](/tmp/varchamp-b20-b21-audit/2.snakemake_pipeline/inputs/metadata/platemaps/2026_01_05_Batch_21/barcode_platemap.csv) |
+
+   All four local files exactly match upstream Git blobs at [`c209edb5`](https://github.com/broadinstitute/2021_09_01_VarChAMP-data/commit/c209edb55d3292dd9895263bbfd38280f142887c). Local commit `6004971` introduced them alongside configs and Snakefiles; copying files avoids importing those unrelated changes.
+
+   Upstream history establishes:
+
+   - [`09ca863e`](https://github.com/broadinstitute/2021_09_01_VarChAMP-data/commit/09ca863e288b5beb0d4ab04987e152fbcfbbd915), February 9: initial maps/barcodes, with incomplete allele labels.
+   - [`bb99f851`](https://github.com/broadinstitute/2021_09_01_VarChAMP-data/commit/bb99f851cf84cea6e0b263d2a53c546dd81ef1c0), February 17: changed 222 allele labels per map and supplied missing GREGoR annotations.
+   - `c209edb5`, February 17: cleaned 58 reference/control labels per map—38 disease references and 20 controls—removing trailing `_` or `_NULL`. These fixes are already present locally.
+
+   The local download script identifies the CPG metadata location, but does not generate these maps. The upstream `standardize_platemaps.ipynb` inspected covers earlier batches, not B20/B21. **The original B20/B21 generating workbook/script and independent sequence confirmation were not recovered.** Git history demonstrates label provenance, not construct verification.
+
+2. **Map and barcode checks passed**
+
+   The maps are identical apart from `plate_map_name`. Each contains:
+
+   | Row type | Count |
+   |---|---:|
+   | Variants | 214 |
+   | Disease references | 38 |
+   | Transfection controls | 4 |
+   | Positive controls | 8 |
+   | Negative controls | 16 |
+   | Unannotated placeholders | 3 |
+   | **Total** | **283** |
+
+   All **280 annotated wells** have valid, unique coordinates. All 214 variant labels have consistent three-letter amino-acid formatting and match their `symbol` prefix. Each of the 38 variant genes has exactly one same-gene `disease_wt` reference. There are **108 PIGN variants and 106 other variants**.
+
+   Each barcode file has four unique technical-replicate barcodes resolving to its correct map:
+
+   - B20: `2025_11_04_B20P1T1`, `…T2`, `…T4`; `2025_11_05_B20P1T3`.
+   - B21: `2025_11_05_B21P1T1`; `2025_11_06_B21P1T3`; `2025_11_07_B21P1T2`, `…T4`.
+
+   Preserve these dates and identifiers; the January batch-directory date does not justify renaming November acquisition barcodes.
+
+3. **Exact metadata cleanup**
+
+   Remove these four columns from both platemaps:
+
+   | Deprecated column | Populated rows per map |
+   |---|---:|
+   | `aa_change` | 214 |
+   | `nt_change_cdna` | 214 |
+   | `orf_id_wt` | 252 |
+   | `ccsb_mutation_id` | 0 |
+
+   `clone_ID` and `symbol_original` are already absent. This follows the six-field deprecation recorded in local history at `c2ac6b0`; that earlier release explicitly covered other batches, so it did not clean B20/B21.
+
+   Preserve `gene_allele`, `symbol`, `node_type`, wells and source/destination coordinates. Although all populated `aa_change` values agree textually with current variant labels, that agreement is **not independent genotype evidence** and does not warrant rebuilding identities from deprecated fields. No barcode change is justified.
+
+   One separate spelling inconsistency exists: **E05, E06, F05 and F06 in both maps** use `eGFP` in both identity columns, while batch configs use `EGFP`. Normalizing those eight control rows to `EGFP` would align identifiers without changing construct identity. Keep `node_type=TC`. This is not a demonstrated variant-classification error: the standard preprocessing path removes TC rows using their existing role.
+
+4. **Blank records must not become inferred alleles**
+
+   Both maps contain the same three placeholders:
+
+   - Line 47: **K11**, destination `PIGN_GREGOR_Y2H_P01/F06`.
+   - Line 143: blank imaging well, destination `PIGN_GREGOR_Y2H_P02/F06`.
+   - Line 239: blank imaging well, destination `PIGN_GREGOR_Y2H_P03/F06`.
+
+   They have no gene, allele or role. Preserve them as source placeholders in the minimal handoff; exclude them from annotated-well/allele counts. Do not fill coordinates or identities by positional inference. No named variant exclusion is justified by these records.
+
+5. **Global versus B20/B21 reporting**
+
+   The [global summary](/tmp/varchamp-b20-b21-audit/3.downstream_analyses/outputs/2.classification_results/imaging_analyses_classification_summary_all.csv) has **1,327 unique variants and zero B20/B21 batch records**. Its last modifying commit here is `c43eca6`, December 14, 2025.
+
+   The [B20/B21 summary](/tmp/varchamp-b20-b21-audit/3.downstream_analyses/outputs/2.classification_results/2026_01_Batch_20-21/imaging_analyses_classification_summary.csv) contains **exactly all 214 mapped variants**, with no extras or missing variant labels. Only three labels overlap the global table:
+
+   | B20/B21 well | Label | Global table’s batch |
+   |---|---|---|
+   | N03 | `CALM3_Asp132Glu` | B18/19 |
+   | H03 | `CALM3_Asp94Ala` | B18/19 |
+   | L19 | `PNKP_Glu326Lys` | B15/16 |
+
+   Thus **211 labels, including all 108 PIGN variants, are absent globally**. The three overlaps do not represent B20/B21 results.
+
+   The B20/B21 generator writes its separate summary, not the global file. Its schema also differs: `allele_0` versus `gene_variant`, different AUROC column naming, no batch column, and no Mito output. Any later reporting integration needs explicit batch provenance and schema mapping; it is outside this metadata-only handoff.
+
+6. **Substantive reporting conflict: “both batches” can mean one**
+
+   [Generator lines 187–206](/tmp/varchamp-b20-b21-audit/3.downstream_analyses/scripts/generate_batch20_21_results.py:187) use the available replicate’s AUROC and hit call when the other replicate is missing.
+
+   The saved per-channel tables confirm these missing results:
+
+   | Channels | Missing B20 result | Missing B21 result |
+   |---|---|---|
+   | GFP, DNA, AGP, Morph | D21 `PNKP_Ala441Gly`; B21 `PNKP_Cys409Arg`; B19 `PNKP_Val96Leu`; E14 `TCAP_Arg33Trp`; D05 `THRA_Ser45Ile`; A24 `TUBB8_Asp88Asn` | O10 `DHCR24_Trp97Ter` |
+   | GFP_ADJ | N01 `CALM2_Asp130Asn`; L01 `CALM2_Asp96Val`; F01 `CSNK2A1_Ala389Thr`; D01 `CSNK2A1_Arg312Gln`; B01 `CSNK2A1_Gly177Ser`; B19 `PNKP_Val96Leu`; E14 `TCAP_Arg33Trp`; B11 `WT1_Ser111Phe` | J17 `COQ8A_Arg626Cys` |
+
+   Consequently, two GFP and all nine GFP_ADJ single-batch results are labeled `both_batches=true` at both thresholds. At the 95th percentile, DNA/AGP/Morph additionally have 4/2/2 such calls. These must not be described as independently reproduced hits.
+
+   The generator requires at least two classifiers after `Training_imbalance < 3`. Raw B20/B21 metric tables are absent from this checkout, so the precise upstream reason for each missing replicate cannot be established. **Do not remove these alleles from the platemaps.**
+
+Read-only assertions passed for map equality, well/reference consistency, barcode resolution, variant coverage and summary AUROC agreement. No data/code edits, AWS operations, jobs, commits or pushes occurred.
+
+Not checked: physical constructs, raw images/profiles, numerical reruns, or the unrecovered original map generator. Main risk: treating documented labels as sequence verification, or the existing summaries as complete two-batch evidence.

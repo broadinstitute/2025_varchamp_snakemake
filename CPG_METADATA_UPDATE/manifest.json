@@ -1,0 +1,4051 @@
+{
+  "aws_credentials_used": false,
+  "created_utc": "2026-12-07T14:04:49.027582+00:00",
+  "limitations": [
+    "Current finalized USP10 labels are retained, not sequence-validated.",
+    "Case normalization merges seven duplicate GBA spellings per batch; all physical wells remain separate.",
+    "Universal membership in the unified and historical report cohorts is a separate audit and must not be assumed."
+  ],
+  "objects": [
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 7,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/barcode_platemap.csv",
+      "proposed_bytes": 563,
+      "proposed_sha256": "4e9bd3044e8bf278e40d6d22df1e1f57c4bbd00c22153d515f700f5df0b71687",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "563",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:25 GMT",
+          "ETag": "\"f069059d9e38ab35994765067ef16901\"",
+          "Last-Modified": "Tue, 09 Dec 2025 16:27:12 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "Oa86wkl7AnawM8IOPP7txxNZAHscJy5YBp4aIGcL5pYbHLKSLu7KhdxieLtRg6azXlICHYyL5NXKXVQxx0EW/vfRY47kJ529",
+          "x-amz-request-id": "31NBSZ8MRD7YCF7F",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "rfa1yPbL0R_39GMT0knQyf0lRVseJosC"
+        },
+        "sha256": "1f94f4bfba226a5de7516c43cb695df1c4b50bb9c4bcbdd88011901c6a2b0df9",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 16,
+        "before_rows": 16,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": true
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "4e9bd3044e8bf278e40d6d22df1e1f57c4bbd00c22153d515f700f5df0b71687",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 7,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+      "proposed_bytes": 35067,
+      "proposed_sha256": "60d8591317bc29522512ac21e41f8f498399ac5322c54f8b2a8de14e1ca76d92",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "43154",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:25 GMT",
+          "ETag": "\"f80747e5498d1e328f8673932e7fd8bf\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:27 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "G/hY5yYZNarkGmlEaDLdAFrnbM87mqJZGtsdNEYECjTYC0sb9D7OJkE19kTs1ZWEuLihROJaB0LEpwhl0ZYu9s/yKDNy84BD",
+          "x-amz-request-id": "31N08BD2P4JS7P1N",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "jqAFqfjI4jOrqHrrC8xatD.kn07QrUAX"
+        },
+        "sha256": "66bfeef164b36cf31cc50d2a3e96656ed46a54237eacc45c125ce10c6fde2337",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 384,
+        "before_rows": 384,
+        "changed_retained_cells": [],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P1.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "60d8591317bc29522512ac21e41f8f498399ac5322c54f8b2a8de14e1ca76d92",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 7,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+      "proposed_bytes": 35488,
+      "proposed_sha256": "23b6ec2c743b7dfcf6b016a87721346c73179063b743773e312f2869cc1d8f8b",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "44293",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:26 GMT",
+          "ETag": "\"17fff408a4b83e6000f61bc261ade110\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:27 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "DEEDiqfbYvWcfCoKCLp4Sr/IHEP5GucEG9QXe2fJPuq9U5GTA43op2L9nNqVf2IzfbwU7nrQaTOw+BdFUoF8H7Bzqc0MFEhS",
+          "x-amz-request-id": "538KBJW40HEXYG5X",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "2pbmuXxUfLD9KQ2a2luV9tXS6SbHrKh7"
+        },
+        "sha256": "cdbf2a46eebf80a4d941908b33659f359a4576acebbc363514f93deb345874e9",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 384,
+        "before_rows": 384,
+        "changed_retained_cells": [],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P2.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "23b6ec2c743b7dfcf6b016a87721346c73179063b743773e312f2869cc1d8f8b",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 7,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+      "proposed_bytes": 35307,
+      "proposed_sha256": "cd71a6b45def8630bbd9a28cfbe28b1286d7ea29c270c78a9676c626791d9046",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "43466",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:26 GMT",
+          "ETag": "\"3096380ee2d835699644dd58d4c5003c\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:27 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "DDRwQs9a4BY/NTnaVblcAaGPtTUq6nI46MUW5B4+SM0pvGH/ajprhXJUKd0sYJBZYSN63Ps5PxFiYVPYQFnkWgYa0gkKMwtw",
+          "x-amz-request-id": "538WV6B6YZVWWZXK",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "rjh4t2JE5cF.EkTqOmAPesZKwS.9vyiA"
+        },
+        "sha256": "634ecda1bd9cd076b0f53ccd9fec0029e1992df6ed43f97c6e2383950bcfd0ac",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 384,
+        "before_rows": 384,
+        "changed_retained_cells": [],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P3.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "cd71a6b45def8630bbd9a28cfbe28b1286d7ea29c270c78a9676c626791d9046",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 7,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+      "proposed_bytes": 29993,
+      "proposed_sha256": "fd603baefd4636bc8984849b5b0d88633f8a68f1a233434e4bc523935e5cc910",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "36055",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:26 GMT",
+          "ETag": "\"6797d7e537389a9bd6d102db12b53382\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:27 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "NcnOowZxh/k2UsPtqRR0/AGK0eIGzPPZDuDbQIpPBoSY/Xj8myOMMAFUItUE6qoqoruOCz3CWU9eU9NwpkABQvZkeyOpmBqT",
+          "x-amz-request-id": "538V5V96FS2KZM11",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "gJZBQlvKWb7qEDsYF1QTyM63My.sWF3_"
+        },
+        "sha256": "21db3183ba11d176bdda4f3c0aec602ee1b6ac6f48ee16dd630c88955de3c0b1",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 328,
+        "before_rows": 328,
+        "changed_retained_cells": [
+          {
+            "after": "PMP22",
+            "before": "WTPMP22",
+            "column": "gene_allele",
+            "key": "J06"
+          },
+          {
+            "after": "ALK_Thr1151Met",
+            "before": "ALKT1151M",
+            "column": "gene_allele",
+            "key": "N06"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_01_23_Batch_7/platemap/B7A1R1_P4.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "fd603baefd4636bc8984849b5b0d88633f8a68f1a233434e4bc523935e5cc910",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "unchanged",
+      "batch": 8,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/barcode_platemap.csv",
+      "proposed_bytes": 563,
+      "proposed_sha256": "1e46f53eea518fba2a389e57461f1294f03c64d5f402795f6fc9a82eff50bfb7",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "563",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:26 GMT",
+          "ETag": "\"7556edd207468edbcd94b46bbd5be569\"",
+          "Last-Modified": "Tue, 09 Dec 2025 16:27:52 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "WJOVvTDE5gctpKDtp6/+I53pW4hlO+EzGL2R1L9pHcOGKZDabong6NcYY+5igCazxceK9Y3GqeTvT17kjjHU8YtwvwuiYsgh",
+          "x-amz-request-id": "538YZZ1T5NAQ1BJW",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "nZcYSn5UYMoffeta7drydoDX2uggle1G"
+        },
+        "sha256": "1e46f53eea518fba2a389e57461f1294f03c64d5f402795f6fc9a82eff50bfb7",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 16,
+        "before_rows": 16,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "1e46f53eea518fba2a389e57461f1294f03c64d5f402795f6fc9a82eff50bfb7",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 8,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+      "proposed_bytes": 35067,
+      "proposed_sha256": "79b62d52a7216bb953a8690b96652d365744ca21d22d2aac8db96957ea82df50",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "43154",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:26 GMT",
+          "ETag": "\"134edafb47e32522a79dd84d99a6ef4e\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:27 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "Hxi6TvqG7bMkrCnpW6hJSN9ZA84BN3aAVtF0PD33QJM7NyCPjC2QyWgXA4G2on2RUssiN72pDYDzXIK/Xs1wYv/eqltOnLd/",
+          "x-amz-request-id": "538MPXVDQKN6XC8Q",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "pCwCnaRI9pf0DEBFDslzuYUnC.sx1wKC"
+        },
+        "sha256": "99ea2463fee6b1d20ff0b666fe73eb0990dcbcea65853aec707d8487771f23ff",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 384,
+        "before_rows": 384,
+        "changed_retained_cells": [],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "79b62d52a7216bb953a8690b96652d365744ca21d22d2aac8db96957ea82df50",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 8,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+      "proposed_bytes": 35488,
+      "proposed_sha256": "ddec4cad42d0235b841ca86539de601238835b4b53b814f49b4fa50b0e5cca1f",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "44293",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:27 GMT",
+          "ETag": "\"134cbe80b2b6c66573eae6df33eaeeaa\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:27 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "ndtI521rWm3DMLvtGyG3EgZRJ/8buWIjQG8jn2eJTdeeR+29BlL5Hmfzhf0Umt1RWAEVhj5vwC5j6eSjBbZrlxgGRsEGpsxT",
+          "x-amz-request-id": "538WT3HJHT86644G",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "a6PWObmlD6VJs93Vi9mKn8dr75cL7UGl"
+        },
+        "sha256": "736680207f717e6bb6fc1fa157897f38d57d38ad5d13eca261cca4fb6407b44c",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 384,
+        "before_rows": 384,
+        "changed_retained_cells": [],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "ddec4cad42d0235b841ca86539de601238835b4b53b814f49b4fa50b0e5cca1f",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 8,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+      "proposed_bytes": 35307,
+      "proposed_sha256": "a957a805fd542827b6e2d0637d1a275c3069b2ab11d0f00c000fa3da65802a36",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "43466",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:27 GMT",
+          "ETag": "\"86685959d90dc90004a8c59df5a7cbe7\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:27 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "yzmJyZYiQRBrXyKdCWqfEaUN2A/qL6DMRtEzdPJvUg3i/RXLpx+gfPnPHce3ptkq3YDHeuacooQ8gkQnIBxY8RZE3QwCq4Zy",
+          "x-amz-request-id": "K9MEJN8RPQ7RB8XR",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "I6kHdsNVDbruCslrcDsmjxXsofkFChJU"
+        },
+        "sha256": "857d827be70c9859014d52031347f1bbb0e12acb64ea75216b39d6440ba5644c",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 384,
+        "before_rows": 384,
+        "changed_retained_cells": [],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "a957a805fd542827b6e2d0637d1a275c3069b2ab11d0f00c000fa3da65802a36",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 8,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+      "proposed_bytes": 29993,
+      "proposed_sha256": "377eaa4e1f3f138c4b78d82a93ced21783db3ed44f1cbc25c0f739c4c0eaa9fc",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "36055",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:27 GMT",
+          "ETag": "\"e1cc26cb2d3fa88e9d23fb7bd85fd51d\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:27 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "j0YpwFZgAb4xGT0hCKsbWzJIMGYclMJ2i1mZhI8hCrfTVy8YZTZ0YsJkpefOLdgCemVWO7iA+ukw8yrzcptscntISzoJj4f9",
+          "x-amz-request-id": "K9M8KM3PXKB87H68",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "ipa_X2tXvH7wf0BzP4tp7JIcdeteRSVa"
+        },
+        "sha256": "0d046dc615f4919cbdcd1cf91f6ff537c049aa7d680a7fc53a21c1faa6f81286",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 328,
+        "before_rows": 328,
+        "changed_retained_cells": [
+          {
+            "after": "PMP22",
+            "before": "WTPMP22",
+            "column": "gene_allele",
+            "key": "J06"
+          },
+          {
+            "after": "ALK_Thr1151Met",
+            "before": "ALKT1151M",
+            "column": "gene_allele",
+            "key": "N06"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "377eaa4e1f3f138c4b78d82a93ced21783db3ed44f1cbc25c0f739c4c0eaa9fc",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "unchanged",
+      "batch": 11,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/barcode_platemap.csv",
+      "proposed_bytes": 106,
+      "proposed_sha256": "45a547add5e800c68af967c5271f6b1b075ce05eca8f0a5d95100c04a8484957",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "106",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:27 GMT",
+          "ETag": "\"0b63ae5e8b2d58f784b9b9e597ce54de\"",
+          "Last-Modified": "Thu, 24 Apr 2025 20:48:11 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "PD7A1wvTyVkPvDYsiJl5OjiwAs2DoXEJyzn8zenOskdWL7w78u5SUg2u05RCQVaCHcVzPr+VqK2RPWxnLZwKjVOKTxCx3+dK",
+          "x-amz-request-id": "K9M9C2MB4Y702P9F",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "c7IYJFz0dO4T0W9RysTkZ8av5YsSSFc_"
+        },
+        "sha256": "45a547add5e800c68af967c5271f6b1b075ce05eca8f0a5d95100c04a8484957",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_12_09_Batch_11/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 2,
+        "before_rows": 2,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_12_09_Batch_11/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "45a547add5e800c68af967c5271f6b1b075ce05eca8f0a5d95100c04a8484957",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 11,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+      "proposed_bytes": 48492,
+      "proposed_sha256": "d9223b01d93a19ae05c1bf55cbc6f4be7db8c8c5afd85593e011517f30a83a46",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "58105",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:27 GMT",
+          "ETag": "\"69a12b9b95d19ab4ab6ec9e586bbb39f\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:28 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "hmkAHALbXn4sF2KQ8suZm/d+yX+uVemtkiH6RqYEh7PMc9JvZEtH0BsiW5sE2Adv7KJakNZI7Qc=",
+          "x-amz-request-id": "K9MAYPAWANKDMD64",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "PnfDEz9R9bax2RDjU5sq1ccyj47ct9De"
+        },
+        "sha256": "318e542cc422a9cfb33e52f52e409b46b27c80ddd7c5f81cc15137eac4fdcc08",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 360,
+        "before_rows": 360,
+        "changed_retained_cells": [
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "symbol",
+            "key": "A23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "gene_allele",
+            "key": "A23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "symbol",
+            "key": "A24"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "gene_allele",
+            "key": "A24"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "symbol",
+            "key": "B23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "gene_allele",
+            "key": "B23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "symbol",
+            "key": "B24"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "gene_allele",
+            "key": "B24"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KHL3",
+            "column": "symbol",
+            "key": "C23"
+          },
+          {
+            "after": "KLHL3_Cys164Phe",
+            "before": "KHL3_Cys164Phe",
+            "column": "gene_allele",
+            "key": "C23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KHL3",
+            "column": "symbol",
+            "key": "C24"
+          },
+          {
+            "after": "KLHL3_Cys164Phe",
+            "before": "KHL3_Cys164Phe",
+            "column": "gene_allele",
+            "key": "C24"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KHL3",
+            "column": "symbol",
+            "key": "D23"
+          },
+          {
+            "after": "KLHL3_Cys164Phe",
+            "before": "KHL3_Cys164Phe",
+            "column": "gene_allele",
+            "key": "D23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KHL3",
+            "column": "symbol",
+            "key": "D24"
+          },
+          {
+            "after": "KLHL3_Cys164Phe",
+            "before": "KHL3_Cys164Phe",
+            "column": "gene_allele",
+            "key": "D24"
+          },
+          {
+            "after": "MVK_Thr243Ile",
+            "before": "MVK_Thr243IIe",
+            "column": "gene_allele",
+            "key": "E11"
+          },
+          {
+            "after": "MVK_Thr243Ile",
+            "before": "MVK_Thr243IIe",
+            "column": "gene_allele",
+            "key": "E12"
+          },
+          {
+            "after": "MVK_Thr243Ile",
+            "before": "MVK_Thr243IIe",
+            "column": "gene_allele",
+            "key": "F11"
+          },
+          {
+            "after": "MVK_Thr243Ile",
+            "before": "MVK_Thr243IIe",
+            "column": "gene_allele",
+            "key": "F12"
+          },
+          {
+            "after": "",
+            "before": "MVK",
+            "column": "symbol",
+            "key": "G11"
+          },
+          {
+            "after": "",
+            "before": "MVK_IIe268Thr",
+            "column": "gene_allele",
+            "key": "G11"
+          },
+          {
+            "after": "",
+            "before": "allele",
+            "column": "node_type",
+            "key": "G11"
+          },
+          {
+            "after": "",
+            "before": "MVK",
+            "column": "symbol",
+            "key": "G12"
+          },
+          {
+            "after": "",
+            "before": "MVK_IIe268Thr",
+            "column": "gene_allele",
+            "key": "G12"
+          },
+          {
+            "after": "",
+            "before": "allele",
+            "column": "node_type",
+            "key": "G12"
+          },
+          {
+            "after": "",
+            "before": "MVK",
+            "column": "symbol",
+            "key": "H11"
+          },
+          {
+            "after": "",
+            "before": "MVK_IIe268Thr",
+            "column": "gene_allele",
+            "key": "H11"
+          },
+          {
+            "after": "",
+            "before": "allele",
+            "column": "node_type",
+            "key": "H11"
+          },
+          {
+            "after": "",
+            "before": "MVK",
+            "column": "symbol",
+            "key": "H12"
+          },
+          {
+            "after": "",
+            "before": "MVK_IIe268Thr",
+            "column": "gene_allele",
+            "key": "H12"
+          },
+          {
+            "after": "",
+            "before": "allele",
+            "column": "node_type",
+            "key": "H12"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID",
+          "symbol_original"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_12_09_Batch_11/platemap/B11A1R1_P1.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "d9223b01d93a19ae05c1bf55cbc6f4be7db8c8c5afd85593e011517f30a83a46",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "unchanged",
+      "batch": 12,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/barcode_platemap.csv",
+      "proposed_bytes": 106,
+      "proposed_sha256": "6a61962dc35d266ffc2fc7e21bcb1dcbc64c867f2c191f6e249dd6e244906faa",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "106",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:27 GMT",
+          "ETag": "\"3b62f2b3fe12112220fcfad2edb3e9c9\"",
+          "Last-Modified": "Thu, 24 Apr 2025 20:48:11 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "qO58q7orqN0kcb8DWoX/vmtnuwAlT+fvmzpm74YBoF0aU77kRCeBDLGMSMyTjaxd5yiht0f6ZVLpkBmauTYl57N7nynysbXP",
+          "x-amz-request-id": "K9M25KHJ9JHF927M",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "elyi.1rD5UIYiQtDpD.eMmqsubCWWKoh"
+        },
+        "sha256": "6a61962dc35d266ffc2fc7e21bcb1dcbc64c867f2c191f6e249dd6e244906faa",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_12_09_Batch_12/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 2,
+        "before_rows": 2,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_12_09_Batch_12/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "6a61962dc35d266ffc2fc7e21bcb1dcbc64c867f2c191f6e249dd6e244906faa",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 12,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+      "proposed_bytes": 48492,
+      "proposed_sha256": "132471cfa4e962fd4c39153d5f6fd2069cab26c46273b8dd658c213de7e694d4",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "58105",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:27 GMT",
+          "ETag": "\"4d8259b480de73bfdcb16aed7684da7c\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:28 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "TlJkiMv05+YAiG8tCjelGnmC1oW93ladXZ+eyl8+N2tdbqCZF1R1bgf2Tig5BfJYrs3NyErAtVv3NgLwAZG3qPtP6Sr0vU5H",
+          "x-amz-request-id": "K9M7ZERK5WDC0S1Z",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "awplRXhVEYacOLDRBsnt5RpsEPwl1OPC"
+        },
+        "sha256": "7011ac4638ed9307166bb03cd2369034410fc6a8de45c5ca64c75775c49ed7e2",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 360,
+        "before_rows": 360,
+        "changed_retained_cells": [
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "symbol",
+            "key": "A23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "gene_allele",
+            "key": "A23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "symbol",
+            "key": "A24"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "gene_allele",
+            "key": "A24"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "symbol",
+            "key": "B23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "gene_allele",
+            "key": "B23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "symbol",
+            "key": "B24"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KLH3",
+            "column": "gene_allele",
+            "key": "B24"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KHL3",
+            "column": "symbol",
+            "key": "C23"
+          },
+          {
+            "after": "KLHL3_Cys164Phe",
+            "before": "KHL3_Cys164Phe",
+            "column": "gene_allele",
+            "key": "C23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KHL3",
+            "column": "symbol",
+            "key": "C24"
+          },
+          {
+            "after": "KLHL3_Cys164Phe",
+            "before": "KHL3_Cys164Phe",
+            "column": "gene_allele",
+            "key": "C24"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KHL3",
+            "column": "symbol",
+            "key": "D23"
+          },
+          {
+            "after": "KLHL3_Cys164Phe",
+            "before": "KHL3_Cys164Phe",
+            "column": "gene_allele",
+            "key": "D23"
+          },
+          {
+            "after": "KLHL3",
+            "before": "KHL3",
+            "column": "symbol",
+            "key": "D24"
+          },
+          {
+            "after": "KLHL3_Cys164Phe",
+            "before": "KHL3_Cys164Phe",
+            "column": "gene_allele",
+            "key": "D24"
+          },
+          {
+            "after": "MVK_Thr243Ile",
+            "before": "MVK_Thr243IIe",
+            "column": "gene_allele",
+            "key": "E11"
+          },
+          {
+            "after": "MVK_Thr243Ile",
+            "before": "MVK_Thr243IIe",
+            "column": "gene_allele",
+            "key": "E12"
+          },
+          {
+            "after": "MVK_Thr243Ile",
+            "before": "MVK_Thr243IIe",
+            "column": "gene_allele",
+            "key": "F11"
+          },
+          {
+            "after": "MVK_Thr243Ile",
+            "before": "MVK_Thr243IIe",
+            "column": "gene_allele",
+            "key": "F12"
+          },
+          {
+            "after": "",
+            "before": "MVK",
+            "column": "symbol",
+            "key": "G11"
+          },
+          {
+            "after": "",
+            "before": "MVK_IIe268Thr",
+            "column": "gene_allele",
+            "key": "G11"
+          },
+          {
+            "after": "",
+            "before": "allele",
+            "column": "node_type",
+            "key": "G11"
+          },
+          {
+            "after": "",
+            "before": "MVK",
+            "column": "symbol",
+            "key": "G12"
+          },
+          {
+            "after": "",
+            "before": "MVK_IIe268Thr",
+            "column": "gene_allele",
+            "key": "G12"
+          },
+          {
+            "after": "",
+            "before": "allele",
+            "column": "node_type",
+            "key": "G12"
+          },
+          {
+            "after": "",
+            "before": "MVK",
+            "column": "symbol",
+            "key": "H11"
+          },
+          {
+            "after": "",
+            "before": "MVK_IIe268Thr",
+            "column": "gene_allele",
+            "key": "H11"
+          },
+          {
+            "after": "",
+            "before": "allele",
+            "column": "node_type",
+            "key": "H11"
+          },
+          {
+            "after": "",
+            "before": "MVK",
+            "column": "symbol",
+            "key": "H12"
+          },
+          {
+            "after": "",
+            "before": "MVK_IIe268Thr",
+            "column": "gene_allele",
+            "key": "H12"
+          },
+          {
+            "after": "",
+            "before": "allele",
+            "column": "node_type",
+            "key": "H12"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID",
+          "symbol_original"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2024_12_09_Batch_12/platemap/B12A1R2_P1.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "132471cfa4e962fd4c39153d5f6fd2069cab26c46273b8dd658c213de7e694d4",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "unchanged",
+      "batch": 13,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv",
+      "proposed_bytes": 331,
+      "proposed_sha256": "24e4e78eb1310aa6843fcb87fc0992d53bb4b518801912353da64329d804686b",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "331",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:28 GMT",
+          "ETag": "\"4c4779c2185e1d807c8ce9369a99c845\"",
+          "Last-Modified": "Tue, 22 Apr 2025 02:10:15 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "uZjeoc4W5olq26NiZqSg/SJkUMv+fQLld/VRfW/YDONXL6SKjCO42X7UFqvFMfM/GgKCKqhn1gq+jvi2OT0Tc2vazwaCBjBr",
+          "x-amz-request-id": "K9M9WHD0KVNH98PK",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "UEPCXWVtnSRYpGx7Ew5ucoPcI8D5ZRHY"
+        },
+        "sha256": "24e4e78eb1310aa6843fcb87fc0992d53bb4b518801912353da64329d804686b",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 8,
+        "before_rows": 8,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_27_Batch_13/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "24e4e78eb1310aa6843fcb87fc0992d53bb4b518801912353da64329d804686b",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 13,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "proposed_bytes": 43049,
+      "proposed_sha256": "b608a9c936b978e4327c5a48bee41c61f8e7f78ac278568e96b08db67f418acb",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "56407",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:28 GMT",
+          "ETag": "\"f88b36cf8d62218a83afc43d7e0bd1f0\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:29 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "0p51vD2Gx/vIQ/Xr71g1OWx+GM/tnUfjuxnTrD6NEyTK+qTlWnUTnnDMxGztVtfcoa3QUNYZfInqZeN09uWI7ebRVLVvU1As",
+          "x-amz-request-id": "K9MBH4Z8T1FRPFBY",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": ".2DtMUaLCT88YCWI0W6E0HBDjhekTNPz"
+        },
+        "sha256": "fef9b8e99ee85acc6293d4cd738f0e1815c895fb4cfd2847f31120ea3111745b",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 384,
+        "before_rows": 384,
+        "changed_retained_cells": [
+          {
+            "after": "disease_wt",
+            "before": "allele",
+            "column": "node_type",
+            "key": "A06"
+          },
+          {
+            "after": "disease_wt",
+            "before": "allele",
+            "column": "node_type",
+            "key": "B23"
+          },
+          {
+            "after": "disease_wt",
+            "before": "allele",
+            "column": "node_type",
+            "key": "C06"
+          },
+          {
+            "after": "disease_wt",
+            "before": "allele",
+            "column": "node_type",
+            "key": "N17"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P1_R1.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "b608a9c936b978e4327c5a48bee41c61f8e7f78ac278568e96b08db67f418acb",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 13,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+      "proposed_bytes": 35097,
+      "proposed_sha256": "a75f25cdc1d1780ee49b7b8545fb28e34c451e888f280a332ffb8c57f80e0a90",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "46472",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:28 GMT",
+          "ETag": "\"3b3871c4f017b923bb1580bbbade56b3\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:29 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "okxP8q2GvBn4gRAQbDkt5MrZJdcNa2S7vkERM96G6+pDnHu8PnQhZg1hvd3kXZSiRdwx272zHimso9FQ0xgjMKZAdXnvWCrK",
+          "x-amz-request-id": "ARGV0DNYNTR5SQ01",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "tkES4cTzt3nqi0bObdqk3ZdSmtK7Q1zF"
+        },
+        "sha256": "4cd6de4edb333364295942ca2462016c6eea4136d5103da3485567304ec28ba2",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 330,
+        "before_rows": 330,
+        "changed_retained_cells": [
+          {
+            "after": "disease_wt",
+            "before": "allele",
+            "column": "node_type",
+            "key": "O05"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_27_Batch_13/platemap/B13A7A8P2_R1.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "a75f25cdc1d1780ee49b7b8545fb28e34c451e888f280a332ffb8c57f80e0a90",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "unchanged",
+      "batch": 14,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/barcode_platemap.csv",
+      "proposed_bytes": 331,
+      "proposed_sha256": "eb79a3abc3a4eb2c4a69484a15a2ffe30a1b618226d33c6846729ca46650d36b",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "331",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:28 GMT",
+          "ETag": "\"b404968c84e3fe899bbbab7cf4476504\"",
+          "Last-Modified": "Tue, 22 Apr 2025 02:10:16 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "uBXBcqK6hAnS6ieLmenZGpQv1JWeWa5Ky3/yR6LANUD+M6y8i3ptimC7vdG4FcIRWeYqJ6zleIy3Y5w/7stLx0yCobt0TGqt",
+          "x-amz-request-id": "ARGY0ZPBJNZJWC8G",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "zi0SxvALnH20sO1AkjkXW3zJ3MbS9IgT"
+        },
+        "sha256": "eb79a3abc3a4eb2c4a69484a15a2ffe30a1b618226d33c6846729ca46650d36b",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_28_Batch_14/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 8,
+        "before_rows": 8,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_28_Batch_14/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "eb79a3abc3a4eb2c4a69484a15a2ffe30a1b618226d33c6846729ca46650d36b",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 14,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "proposed_bytes": 43049,
+      "proposed_sha256": "0ebf4943e3f48e23401b85dcd99d4133eed0e3e90e12dec6d365931c04c04c51",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "56407",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:28 GMT",
+          "ETag": "\"af215f9d7085e09114097f6e2ab9d66c\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:30 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "VHuFNxWuIU0SqbpQ4ZxTjNY/AVkxNGBHx1uTW/+GnvEnqlUw7RzvQwyNZ4IkirZ908P3J2XteP8=",
+          "x-amz-request-id": "ARGWNHW0GVHGNJXM",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "j.a0gp.LM7vvezMZqIAS3FNpCL_KzHMw"
+        },
+        "sha256": "a1223d9c407f404ec836ea439abeeb16a506b88e5b49f18563b46db5733b5289",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 384,
+        "before_rows": 384,
+        "changed_retained_cells": [
+          {
+            "after": "disease_wt",
+            "before": "allele",
+            "column": "node_type",
+            "key": "A06"
+          },
+          {
+            "after": "disease_wt",
+            "before": "allele",
+            "column": "node_type",
+            "key": "B23"
+          },
+          {
+            "after": "disease_wt",
+            "before": "allele",
+            "column": "node_type",
+            "key": "C06"
+          },
+          {
+            "after": "disease_wt",
+            "before": "allele",
+            "column": "node_type",
+            "key": "N17"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P1_R2.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "0ebf4943e3f48e23401b85dcd99d4133eed0e3e90e12dec6d365931c04c04c51",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 14,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+      "proposed_bytes": 35097,
+      "proposed_sha256": "5631083a42948284ad45308048a00d04f26b7bff82adde3ee7fa49d353d7a190",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "46472",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:28 GMT",
+          "ETag": "\"d7241bc0533d57f34b121876dd6b71cc\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:30 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "5klg5lv/8xLYJ0x3oO2faWE9qvIciU+vu5zjAA1gOodcX8DiLvoHAxvqbwpdOT/YYxH2/tlyN2i2nP3qt46T2/wcXLHFMtll",
+          "x-amz-request-id": "ARGTH75XNS5AFD64",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "f4SYi3jjAmDrkIlfMSfD_ubkDsYQHDZi"
+        },
+        "sha256": "19948ae557e6d4e88f878196a618b14fdec19c087aa143bf97cffe1a274a90c1",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 330,
+        "before_rows": 330,
+        "changed_retained_cells": [
+          {
+            "after": "disease_wt",
+            "before": "allele",
+            "column": "node_type",
+            "key": "O05"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "ccsb_mutation_id",
+          "nt_change_cdna",
+          "aa_change",
+          "clone_ID"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_01_28_Batch_14/platemap/B14A7A8P2_R2.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "5631083a42948284ad45308048a00d04f26b7bff82adde3ee7fa49d353d7a190",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "unchanged",
+      "batch": 15,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/barcode_platemap.csv",
+      "proposed_bytes": 182,
+      "proposed_sha256": "3b220f2b4bde1862d7b90b34bca2fd62403d2e6394442002cfd4355dacc187f3",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "182",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:29 GMT",
+          "ETag": "\"ce330d6b4813e49b7d92ded9255315b2\"",
+          "Last-Modified": "Tue, 09 Dec 2025 15:47:16 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "tyrP6nbAkb4fh+EX3a0NEJXUDsNISqqXIWsJsrM9itxhM2MNvp06KVCKybISZNdfApMAYi6l7hfAcoL+VWPnS613/NSj2wYN",
+          "x-amz-request-id": "ARGV5YD1120YJAND",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "CdqEXFHWYAKNCoLzK6OMpn8QduPGwA13"
+        },
+        "sha256": "3b220f2b4bde1862d7b90b34bca2fd62403d2e6394442002cfd4355dacc187f3",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_03_17_Batch_15/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 4,
+        "before_rows": 4,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_03_17_Batch_15/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "3b220f2b4bde1862d7b90b34bca2fd62403d2e6394442002cfd4355dacc187f3",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 15,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+      "proposed_bytes": 36817,
+      "proposed_sha256": "9a8cdf45dd800e64d9c34c8b756c4314727deaffdd6bffd27b355b64dd7d837a",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "44505",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:28 GMT",
+          "ETag": "\"29444db8e0c933e6fab192610a7d2dca\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:30 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "5bylEbMjhkVtY0kvLFPtgRBjT9R22+N4dw9FSI/b01K1L5ndL5qg3HVQkiQoKNAwYAoz36p12lsFfg0G5B9n/bdW0DSb3bma",
+          "x-amz-request-id": "ARGT5263GRMTF5ZJ",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "cpDbDB975D0DzgvFqvB0ccF.vsQ8CV9L"
+        },
+        "sha256": "f9dd96a2a7f77f60ec9cda4f507ced5eaf725f27205b760598962a27550f07c6",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 323,
+        "before_rows": 323,
+        "changed_retained_cells": [
+          {
+            "after": "PC",
+            "before": "allele",
+            "column": "node_type",
+            "key": "I09"
+          },
+          {
+            "after": "PC",
+            "before": "allele",
+            "column": "node_type",
+            "key": "I10"
+          },
+          {
+            "after": "PC",
+            "before": "allele",
+            "column": "node_type",
+            "key": "J09"
+          },
+          {
+            "after": "PC",
+            "before": "allele",
+            "column": "node_type",
+            "key": "J10"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "nt_change_cdna",
+          "aa_change",
+          "ccsb_mutation_id"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_03_17_Batch_15/platemap/B15A1A2P1_R1.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "9a8cdf45dd800e64d9c34c8b756c4314727deaffdd6bffd27b355b64dd7d837a",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "unchanged",
+      "batch": 16,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/barcode_platemap.csv",
+      "proposed_bytes": 182,
+      "proposed_sha256": "f089f71378582ec1c7cc4b1a463137aa7876b8c4fa51cfdab609a4075d5d1a4a",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "182",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:28 GMT",
+          "ETag": "\"d5f78e5bd8face001c22e726af864e88\"",
+          "Last-Modified": "Tue, 09 Dec 2025 15:47:17 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "9kZfE2T4MXET0/khEs7qdvkQWDwJ4v9uex+CJ/gZkpptT+69Nya73ArGCWxE0vkTvSwU2+5zNbCFovx8UTDmQ5l9Sj1pDc61",
+          "x-amz-request-id": "ARGSHZFY4CY219HT",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "xbJ8OQpTuSUaqTYvudce.1bib.ugWzyc"
+        },
+        "sha256": "f089f71378582ec1c7cc4b1a463137aa7876b8c4fa51cfdab609a4075d5d1a4a",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_03_17_Batch_16/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 4,
+        "before_rows": 4,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_03_17_Batch_16/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "f089f71378582ec1c7cc4b1a463137aa7876b8c4fa51cfdab609a4075d5d1a4a",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 16,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+      "proposed_bytes": 36817,
+      "proposed_sha256": "f29b2c34d126f76a125cf1820834abea2970563adde55ec74742955ec09093e9",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "44505",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:29 GMT",
+          "ETag": "\"d2395759d229f483833647dd17444530\"",
+          "Last-Modified": "Mon, 08 Dec 2025 01:21:31 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "uYNOmKTlK80fGMOPHhNox+/NxDIDPb8fuYeXtXI9WONiZiQuoYySYJ5Z/VhShcM4n09R173665QZ5jLhpqEJbR7JW1rvgpAq",
+          "x-amz-request-id": "A99HW2THDYDANS6X",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "xZ1mJleIRS2PEIMWuzWrI087e20snW1P"
+        },
+        "sha256": "f71fdb9cf6cab27ffc2dc5747344e5380bf1a7923e3f8774350768468d446039",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 323,
+        "before_rows": 323,
+        "changed_retained_cells": [
+          {
+            "after": "PC",
+            "before": "allele",
+            "column": "node_type",
+            "key": "I09"
+          },
+          {
+            "after": "PC",
+            "before": "allele",
+            "column": "node_type",
+            "key": "I10"
+          },
+          {
+            "after": "PC",
+            "before": "allele",
+            "column": "node_type",
+            "key": "J09"
+          },
+          {
+            "after": "PC",
+            "before": "allele",
+            "column": "node_type",
+            "key": "J10"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "nt_change_cdna",
+          "aa_change",
+          "ccsb_mutation_id"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_03_17_Batch_16/platemap/B16A1A2P1_R1.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "f29b2c34d126f76a125cf1820834abea2970563adde55ec74742955ec09093e9",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "unchanged",
+      "batch": 18,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/barcode_platemap.csv",
+      "proposed_bytes": 363,
+      "proposed_sha256": "636d2e1f09adb3e7e0b7a7b762db807a92d532045fd7cd5d7f65e0bbd69ec94a",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "363",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:29 GMT",
+          "ETag": "\"bf6c08e60d57949aac0a74a7fcfd3af7\"",
+          "Last-Modified": "Wed, 10 Dec 2025 04:07:33 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "+hMNNTvD1oNmSNPb7A0jlt+h++RZ4le/Nehz3i/upLTWKZbtnBSKYfrbNCxTKrCLyRl9le4Ep6vg7CWCbpfSQJJlwFWeDcpw",
+          "x-amz-request-id": "A99WMKZT4XQN458Y",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "i8uEtzm2x2RAWyoObs4q.qvYMJ7qZM39"
+        },
+        "sha256": "636d2e1f09adb3e7e0b7a7b762db807a92d532045fd7cd5d7f65e0bbd69ec94a",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_18/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 8,
+        "before_rows": 8,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_18/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "636d2e1f09adb3e7e0b7a7b762db807a92d532045fd7cd5d7f65e0bbd69ec94a",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 18,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P1.txt",
+      "proposed_bytes": 49973,
+      "proposed_sha256": "f17e65a0f61c5fcaf32d3cf15570a0934f247f27c3535f9d77051a5d0e8d0c52",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "62574",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:29 GMT",
+          "ETag": "\"83c34a331da954b12ed827fdb96ba6b7\"",
+          "Last-Modified": "Mon, 30 Jun 2025 01:05:23 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "0Q0LnXDNwLFLUEBPQzXzQAtj+cT9WzFlC5t+B6Nj+aKRJSfAVAkdyiuFt66ugxrstNnIx6iopr2nAMv3you6Dci81uUvprUw",
+          "x-amz-request-id": "A99Y6AYKXCS3M84X",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "9ZCt04nut3KxQ26ICsD8IDBOCzfivj2N"
+        },
+        "sha256": "c3973c728f9bbc38d2c3c9e7923f6bcffb2f0675b38ac0b3e409626b0d4d204b",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 384,
+        "before_rows": 384,
+        "changed_retained_cells": [
+          {
+            "after": "GBA_Cys11Ser",
+            "before": "GBA_CYS11SER",
+            "column": "gene_allele",
+            "key": "A02"
+          },
+          {
+            "after": "GBA_Ile158Thr",
+            "before": "GBA_ILE158THR",
+            "column": "gene_allele",
+            "key": "A08"
+          },
+          {
+            "after": "GBA_Ala59Thr",
+            "before": "GBA_ALA59THR",
+            "column": "gene_allele",
+            "key": "A13"
+          },
+          {
+            "after": "GBA_Phe436Ser",
+            "before": "GBA_PHE436SER",
+            "column": "gene_allele",
+            "key": "A16"
+          },
+          {
+            "after": "GBA_Arg78Cys",
+            "before": "GBA_ARG78CYS",
+            "column": "gene_allele",
+            "key": "A19"
+          },
+          {
+            "after": "GBA_Ser164Arg",
+            "before": "GBA_SER164ARG",
+            "column": "gene_allele",
+            "key": "A20"
+          },
+          {
+            "after": "GBA_Asp419Asn",
+            "before": "GBA_ASP419ASN",
+            "column": "gene_allele",
+            "key": "A23"
+          },
+          {
+            "after": "GBA_Ser77Arg",
+            "before": "GBA_SER77ARG",
+            "column": "gene_allele",
+            "key": "A24"
+          },
+          {
+            "after": "GBA_Val437Phe",
+            "before": "GBA_VAL437PHE",
+            "column": "gene_allele",
+            "key": "B05"
+          },
+          {
+            "after": "GBA_Gly416Ser",
+            "before": "GBA_GLY416SER",
+            "column": "gene_allele",
+            "key": "C06"
+          },
+          {
+            "after": "GBA_Ile200Asn",
+            "before": "GBA_ILE200ASN",
+            "column": "gene_allele",
+            "key": "C08"
+          },
+          {
+            "after": "GBA_Arg159Trp",
+            "before": "GBA_ARG159TRP",
+            "column": "gene_allele",
+            "key": "C13"
+          },
+          {
+            "after": "GBA_Lys385Arg",
+            "before": "GBA_LYS385ARG",
+            "column": "gene_allele",
+            "key": "C14"
+          },
+          {
+            "after": "GBA_Arg209His",
+            "before": "GBA_ARG209HIS",
+            "column": "gene_allele",
+            "key": "C15"
+          },
+          {
+            "after": "GBA_Ser16Gly",
+            "before": "GBA_SER16GLY",
+            "column": "gene_allele",
+            "key": "C20"
+          },
+          {
+            "after": "GBA_Thr173Asn",
+            "before": "GBA_THR173ASN",
+            "column": "gene_allele",
+            "key": "C24"
+          },
+          {
+            "after": "GBA_Val230Gly",
+            "before": "GBA_VAL230GLY",
+            "column": "gene_allele",
+            "key": "D03"
+          },
+          {
+            "after": "GBA_Val497Leu",
+            "before": "GBA_VAL497LEU",
+            "column": "gene_allele",
+            "key": "D05"
+          },
+          {
+            "after": "GBA_Gln112Ter",
+            "before": "GBA_GLN112TER",
+            "column": "gene_allele",
+            "key": "E02"
+          },
+          {
+            "after": "GBA_Gly154Arg",
+            "before": "GBA_GLY154ARG",
+            "column": "gene_allele",
+            "key": "E04"
+          },
+          {
+            "after": "GBA_Ala348Gly",
+            "before": "GBA_ALA348GLY",
+            "column": "gene_allele",
+            "key": "E11"
+          },
+          {
+            "after": "GBA_Lys480Asn",
+            "before": "GBA_LYS480ASN",
+            "column": "gene_allele",
+            "key": "E14"
+          },
+          {
+            "after": "GBA_Pro12Ser",
+            "before": "GBA_PRO12SER",
+            "column": "gene_allele",
+            "key": "E16"
+          },
+          {
+            "after": "GBA_Val334Ile",
+            "before": "GBA_VAL334ILE",
+            "column": "gene_allele",
+            "key": "F03"
+          },
+          {
+            "after": "GBA_Gly232Glu",
+            "before": "GBA_GLY232GLU",
+            "column": "gene_allele",
+            "key": "G04"
+          },
+          {
+            "after": "GBA_Gly49Ser",
+            "before": "GBA_GLY49SER",
+            "column": "gene_allele",
+            "key": "G06"
+          },
+          {
+            "after": "GBA_Arg170Cys",
+            "before": "GBA_ARG170CYS",
+            "column": "gene_allele",
+            "key": "G13"
+          },
+          {
+            "after": "GBA_Lys512Ter",
+            "before": "GBA_LYS512TER",
+            "column": "gene_allele",
+            "key": "G14"
+          },
+          {
+            "after": "GBA_Pro198Leu",
+            "before": "GBA_PRO198LEU",
+            "column": "gene_allele",
+            "key": "G16"
+          },
+          {
+            "after": "GBA_Arg83Cys",
+            "before": "GBA_ARG83CYS",
+            "column": "gene_allele",
+            "key": "G19"
+          },
+          {
+            "after": "GBA_Ser19Asn",
+            "before": "GBA_SER19ASN",
+            "column": "gene_allele",
+            "key": "G20"
+          },
+          {
+            "after": "GBA_Ser403Thr",
+            "before": "GBA_SER403THR",
+            "column": "gene_allele",
+            "key": "G22"
+          },
+          {
+            "after": "GBA_Trp432Ter",
+            "before": "GBA_TRP432TER",
+            "column": "gene_allele",
+            "key": "H01"
+          },
+          {
+            "after": "GBA_Val391Leu",
+            "before": "GBA_VAL391LEU",
+            "column": "gene_allele",
+            "key": "H03"
+          },
+          {
+            "after": "GBA_Val54Leu",
+            "before": "GBA_VAL54LEU",
+            "column": "gene_allele",
+            "key": "H05"
+          },
+          {
+            "after": "GBA_Ala348Val",
+            "before": "GBA_ALA348VAL",
+            "column": "gene_allele",
+            "key": "I11"
+          },
+          {
+            "after": "GBA_Lys13Arg",
+            "before": "GBA_LYS13ARG",
+            "column": "gene_allele",
+            "key": "I12"
+          },
+          {
+            "after": "GBA_Arg170Leu",
+            "before": "GBA_ARG170LEU",
+            "column": "gene_allele",
+            "key": "I13"
+          },
+          {
+            "after": "GBA_Arg502Cys",
+            "before": "GBA_ARG502CYS",
+            "column": "gene_allele",
+            "key": "I17"
+          },
+          {
+            "after": "GBA_Arg8Thr",
+            "before": "GBA_ARG8THR",
+            "column": "gene_allele",
+            "key": "I19"
+          },
+          {
+            "after": "GBA_Ser212Thr",
+            "before": "GBA_SER212THR",
+            "column": "gene_allele",
+            "key": "I20"
+          },
+          {
+            "after": "GBA_Asp321Gly",
+            "before": "GBA_ASP321GLY",
+            "column": "gene_allele",
+            "key": "I21"
+          },
+          {
+            "after": "GBA_Ser439Asn",
+            "before": "GBA_SER439ASN",
+            "column": "gene_allele",
+            "key": "I22"
+          },
+          {
+            "after": "GBA_Val56Asp",
+            "before": "GBA_VAL56ASP",
+            "column": "gene_allele",
+            "key": "J05"
+          },
+          {
+            "after": "GBA_Gln32His",
+            "before": "GBA_GLN32HIS",
+            "column": "gene_allele",
+            "key": "K02"
+          },
+          {
+            "after": "GBA_Gly234Glu",
+            "before": "GBA_GLY234GLU",
+            "column": "gene_allele",
+            "key": "K04"
+          },
+          {
+            "after": "GBA_Leu393Val",
+            "before": "GBA_LEU393VAL",
+            "column": "gene_allele",
+            "key": "K10"
+          },
+          {
+            "after": "GBA_Arg301Cys",
+            "before": "GBA_ARG301CYS",
+            "column": "gene_allele",
+            "key": "K15"
+          },
+          {
+            "after": "GBA_Pro221Thr",
+            "before": "GBA_PRO221THR",
+            "column": "gene_allele",
+            "key": "K16"
+          },
+          {
+            "after": "GBA_Ser235Pro",
+            "before": "GBA_SER235PRO",
+            "column": "gene_allele",
+            "key": "K20"
+          },
+          {
+            "after": "GBA_Tyr251His",
+            "before": "GBA_TYR251HIS",
+            "column": "gene_allele",
+            "key": "L01"
+          },
+          {
+            "after": "GBA_Leu144Arg",
+            "before": "GBA_LEU144ARG",
+            "column": "gene_allele",
+            "key": "M08"
+          },
+          {
+            "after": "GBA_Lys194Ter",
+            "before": "GBA_LYS194TER",
+            "column": "gene_allele",
+            "key": "M12"
+          },
+          {
+            "after": "GBA_Arg17Gly",
+            "before": "GBA_ARG17GLY",
+            "column": "gene_allele",
+            "key": "M13"
+          },
+          {
+            "after": "GBA_Arg301His",
+            "before": "GBA_ARG301HIS",
+            "column": "gene_allele",
+            "key": "M15"
+          },
+          {
+            "after": "GBA_Pro94Ser",
+            "before": "GBA_PRO94SER",
+            "column": "gene_allele",
+            "key": "M18"
+          },
+          {
+            "after": "GBA_Asn227Lys",
+            "before": "GBA_ASN227LYS",
+            "column": "gene_allele",
+            "key": "M19"
+          },
+          {
+            "after": "GBA_Ser4Pro",
+            "before": "GBA_SER4PRO",
+            "column": "gene_allele",
+            "key": "M22"
+          },
+          {
+            "after": "GBA_Tyr283Ter",
+            "before": "GBA_TYR283TER",
+            "column": "gene_allele",
+            "key": "N01"
+          },
+          {
+            "after": "GBA_Glu365Lys",
+            "before": "GBA_GLU365LYS",
+            "column": "gene_allele",
+            "key": "O02"
+          },
+          {
+            "after": "GBA_His529Arg",
+            "before": "GBA_HIS529ARG",
+            "column": "gene_allele",
+            "key": "O06"
+          },
+          {
+            "after": "GBA_Ala215Asp",
+            "before": "GBA_ALA215ASP",
+            "column": "gene_allele",
+            "key": "O09"
+          },
+          {
+            "after": "GBA_Arg368His",
+            "before": "GBA_ARG368HIS",
+            "column": "gene_allele",
+            "key": "O15"
+          },
+          {
+            "after": "GBA_Pro338Thr",
+            "before": "GBA_PRO338THR",
+            "column": "gene_allele",
+            "key": "O16"
+          },
+          {
+            "after": "GBA_Ser5Asn",
+            "before": "GBA_SER5ASN",
+            "column": "gene_allele",
+            "key": "O22"
+          },
+          {
+            "after": "GBA_Asp492Val",
+            "before": "GBA_ASP492VAL",
+            "column": "gene_allele",
+            "key": "O23"
+          },
+          {
+            "after": "GBA_Tyr50His",
+            "before": "GBA_TYR50HIS",
+            "column": "gene_allele",
+            "key": "P01"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "nt_change_cdna",
+          "aa_change",
+          "ccsb_mutation_id"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [
+        "orf_id_wt",
+        "nt_change_cdna",
+        "aa_change",
+        "ccsb_mutation_id"
+      ],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P1.txt",
+      "source_cell_changes": [
+        {
+          "after": "GBA_Ala215Asp",
+          "before": "GBA_ALA215ASP",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O09"
+        },
+        {
+          "after": "GBA_Ala348Gly",
+          "before": "GBA_ALA348GLY",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "E11"
+        },
+        {
+          "after": "GBA_Ala348Val",
+          "before": "GBA_ALA348VAL",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I11"
+        },
+        {
+          "after": "GBA_Ala59Thr",
+          "before": "GBA_ALA59THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A13"
+        },
+        {
+          "after": "GBA_Arg159Trp",
+          "before": "GBA_ARG159TRP",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C13"
+        },
+        {
+          "after": "GBA_Arg170Cys",
+          "before": "GBA_ARG170CYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G13"
+        },
+        {
+          "after": "GBA_Arg170Leu",
+          "before": "GBA_ARG170LEU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I13"
+        },
+        {
+          "after": "GBA_Arg17Gly",
+          "before": "GBA_ARG17GLY",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M13"
+        },
+        {
+          "after": "GBA_Arg209His",
+          "before": "GBA_ARG209HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C15"
+        },
+        {
+          "after": "GBA_Arg301Cys",
+          "before": "GBA_ARG301CYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K15"
+        },
+        {
+          "after": "GBA_Arg301His",
+          "before": "GBA_ARG301HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M15"
+        },
+        {
+          "after": "GBA_Arg368His",
+          "before": "GBA_ARG368HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O15"
+        },
+        {
+          "after": "GBA_Arg502Cys",
+          "before": "GBA_ARG502CYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I17"
+        },
+        {
+          "after": "GBA_Arg78Cys",
+          "before": "GBA_ARG78CYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A19"
+        },
+        {
+          "after": "GBA_Arg83Cys",
+          "before": "GBA_ARG83CYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G19"
+        },
+        {
+          "after": "GBA_Arg8Thr",
+          "before": "GBA_ARG8THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I19"
+        },
+        {
+          "after": "GBA_Asn227Lys",
+          "before": "GBA_ASN227LYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M19"
+        },
+        {
+          "after": "GBA_Asp321Gly",
+          "before": "GBA_ASP321GLY",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I21"
+        },
+        {
+          "after": "GBA_Asp419Asn",
+          "before": "GBA_ASP419ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A23"
+        },
+        {
+          "after": "GBA_Asp492Val",
+          "before": "GBA_ASP492VAL",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O23"
+        },
+        {
+          "after": "GBA_Cys11Ser",
+          "before": "GBA_CYS11SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A02"
+        },
+        {
+          "after": "GBA_Gln112Ter",
+          "before": "GBA_GLN112TER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "E02"
+        },
+        {
+          "after": "GBA_Gln32His",
+          "before": "GBA_GLN32HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K02"
+        },
+        {
+          "after": "GBA_Glu365Lys",
+          "before": "GBA_GLU365LYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O02"
+        },
+        {
+          "after": "GBA_Gly154Arg",
+          "before": "GBA_GLY154ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "E04"
+        },
+        {
+          "after": "GBA_Gly232Glu",
+          "before": "GBA_GLY232GLU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G04"
+        },
+        {
+          "after": "GBA_Gly234Glu",
+          "before": "GBA_GLY234GLU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K04"
+        },
+        {
+          "after": "GBA_Gly416Ser",
+          "before": "GBA_GLY416SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C06"
+        },
+        {
+          "after": "GBA_Gly49Ser",
+          "before": "GBA_GLY49SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G06"
+        },
+        {
+          "after": "GBA_His529Arg",
+          "before": "GBA_HIS529ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O06"
+        },
+        {
+          "after": "GBA_Ile158Thr",
+          "before": "GBA_ILE158THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A08"
+        },
+        {
+          "after": "GBA_Ile200Asn",
+          "before": "GBA_ILE200ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C08"
+        },
+        {
+          "after": "GBA_Leu144Arg",
+          "before": "GBA_LEU144ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M08"
+        },
+        {
+          "after": "GBA_Leu393Val",
+          "before": "GBA_LEU393VAL",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K10"
+        },
+        {
+          "after": "GBA_Lys13Arg",
+          "before": "GBA_LYS13ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I12"
+        },
+        {
+          "after": "GBA_Lys194Ter",
+          "before": "GBA_LYS194TER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M12"
+        },
+        {
+          "after": "GBA_Lys385Arg",
+          "before": "GBA_LYS385ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C14"
+        },
+        {
+          "after": "GBA_Lys480Asn",
+          "before": "GBA_LYS480ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "E14"
+        },
+        {
+          "after": "GBA_Lys512Ter",
+          "before": "GBA_LYS512TER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G14"
+        },
+        {
+          "after": "GBA_Phe436Ser",
+          "before": "GBA_PHE436SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A16"
+        },
+        {
+          "after": "GBA_Pro12Ser",
+          "before": "GBA_PRO12SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "E16"
+        },
+        {
+          "after": "GBA_Pro198Leu",
+          "before": "GBA_PRO198LEU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G16"
+        },
+        {
+          "after": "GBA_Pro221Thr",
+          "before": "GBA_PRO221THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K16"
+        },
+        {
+          "after": "GBA_Pro338Thr",
+          "before": "GBA_PRO338THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O16"
+        },
+        {
+          "after": "GBA_Pro94Ser",
+          "before": "GBA_PRO94SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M18"
+        },
+        {
+          "after": "GBA_Ser164Arg",
+          "before": "GBA_SER164ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A20"
+        },
+        {
+          "after": "GBA_Ser16Gly",
+          "before": "GBA_SER16GLY",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C20"
+        },
+        {
+          "after": "GBA_Ser19Asn",
+          "before": "GBA_SER19ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G20"
+        },
+        {
+          "after": "GBA_Ser212Thr",
+          "before": "GBA_SER212THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I20"
+        },
+        {
+          "after": "GBA_Ser235Pro",
+          "before": "GBA_SER235PRO",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K20"
+        },
+        {
+          "after": "GBA_Ser403Thr",
+          "before": "GBA_SER403THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G22"
+        },
+        {
+          "after": "GBA_Ser439Asn",
+          "before": "GBA_SER439ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I22"
+        },
+        {
+          "after": "GBA_Ser4Pro",
+          "before": "GBA_SER4PRO",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M22"
+        },
+        {
+          "after": "GBA_Ser5Asn",
+          "before": "GBA_SER5ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O22"
+        },
+        {
+          "after": "GBA_Ser77Arg",
+          "before": "GBA_SER77ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A24"
+        },
+        {
+          "after": "GBA_Thr173Asn",
+          "before": "GBA_THR173ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C24"
+        },
+        {
+          "after": "GBA_Trp432Ter",
+          "before": "GBA_TRP432TER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "H01"
+        },
+        {
+          "after": "GBA_Tyr251His",
+          "before": "GBA_TYR251HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "L01"
+        },
+        {
+          "after": "GBA_Tyr283Ter",
+          "before": "GBA_TYR283TER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "N01"
+        },
+        {
+          "after": "GBA_Tyr50His",
+          "before": "GBA_TYR50HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "P01"
+        },
+        {
+          "after": "GBA_Val230Gly",
+          "before": "GBA_VAL230GLY",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "D03"
+        },
+        {
+          "after": "GBA_Val334Ile",
+          "before": "GBA_VAL334ILE",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "F03"
+        },
+        {
+          "after": "GBA_Val391Leu",
+          "before": "GBA_VAL391LEU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "H03"
+        },
+        {
+          "after": "GBA_Val437Phe",
+          "before": "GBA_VAL437PHE",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "B05"
+        },
+        {
+          "after": "GBA_Val497Leu",
+          "before": "GBA_VAL497LEU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "D05"
+        },
+        {
+          "after": "GBA_Val54Leu",
+          "before": "GBA_VAL54LEU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "H05"
+        },
+        {
+          "after": "GBA_Val56Asp",
+          "before": "GBA_VAL56ASP",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "J05"
+        }
+      ],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "c3973c728f9bbc38d2c3c9e7923f6bcffb2f0675b38ac0b3e409626b0d4d204b",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 18,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P2.txt",
+      "proposed_bytes": 12089,
+      "proposed_sha256": "6d83a6786154145013be8d43b5911125656bd6d096f4f838afb56104e3d4e42a",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "14353",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:29 GMT",
+          "ETag": "\"4bf6651888aaaef6393f754af2f4cbeb\"",
+          "Last-Modified": "Mon, 30 Jun 2025 01:05:23 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "5he7MNdTC6BpmjlCnOJ7Sf8J4Kcpxazd+wdTFGxqW9zTh0+aYIZ9dO4lap1TgvbUCDdD+26pBYDXGCdNFiDK6flDCJX/3A9r",
+          "x-amz-request-id": "A99V2GENHRBY9D5A",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "_UAKf7igV8vsALbKqX3bNGS2xHzhlXh_"
+        },
+        "sha256": "c036d720af725fbaf10d792d795d971892e5236b60fe519765491ec12426c064",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P2.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 95,
+        "before_rows": 95,
+        "changed_retained_cells": [],
+        "removed_columns": [
+          "orf_id_wt",
+          "nt_change_cdna",
+          "aa_change",
+          "ccsb_mutation_id"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [
+        "orf_id_wt",
+        "nt_change_cdna",
+        "aa_change",
+        "ccsb_mutation_id"
+      ],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P2.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "c036d720af725fbaf10d792d795d971892e5236b60fe519765491ec12426c064",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "unchanged",
+      "batch": 19,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/barcode_platemap.csv",
+      "proposed_bytes": 362,
+      "proposed_sha256": "b75338e6dcf4a0174d4dd0ca48e279b6ecb80223ee841d73778b1b164f2d0dc8",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "362",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:30 GMT",
+          "ETag": "\"9e02a1ae76d7de607a4d5325d7d81f2a\"",
+          "Last-Modified": "Wed, 10 Dec 2025 04:07:33 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "mL1vS1PFF+9c9YPXQ9rW9KcLfJVQiP2raWUNFJvMRriNdRdiEK89WZ2Re8U6YGIJeqkk55efUPG+nbOzIvSvSK3SC4ENfGd7",
+          "x-amz-request-id": "A99S7M4J256V7J99",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "ZcsFyJg4xLwtcepsnXsNrESD.f__M3OL"
+        },
+        "sha256": "b75338e6dcf4a0174d4dd0ca48e279b6ecb80223ee841d73778b1b164f2d0dc8",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_19/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 8,
+        "before_rows": 8,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_19/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "b75338e6dcf4a0174d4dd0ca48e279b6ecb80223ee841d73778b1b164f2d0dc8",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 19,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P1.txt",
+      "proposed_bytes": 49973,
+      "proposed_sha256": "afeade02de93b789cd9535a72513f98feb177bdafe6e4ab632687d3e39c3ff0d",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "62574",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:29 GMT",
+          "ETag": "\"25240781d549ce19c47b2849e1f612f5\"",
+          "Last-Modified": "Mon, 30 Jun 2025 01:05:23 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "fJbYfxdE2Fd2cTQMs6tXdij4mnhT/r9yc4upBfozf9IqviQYP0cPNzHANO98jwrzhGea+xqPHCsxWuWFYo8DSxevnhLPyxcZ",
+          "x-amz-request-id": "A99W7ASYG2F29VTP",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "D.qFNySlijn3d18qQ4mCfgXNZrsfjfVw"
+        },
+        "sha256": "37ee77c6a480cc09253a1e304015efde66ea42a1c1f4e439da888b3dfe17f723",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 384,
+        "before_rows": 384,
+        "changed_retained_cells": [
+          {
+            "after": "GBA_Cys11Ser",
+            "before": "GBA_CYS11SER",
+            "column": "gene_allele",
+            "key": "A02"
+          },
+          {
+            "after": "GBA_Ile158Thr",
+            "before": "GBA_ILE158THR",
+            "column": "gene_allele",
+            "key": "A08"
+          },
+          {
+            "after": "GBA_Ala59Thr",
+            "before": "GBA_ALA59THR",
+            "column": "gene_allele",
+            "key": "A13"
+          },
+          {
+            "after": "GBA_Phe436Ser",
+            "before": "GBA_PHE436SER",
+            "column": "gene_allele",
+            "key": "A16"
+          },
+          {
+            "after": "GBA_Arg78Cys",
+            "before": "GBA_ARG78CYS",
+            "column": "gene_allele",
+            "key": "A19"
+          },
+          {
+            "after": "GBA_Ser164Arg",
+            "before": "GBA_SER164ARG",
+            "column": "gene_allele",
+            "key": "A20"
+          },
+          {
+            "after": "GBA_Asp419Asn",
+            "before": "GBA_ASP419ASN",
+            "column": "gene_allele",
+            "key": "A23"
+          },
+          {
+            "after": "GBA_Ser77Arg",
+            "before": "GBA_SER77ARG",
+            "column": "gene_allele",
+            "key": "A24"
+          },
+          {
+            "after": "GBA_Val437Phe",
+            "before": "GBA_VAL437PHE",
+            "column": "gene_allele",
+            "key": "B05"
+          },
+          {
+            "after": "GBA_Gly416Ser",
+            "before": "GBA_GLY416SER",
+            "column": "gene_allele",
+            "key": "C06"
+          },
+          {
+            "after": "GBA_Ile200Asn",
+            "before": "GBA_ILE200ASN",
+            "column": "gene_allele",
+            "key": "C08"
+          },
+          {
+            "after": "GBA_Arg159Trp",
+            "before": "GBA_ARG159TRP",
+            "column": "gene_allele",
+            "key": "C13"
+          },
+          {
+            "after": "GBA_Lys385Arg",
+            "before": "GBA_LYS385ARG",
+            "column": "gene_allele",
+            "key": "C14"
+          },
+          {
+            "after": "GBA_Arg209His",
+            "before": "GBA_ARG209HIS",
+            "column": "gene_allele",
+            "key": "C15"
+          },
+          {
+            "after": "GBA_Ser16Gly",
+            "before": "GBA_SER16GLY",
+            "column": "gene_allele",
+            "key": "C20"
+          },
+          {
+            "after": "GBA_Thr173Asn",
+            "before": "GBA_THR173ASN",
+            "column": "gene_allele",
+            "key": "C24"
+          },
+          {
+            "after": "GBA_Val230Gly",
+            "before": "GBA_VAL230GLY",
+            "column": "gene_allele",
+            "key": "D03"
+          },
+          {
+            "after": "GBA_Val497Leu",
+            "before": "GBA_VAL497LEU",
+            "column": "gene_allele",
+            "key": "D05"
+          },
+          {
+            "after": "GBA_Gln112Ter",
+            "before": "GBA_GLN112TER",
+            "column": "gene_allele",
+            "key": "E02"
+          },
+          {
+            "after": "GBA_Gly154Arg",
+            "before": "GBA_GLY154ARG",
+            "column": "gene_allele",
+            "key": "E04"
+          },
+          {
+            "after": "GBA_Ala348Gly",
+            "before": "GBA_ALA348GLY",
+            "column": "gene_allele",
+            "key": "E11"
+          },
+          {
+            "after": "GBA_Lys480Asn",
+            "before": "GBA_LYS480ASN",
+            "column": "gene_allele",
+            "key": "E14"
+          },
+          {
+            "after": "GBA_Pro12Ser",
+            "before": "GBA_PRO12SER",
+            "column": "gene_allele",
+            "key": "E16"
+          },
+          {
+            "after": "GBA_Val334Ile",
+            "before": "GBA_VAL334ILE",
+            "column": "gene_allele",
+            "key": "F03"
+          },
+          {
+            "after": "GBA_Gly232Glu",
+            "before": "GBA_GLY232GLU",
+            "column": "gene_allele",
+            "key": "G04"
+          },
+          {
+            "after": "GBA_Gly49Ser",
+            "before": "GBA_GLY49SER",
+            "column": "gene_allele",
+            "key": "G06"
+          },
+          {
+            "after": "GBA_Arg170Cys",
+            "before": "GBA_ARG170CYS",
+            "column": "gene_allele",
+            "key": "G13"
+          },
+          {
+            "after": "GBA_Lys512Ter",
+            "before": "GBA_LYS512TER",
+            "column": "gene_allele",
+            "key": "G14"
+          },
+          {
+            "after": "GBA_Pro198Leu",
+            "before": "GBA_PRO198LEU",
+            "column": "gene_allele",
+            "key": "G16"
+          },
+          {
+            "after": "GBA_Arg83Cys",
+            "before": "GBA_ARG83CYS",
+            "column": "gene_allele",
+            "key": "G19"
+          },
+          {
+            "after": "GBA_Ser19Asn",
+            "before": "GBA_SER19ASN",
+            "column": "gene_allele",
+            "key": "G20"
+          },
+          {
+            "after": "GBA_Ser403Thr",
+            "before": "GBA_SER403THR",
+            "column": "gene_allele",
+            "key": "G22"
+          },
+          {
+            "after": "GBA_Trp432Ter",
+            "before": "GBA_TRP432TER",
+            "column": "gene_allele",
+            "key": "H01"
+          },
+          {
+            "after": "GBA_Val391Leu",
+            "before": "GBA_VAL391LEU",
+            "column": "gene_allele",
+            "key": "H03"
+          },
+          {
+            "after": "GBA_Val54Leu",
+            "before": "GBA_VAL54LEU",
+            "column": "gene_allele",
+            "key": "H05"
+          },
+          {
+            "after": "GBA_Ala348Val",
+            "before": "GBA_ALA348VAL",
+            "column": "gene_allele",
+            "key": "I11"
+          },
+          {
+            "after": "GBA_Lys13Arg",
+            "before": "GBA_LYS13ARG",
+            "column": "gene_allele",
+            "key": "I12"
+          },
+          {
+            "after": "GBA_Arg170Leu",
+            "before": "GBA_ARG170LEU",
+            "column": "gene_allele",
+            "key": "I13"
+          },
+          {
+            "after": "GBA_Arg502Cys",
+            "before": "GBA_ARG502CYS",
+            "column": "gene_allele",
+            "key": "I17"
+          },
+          {
+            "after": "GBA_Arg8Thr",
+            "before": "GBA_ARG8THR",
+            "column": "gene_allele",
+            "key": "I19"
+          },
+          {
+            "after": "GBA_Ser212Thr",
+            "before": "GBA_SER212THR",
+            "column": "gene_allele",
+            "key": "I20"
+          },
+          {
+            "after": "GBA_Asp321Gly",
+            "before": "GBA_ASP321GLY",
+            "column": "gene_allele",
+            "key": "I21"
+          },
+          {
+            "after": "GBA_Ser439Asn",
+            "before": "GBA_SER439ASN",
+            "column": "gene_allele",
+            "key": "I22"
+          },
+          {
+            "after": "GBA_Val56Asp",
+            "before": "GBA_VAL56ASP",
+            "column": "gene_allele",
+            "key": "J05"
+          },
+          {
+            "after": "GBA_Gln32His",
+            "before": "GBA_GLN32HIS",
+            "column": "gene_allele",
+            "key": "K02"
+          },
+          {
+            "after": "GBA_Gly234Glu",
+            "before": "GBA_GLY234GLU",
+            "column": "gene_allele",
+            "key": "K04"
+          },
+          {
+            "after": "GBA_Leu393Val",
+            "before": "GBA_LEU393VAL",
+            "column": "gene_allele",
+            "key": "K10"
+          },
+          {
+            "after": "GBA_Arg301Cys",
+            "before": "GBA_ARG301CYS",
+            "column": "gene_allele",
+            "key": "K15"
+          },
+          {
+            "after": "GBA_Pro221Thr",
+            "before": "GBA_PRO221THR",
+            "column": "gene_allele",
+            "key": "K16"
+          },
+          {
+            "after": "GBA_Ser235Pro",
+            "before": "GBA_SER235PRO",
+            "column": "gene_allele",
+            "key": "K20"
+          },
+          {
+            "after": "GBA_Tyr251His",
+            "before": "GBA_TYR251HIS",
+            "column": "gene_allele",
+            "key": "L01"
+          },
+          {
+            "after": "GBA_Leu144Arg",
+            "before": "GBA_LEU144ARG",
+            "column": "gene_allele",
+            "key": "M08"
+          },
+          {
+            "after": "GBA_Lys194Ter",
+            "before": "GBA_LYS194TER",
+            "column": "gene_allele",
+            "key": "M12"
+          },
+          {
+            "after": "GBA_Arg17Gly",
+            "before": "GBA_ARG17GLY",
+            "column": "gene_allele",
+            "key": "M13"
+          },
+          {
+            "after": "GBA_Arg301His",
+            "before": "GBA_ARG301HIS",
+            "column": "gene_allele",
+            "key": "M15"
+          },
+          {
+            "after": "GBA_Pro94Ser",
+            "before": "GBA_PRO94SER",
+            "column": "gene_allele",
+            "key": "M18"
+          },
+          {
+            "after": "GBA_Asn227Lys",
+            "before": "GBA_ASN227LYS",
+            "column": "gene_allele",
+            "key": "M19"
+          },
+          {
+            "after": "GBA_Ser4Pro",
+            "before": "GBA_SER4PRO",
+            "column": "gene_allele",
+            "key": "M22"
+          },
+          {
+            "after": "GBA_Tyr283Ter",
+            "before": "GBA_TYR283TER",
+            "column": "gene_allele",
+            "key": "N01"
+          },
+          {
+            "after": "GBA_Glu365Lys",
+            "before": "GBA_GLU365LYS",
+            "column": "gene_allele",
+            "key": "O02"
+          },
+          {
+            "after": "GBA_His529Arg",
+            "before": "GBA_HIS529ARG",
+            "column": "gene_allele",
+            "key": "O06"
+          },
+          {
+            "after": "GBA_Ala215Asp",
+            "before": "GBA_ALA215ASP",
+            "column": "gene_allele",
+            "key": "O09"
+          },
+          {
+            "after": "GBA_Arg368His",
+            "before": "GBA_ARG368HIS",
+            "column": "gene_allele",
+            "key": "O15"
+          },
+          {
+            "after": "GBA_Pro338Thr",
+            "before": "GBA_PRO338THR",
+            "column": "gene_allele",
+            "key": "O16"
+          },
+          {
+            "after": "GBA_Ser5Asn",
+            "before": "GBA_SER5ASN",
+            "column": "gene_allele",
+            "key": "O22"
+          },
+          {
+            "after": "GBA_Asp492Val",
+            "before": "GBA_ASP492VAL",
+            "column": "gene_allele",
+            "key": "O23"
+          },
+          {
+            "after": "GBA_Tyr50His",
+            "before": "GBA_TYR50HIS",
+            "column": "gene_allele",
+            "key": "P01"
+          }
+        ],
+        "removed_columns": [
+          "orf_id_wt",
+          "nt_change_cdna",
+          "aa_change",
+          "ccsb_mutation_id"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [
+        "orf_id_wt",
+        "nt_change_cdna",
+        "aa_change",
+        "ccsb_mutation_id"
+      ],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P1.txt",
+      "source_cell_changes": [
+        {
+          "after": "GBA_Ala215Asp",
+          "before": "GBA_ALA215ASP",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O09"
+        },
+        {
+          "after": "GBA_Ala348Gly",
+          "before": "GBA_ALA348GLY",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "E11"
+        },
+        {
+          "after": "GBA_Ala348Val",
+          "before": "GBA_ALA348VAL",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I11"
+        },
+        {
+          "after": "GBA_Ala59Thr",
+          "before": "GBA_ALA59THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A13"
+        },
+        {
+          "after": "GBA_Arg159Trp",
+          "before": "GBA_ARG159TRP",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C13"
+        },
+        {
+          "after": "GBA_Arg170Cys",
+          "before": "GBA_ARG170CYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G13"
+        },
+        {
+          "after": "GBA_Arg170Leu",
+          "before": "GBA_ARG170LEU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I13"
+        },
+        {
+          "after": "GBA_Arg17Gly",
+          "before": "GBA_ARG17GLY",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M13"
+        },
+        {
+          "after": "GBA_Arg209His",
+          "before": "GBA_ARG209HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C15"
+        },
+        {
+          "after": "GBA_Arg301Cys",
+          "before": "GBA_ARG301CYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K15"
+        },
+        {
+          "after": "GBA_Arg301His",
+          "before": "GBA_ARG301HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M15"
+        },
+        {
+          "after": "GBA_Arg368His",
+          "before": "GBA_ARG368HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O15"
+        },
+        {
+          "after": "GBA_Arg502Cys",
+          "before": "GBA_ARG502CYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I17"
+        },
+        {
+          "after": "GBA_Arg78Cys",
+          "before": "GBA_ARG78CYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A19"
+        },
+        {
+          "after": "GBA_Arg83Cys",
+          "before": "GBA_ARG83CYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G19"
+        },
+        {
+          "after": "GBA_Arg8Thr",
+          "before": "GBA_ARG8THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I19"
+        },
+        {
+          "after": "GBA_Asn227Lys",
+          "before": "GBA_ASN227LYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M19"
+        },
+        {
+          "after": "GBA_Asp321Gly",
+          "before": "GBA_ASP321GLY",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I21"
+        },
+        {
+          "after": "GBA_Asp419Asn",
+          "before": "GBA_ASP419ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A23"
+        },
+        {
+          "after": "GBA_Asp492Val",
+          "before": "GBA_ASP492VAL",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O23"
+        },
+        {
+          "after": "GBA_Cys11Ser",
+          "before": "GBA_CYS11SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A02"
+        },
+        {
+          "after": "GBA_Gln112Ter",
+          "before": "GBA_GLN112TER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "E02"
+        },
+        {
+          "after": "GBA_Gln32His",
+          "before": "GBA_GLN32HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K02"
+        },
+        {
+          "after": "GBA_Glu365Lys",
+          "before": "GBA_GLU365LYS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O02"
+        },
+        {
+          "after": "GBA_Gly154Arg",
+          "before": "GBA_GLY154ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "E04"
+        },
+        {
+          "after": "GBA_Gly232Glu",
+          "before": "GBA_GLY232GLU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G04"
+        },
+        {
+          "after": "GBA_Gly234Glu",
+          "before": "GBA_GLY234GLU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K04"
+        },
+        {
+          "after": "GBA_Gly416Ser",
+          "before": "GBA_GLY416SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C06"
+        },
+        {
+          "after": "GBA_Gly49Ser",
+          "before": "GBA_GLY49SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G06"
+        },
+        {
+          "after": "GBA_His529Arg",
+          "before": "GBA_HIS529ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O06"
+        },
+        {
+          "after": "GBA_Ile158Thr",
+          "before": "GBA_ILE158THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A08"
+        },
+        {
+          "after": "GBA_Ile200Asn",
+          "before": "GBA_ILE200ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C08"
+        },
+        {
+          "after": "GBA_Leu144Arg",
+          "before": "GBA_LEU144ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M08"
+        },
+        {
+          "after": "GBA_Leu393Val",
+          "before": "GBA_LEU393VAL",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K10"
+        },
+        {
+          "after": "GBA_Lys13Arg",
+          "before": "GBA_LYS13ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I12"
+        },
+        {
+          "after": "GBA_Lys194Ter",
+          "before": "GBA_LYS194TER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M12"
+        },
+        {
+          "after": "GBA_Lys385Arg",
+          "before": "GBA_LYS385ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C14"
+        },
+        {
+          "after": "GBA_Lys480Asn",
+          "before": "GBA_LYS480ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "E14"
+        },
+        {
+          "after": "GBA_Lys512Ter",
+          "before": "GBA_LYS512TER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G14"
+        },
+        {
+          "after": "GBA_Phe436Ser",
+          "before": "GBA_PHE436SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A16"
+        },
+        {
+          "after": "GBA_Pro12Ser",
+          "before": "GBA_PRO12SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "E16"
+        },
+        {
+          "after": "GBA_Pro198Leu",
+          "before": "GBA_PRO198LEU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G16"
+        },
+        {
+          "after": "GBA_Pro221Thr",
+          "before": "GBA_PRO221THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K16"
+        },
+        {
+          "after": "GBA_Pro338Thr",
+          "before": "GBA_PRO338THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O16"
+        },
+        {
+          "after": "GBA_Pro94Ser",
+          "before": "GBA_PRO94SER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M18"
+        },
+        {
+          "after": "GBA_Ser164Arg",
+          "before": "GBA_SER164ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A20"
+        },
+        {
+          "after": "GBA_Ser16Gly",
+          "before": "GBA_SER16GLY",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C20"
+        },
+        {
+          "after": "GBA_Ser19Asn",
+          "before": "GBA_SER19ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G20"
+        },
+        {
+          "after": "GBA_Ser212Thr",
+          "before": "GBA_SER212THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I20"
+        },
+        {
+          "after": "GBA_Ser235Pro",
+          "before": "GBA_SER235PRO",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "K20"
+        },
+        {
+          "after": "GBA_Ser403Thr",
+          "before": "GBA_SER403THR",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "G22"
+        },
+        {
+          "after": "GBA_Ser439Asn",
+          "before": "GBA_SER439ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "I22"
+        },
+        {
+          "after": "GBA_Ser4Pro",
+          "before": "GBA_SER4PRO",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "M22"
+        },
+        {
+          "after": "GBA_Ser5Asn",
+          "before": "GBA_SER5ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "O22"
+        },
+        {
+          "after": "GBA_Ser77Arg",
+          "before": "GBA_SER77ARG",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "A24"
+        },
+        {
+          "after": "GBA_Thr173Asn",
+          "before": "GBA_THR173ASN",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "C24"
+        },
+        {
+          "after": "GBA_Trp432Ter",
+          "before": "GBA_TRP432TER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "H01"
+        },
+        {
+          "after": "GBA_Tyr251His",
+          "before": "GBA_TYR251HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "L01"
+        },
+        {
+          "after": "GBA_Tyr283Ter",
+          "before": "GBA_TYR283TER",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "N01"
+        },
+        {
+          "after": "GBA_Tyr50His",
+          "before": "GBA_TYR50HIS",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "P01"
+        },
+        {
+          "after": "GBA_Val230Gly",
+          "before": "GBA_VAL230GLY",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "D03"
+        },
+        {
+          "after": "GBA_Val334Ile",
+          "before": "GBA_VAL334ILE",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "F03"
+        },
+        {
+          "after": "GBA_Val391Leu",
+          "before": "GBA_VAL391LEU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "H03"
+        },
+        {
+          "after": "GBA_Val437Phe",
+          "before": "GBA_VAL437PHE",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "B05"
+        },
+        {
+          "after": "GBA_Val497Leu",
+          "before": "GBA_VAL497LEU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "D05"
+        },
+        {
+          "after": "GBA_Val54Leu",
+          "before": "GBA_VAL54LEU",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "H05"
+        },
+        {
+          "after": "GBA_Val56Asp",
+          "before": "GBA_VAL56ASP",
+          "column": "gene_allele",
+          "reason": "GBA amino-acid token case only",
+          "well": "J05"
+        }
+      ],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "37ee77c6a480cc09253a1e304015efde66ea42a1c1f4e439da888b3dfe17f723",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 19,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P2.txt",
+      "proposed_bytes": 12089,
+      "proposed_sha256": "3d8c35660f23903d0e797252de74f45a330464e1cdc8702e85480e053ccbefa9",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "14353",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:29 GMT",
+          "ETag": "\"7f6ce36d618e76fc1501013e25503bb2\"",
+          "Last-Modified": "Mon, 30 Jun 2025 01:05:23 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "1dHLNgvNcQBczmvSETxyqM/5Hx9QtIbp4utRGNlPs6hxzUr3xhW2tgkm53r5zgTd4bSRLNdKNTDo5HnDgRUnhavUuRgjymS7",
+          "x-amz-request-id": "A99M497P4JDHP601",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "2p2xCU.GOOD1Sc3ZBR2ZUTuR5gyj1xBu"
+        },
+        "sha256": "880b209694030143c32332467ac92e6f00d4b47bb612f616e43e477f8f222328",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P2.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 95,
+        "before_rows": 95,
+        "changed_retained_cells": [],
+        "removed_columns": [
+          "orf_id_wt",
+          "nt_change_cdna",
+          "aa_change",
+          "ccsb_mutation_id"
+        ],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [
+        "orf_id_wt",
+        "nt_change_cdna",
+        "aa_change",
+        "ccsb_mutation_id"
+      ],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P2.txt",
+      "source_cell_changes": [],
+      "source_commit": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+      "source_sha256": "880b209694030143c32332467ac92e6f00d4b47bb612f616e43e477f8f222328",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "unchanged",
+      "batch": 20,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2026_01_05_Batch_20/barcode_platemap.csv",
+      "proposed_bytes": 158,
+      "proposed_sha256": "be0763daccf79484dffaaaef253db939518065906160e1af33b78df0df3f9d77",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "158",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:30 GMT",
+          "ETag": "\"d07a69957b031d06f47f83e68a558eb6\"",
+          "Last-Modified": "Mon, 09 Feb 2026 17:43:42 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "NLnK88LoI/zfxmbK+Sm1HSyaHMgIcx3HIi81OK8WCDECQ5lRGbIIKaJqNQy69l6xzdjrW/bQMjPThEuNFVoXCfbJzxZhP/JD",
+          "x-amz-request-id": "B1NNYF7956ADKTK9",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "oQtRx4.ZjOxhf3iMVEVUIJnJ6gyRDH9c"
+        },
+        "sha256": "be0763daccf79484dffaaaef253db939518065906160e1af33b78df0df3f9d77",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2026_01_05_Batch_20/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 4,
+        "before_rows": 4,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2026_01_05_Batch_20/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "253755110d92b2a83302f1eb726377a1520e32f6",
+      "source_sha256": "be0763daccf79484dffaaaef253db939518065906160e1af33b78df0df3f9d77",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 20,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2026_01_05_Batch_20/platemap/B20_A11_P1.txt",
+      "proposed_bytes": 26913,
+      "proposed_sha256": "075fa895103157996b6d81026c0fce2a1d09789281b20d9f021a724339074e29",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "32767",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:30 GMT",
+          "ETag": "\"a0a9747724718b67cfbfc72539c05958\"",
+          "Last-Modified": "Tue, 17 Feb 2026 18:48:34 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "RKYA8BLr2bcfm76m9qGIrE90lOuihpX111s+ET/gCFY7aQm8uOYpCNWlXwrf4QTdLEuN275tM0NMYBbd9QvekYYdrhRwT+B6",
+          "x-amz-request-id": "B1NT4XHEZ69QK5BZ",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "nbMisqEU52EKPVyEBf509I93FygwDt4j"
+        },
+        "sha256": "acf445aed0549f5e70b54e185f38b383a81fdd134c05191c52a510f4d0129374",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2026_01_05_Batch_20/platemap/B20_A11_P1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 281,
+        "before_rows": 283,
+        "changed_retained_cells": [],
+        "removed_columns": [
+          "orf_id_wt",
+          "nt_change_cdna",
+          "aa_change",
+          "ccsb_mutation_id"
+        ],
+        "removed_rows": [
+          {
+            "aa_change": "",
+            "ccsb_mutation_id": "",
+            "clinvar_allele_ID": "",
+            "clinvar_clinical_significance": "",
+            "dest_numb": "",
+            "dest_plate": "PIGN_GREGOR_Y2H_P02",
+            "dest_well": "F06",
+            "gene_allele": "",
+            "hgmd_ID": "",
+            "node_type": "",
+            "nt_change_cdna": "",
+            "orf_id_wt": "",
+            "plate_map_name": "B20_A11_P1",
+            "source_numb": "",
+            "source_plate": "",
+            "source_well": "",
+            "symbol": "",
+            "well_position": ""
+          },
+          {
+            "aa_change": "",
+            "ccsb_mutation_id": "",
+            "clinvar_allele_ID": "",
+            "clinvar_clinical_significance": "",
+            "dest_numb": "",
+            "dest_plate": "PIGN_GREGOR_Y2H_P03",
+            "dest_well": "F06",
+            "gene_allele": "",
+            "hgmd_ID": "",
+            "node_type": "",
+            "nt_change_cdna": "",
+            "orf_id_wt": "",
+            "plate_map_name": "B20_A11_P1",
+            "source_numb": "",
+            "source_plate": "",
+            "source_well": "",
+            "symbol": "",
+            "well_position": ""
+          }
+        ],
+        "row_order_changed": true
+      },
+      "removed_source_columns": [
+        "orf_id_wt",
+        "nt_change_cdna",
+        "aa_change",
+        "ccsb_mutation_id"
+      ],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2026_01_05_Batch_20/platemap/B20_A11_P1.txt",
+      "source_cell_changes": [],
+      "source_commit": "253755110d92b2a83302f1eb726377a1520e32f6",
+      "source_sha256": "acf445aed0549f5e70b54e185f38b383a81fdd134c05191c52a510f4d0129374",
+      "unassigned_source_rows": [
+        {
+          "aa_change": "",
+          "ccsb_mutation_id": "",
+          "clinvar_allele_ID": "",
+          "clinvar_clinical_significance": "",
+          "dest_numb": "",
+          "dest_plate": "PIGN_GREGOR_Y2H_P02",
+          "dest_well": "F06",
+          "gene_allele": "",
+          "hgmd_ID": "",
+          "node_type": "",
+          "nt_change_cdna": "",
+          "orf_id_wt": "",
+          "plate_map_name": "B20_A11_P1",
+          "source_numb": "",
+          "source_plate": "",
+          "source_well": "",
+          "symbol": "",
+          "well_position": ""
+        },
+        {
+          "aa_change": "",
+          "ccsb_mutation_id": "",
+          "clinvar_allele_ID": "",
+          "clinvar_clinical_significance": "",
+          "dest_numb": "",
+          "dest_plate": "PIGN_GREGOR_Y2H_P03",
+          "dest_well": "F06",
+          "gene_allele": "",
+          "hgmd_ID": "",
+          "node_type": "",
+          "nt_change_cdna": "",
+          "orf_id_wt": "",
+          "plate_map_name": "B20_A11_P1",
+          "source_numb": "",
+          "source_plate": "",
+          "source_well": "",
+          "symbol": "",
+          "well_position": ""
+        }
+      ]
+    },
+    {
+      "action": "unchanged",
+      "batch": 21,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2026_01_05_Batch_21/barcode_platemap.csv",
+      "proposed_bytes": 158,
+      "proposed_sha256": "7d2be5f78f70d056c347d19b0562cbb514d81c5e45e9c76adea5c8c86102a1fa",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "158",
+          "Content-Type": "text/csv",
+          "Date": "Mon, 07 Dec 2026 14:00:30 GMT",
+          "ETag": "\"c557e9aa7fcc5413ac01af35e0108cfd\"",
+          "Last-Modified": "Mon, 09 Feb 2026 17:44:06 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "nhEWOdFLzLlCmAx9+iFblPOkkg7Oak3mIB/OfEPcNrmn4hHfJXaAArbOkMNqUl5PYz2NdeF2QsiwKVgafPBux/4eaNnwZNqZ",
+          "x-amz-request-id": "B1NJ8KT9K22N3P3Y",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "N9X5sd9r1hT5pgr_cFaJjrNeMu4pGQ_i"
+        },
+        "sha256": "7d2be5f78f70d056c347d19b0562cbb514d81c5e45e9c76adea5c8c86102a1fa",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2026_01_05_Batch_21/barcode_platemap.csv"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 4,
+        "before_rows": 4,
+        "changed_retained_cells": [],
+        "removed_columns": [],
+        "removed_rows": [],
+        "row_order_changed": false
+      },
+      "removed_source_columns": [],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2026_01_05_Batch_21/barcode_platemap.csv",
+      "source_cell_changes": [],
+      "source_commit": "253755110d92b2a83302f1eb726377a1520e32f6",
+      "source_sha256": "7d2be5f78f70d056c347d19b0562cbb514d81c5e45e9c76adea5c8c86102a1fa",
+      "unassigned_source_rows": []
+    },
+    {
+      "action": "replace_after_maintainer_approval",
+      "batch": 21,
+      "path": "2.snakemake_pipeline/inputs/metadata/platemaps/2026_01_05_Batch_21/platemap/B21_A11_P1.txt",
+      "proposed_bytes": 26913,
+      "proposed_sha256": "04b0bb33d4357c9043d08a270dc4fd99867dc20031da7f27048e08519408b788",
+      "remote": {
+        "headers": {
+          "Accept-Ranges": "bytes",
+          "Connection": "close",
+          "Content-Length": "32767",
+          "Content-Type": "text/plain",
+          "Date": "Mon, 07 Dec 2026 14:00:30 GMT",
+          "ETag": "\"faf6b33f55bcc31a36bf7a9956404c85\"",
+          "Last-Modified": "Tue, 17 Feb 2026 18:48:20 GMT",
+          "Server": "AmazonS3",
+          "x-amz-id-2": "7RhCyRCVe1XeFrf1/Lm9irwGEd/Tx0swIIM9Ge/nV7poQ0YUMaNa3km66x9HGWedFa3qF7u1jKLT7NWBDJ4X7Zi1mZ6lFyXx",
+          "x-amz-request-id": "B1NT4PP3XJG6DPXP",
+          "x-amz-server-side-encryption": "AES256",
+          "x-amz-version-id": "pssF.MtNAJHmvdF8UgikROsu6tLfQIeS"
+        },
+        "sha256": "4b03f9fd149926455c20449c358b3dd487103c67a0845ebc5d4be6dba5acc5f3",
+        "status": "downloaded_anonymously",
+        "url": "https://cellpainting-gallery.s3.amazonaws.com/cpg0020-varchamp/broad/workspace/metadata/platemaps/2026_01_05_Batch_21/platemap/B21_A11_P1.txt"
+      },
+      "remote_diff": {
+        "added_columns": [],
+        "added_rows": [],
+        "after_rows": 281,
+        "before_rows": 283,
+        "changed_retained_cells": [],
+        "removed_columns": [
+          "orf_id_wt",
+          "nt_change_cdna",
+          "aa_change",
+          "ccsb_mutation_id"
+        ],
+        "removed_rows": [
+          {
+            "aa_change": "",
+            "ccsb_mutation_id": "",
+            "clinvar_allele_ID": "",
+            "clinvar_clinical_significance": "",
+            "dest_numb": "",
+            "dest_plate": "PIGN_GREGOR_Y2H_P02",
+            "dest_well": "F06",
+            "gene_allele": "",
+            "hgmd_ID": "",
+            "node_type": "",
+            "nt_change_cdna": "",
+            "orf_id_wt": "",
+            "plate_map_name": "B21_A11_P1",
+            "source_numb": "",
+            "source_plate": "",
+            "source_well": "",
+            "symbol": "",
+            "well_position": ""
+          },
+          {
+            "aa_change": "",
+            "ccsb_mutation_id": "",
+            "clinvar_allele_ID": "",
+            "clinvar_clinical_significance": "",
+            "dest_numb": "",
+            "dest_plate": "PIGN_GREGOR_Y2H_P03",
+            "dest_well": "F06",
+            "gene_allele": "",
+            "hgmd_ID": "",
+            "node_type": "",
+            "nt_change_cdna": "",
+            "orf_id_wt": "",
+            "plate_map_name": "B21_A11_P1",
+            "source_numb": "",
+            "source_plate": "",
+            "source_well": "",
+            "symbol": "",
+            "well_position": ""
+          }
+        ],
+        "row_order_changed": true
+      },
+      "removed_source_columns": [
+        "orf_id_wt",
+        "nt_change_cdna",
+        "aa_change",
+        "ccsb_mutation_id"
+      ],
+      "s3_key": "cpg0020-varchamp/broad/workspace/metadata/platemaps/2026_01_05_Batch_21/platemap/B21_A11_P1.txt",
+      "source_cell_changes": [],
+      "source_commit": "253755110d92b2a83302f1eb726377a1520e32f6",
+      "source_sha256": "4b03f9fd149926455c20449c358b3dd487103c67a0845ebc5d4be6dba5acc5f3",
+      "unassigned_source_rows": [
+        {
+          "aa_change": "",
+          "ccsb_mutation_id": "",
+          "clinvar_allele_ID": "",
+          "clinvar_clinical_significance": "",
+          "dest_numb": "",
+          "dest_plate": "PIGN_GREGOR_Y2H_P02",
+          "dest_well": "F06",
+          "gene_allele": "",
+          "hgmd_ID": "",
+          "node_type": "",
+          "nt_change_cdna": "",
+          "orf_id_wt": "",
+          "plate_map_name": "B21_A11_P1",
+          "source_numb": "",
+          "source_plate": "",
+          "source_well": "",
+          "symbol": "",
+          "well_position": ""
+        },
+        {
+          "aa_change": "",
+          "ccsb_mutation_id": "",
+          "clinvar_allele_ID": "",
+          "clinvar_clinical_significance": "",
+          "dest_numb": "",
+          "dest_plate": "PIGN_GREGOR_Y2H_P03",
+          "dest_well": "F06",
+          "gene_allele": "",
+          "hgmd_ID": "",
+          "node_type": "",
+          "nt_change_cdna": "",
+          "orf_id_wt": "",
+          "plate_map_name": "B21_A11_P1",
+          "source_numb": "",
+          "source_plate": "",
+          "source_well": "",
+          "symbol": "",
+          "well_position": ""
+        }
+      ]
+    }
+  ],
+  "s3_writes": false,
+  "scope": [
+    7,
+    8,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21
+  ],
+  "source_commits": {
+    "/tmp/varchamp-b20-b21-audit": "253755110d92b2a83302f1eb726377a1520e32f6",
+    "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake": "aafd05468ca8045f8845a05bbe93d3e92d610ccc"
+  },
+  "status": "review_required_not_uploaded"
+}

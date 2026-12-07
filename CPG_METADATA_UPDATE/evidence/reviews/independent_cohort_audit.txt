@@ -1,0 +1,61 @@
+**Universal membership fails; preservation of the existing imaging cohort passes at the label level.** These are different requirements: retaining every previously reported allele does not mean every cleaned metadata allele belongs in the filtered unified table.
+
+I audited the 16 cleaned B7/8/11/12/13/14/15/16 platemaps in `2.snakemake_pipeline/inputs/metadata/platemaps`; they are byte-identical to their corrected-output counterparts. Counts below use unique `node_type=allele` labels and exact `gene_variant` matching.
+
+| Cohort | Labels | Exact matches in unified | Matches allowing documented MVK alias | Still absent |
+|---|---:|---:|---:|---:|
+| Cleaned metadata | 1,345 | 973 | 973 | **372** |
+| `_one_perc.csv` | 846 | 781 | 782 | **64** |
+| `_all.csv` | 1,327 | 783 | 784 | **543** |
+| Imported imaging snapshot | 794 | 756 | 756 | **38** |
+
+The only alias applied was `MVK_Thr243IIe → MVK_Thr243Ile`, documented in the [metadata provenance notebook](/home/rshen/work/varchamp/onepercent/analyses/2025_varchamp_snakemake/0.allele_data_qc/scripts/3_metadata_provenance.ipynb). Its unified row has **DUAL-IPA only**, so resolving its name does not recover an imaging measurement.
+
+**The scope relationships are exact:**
+
+- All 846 `_one_perc` rows occur unchanged in `_all`, comparing parsed CSV fields.
+- `_all = 846 one-percent rows + 161 B13/14 CCM2 rows + 320 B18/19 rows`. This matches the exclusion logic recorded in the [classification notebook](/home/rshen/work/varchamp/onepercent/analyses/2025_varchamp_snakemake/3.downstream_analyses/scripts/3-1_classification_metrics.ipynb).
+- Against cleaned metadata, `_one_perc` matches **845/846 literally and 846/846 with the documented alias**. `_all` matches **1,006 literally and 1,007 with the alias**; its other 320 labels belong to B18/19, outside this metadata audit.
+- The 794-label imaging snapshot is an exact subset of `_one_perc`. Its shared classification fields agree, allowing only floating-point parsing tolerance.
+- Unified contains **3,888 unique SPDI rows and 3,888 unique labels**, combining selected assays and published studies. Only **756** rows carry this pipeline’s imaging phenotype measurements. The [owning methodology](/home/rshen/work/varchamp/onepercent/analyses/varchamp_onepercent/docs/unified-table-methodology.md) explicitly describes the filtering and identifies imaging replacement as future work.
+
+**Why the 65 literal `_one_perc` labels are absent from unified**
+
+| Documented stage | Count |
+|---|---:|
+| Present in the 794-row snapshot, then explicitly excluded as predicted splice variants | **38** |
+| Absent from the historical annotation table under their exact report label | **14** |
+| Passed the historical annotation/sequence selection, but lacked `AUROC_Mean_GFP` | **13** |
+| **Total literal absences** | **65** |
+
+The 38 splice exclusions are individually recorded in [assay_exclusions.csv](/home/rshen/work/varchamp/onepercent/analyses/varchamp_onepercent/data/processed/2.05-mt-int-onepercent-variants/assay_exclusions.csv).
+
+The **14 historical annotation-join failures** are:
+
+`BCL10_Leu8Leu`, `BRCA1_Met1Ile`, `BRCA1_Met1Thr`, `DCX_Met1Thr`, `EMD_Met1Val`, `F9_Cys124Tyr`, `F9_Glu27Lys`, `F9_Ile210Thr`, `FXN_Met1Ile`, `KRAS_Asp153Val`, `KRAS_Phe156Ile`, `MVK_Thr243IIe`, `SFTPB_Ala280Thr`, `TH_Arg89Arg`.
+
+The **13 lacking a GFP phenotype score after those earlier filters** are:
+
+`ABCD1_Arg518Trp`, `APOA1_Leu114Pro`, `APOA1_Leu198Ser`, `BRCA1_Thr616Ala`, `CTCF_Arg283His`, `DIABLO_Ser126Leu`, `F9_Asn306Ser`, `F9_Cys178Phe`, `F9_Cys268Trp`, `F9_Glu54Val`, `FAM161A_Leu269Arg`, `HBD_Gly26Asp`, `POMT1_Trp560Cys`.
+
+These categories follow filtering order and avoid double-counting. Some labels satisfy multiple exclusion conditions. Missing GFP phenotype scores also do **not** imply absence of all classification measurements; several have GFP-adjusted scores.
+
+Applying the documented MVK alias resolves one of the 14 join failures for unified membership: **38 + 13 + 13 = 64 remaining unmatched labels**. I did not infer any other aliases or amino-acid position shifts.
+
+The upstream [historical imaging notebook](/home/rshen/work/varchamp/onepercent/analyses/2025_laval_submitted-pinned-1615f5a/2_individual_assay_results/imaging/2_analysis/2_analyze_cp_results/0_results_summary.ipynb) explains the full **846 → 794** transition. Applying its selection predicates to the existing tables reproduces the exact 794-label set:
+
+- **18** fail the exact historical annotation join.
+- **2** fail `mislocalization_seq_final == "Y"`: `LITAF_Thr49Met`, `MVK_Asn301Thr`. B13/14 follows the notebook’s separate branch without this requirement.
+- **32** further labels lack the required GFP phenotype score.
+
+Of those 52 omitted labels, **25 nevertheless occur in unified**. The remaining 27 are the two lists above. This is why subtracting 794 from 846 does not explain all 65 unified absences.
+
+**B20/21 is separate.** `_all` has no B20/21 batch rows. The [separate report](/tmp/varchamp-b20-b21-audit/3.downstream_analyses/outputs/2.classification_results/2026_01_Batch_20-21/imaging_analyses_classification_summary.csv) contains **214 rows and 214 unique `allele_0` labels**. Three labels overlap `_all`—`CALM3_Asp132Glu`, `CALM3_Asp94Ala`, `PNKP_Glu326Lys`—but those overlaps do not establish inclusion of the B20/21 measurements. Thus `_all` is not a universal all-batch report.
+
+**What the no-loss claim establishes:** all 794 imported imaging labels, including all 756 retained unified imaging labels, remain present in cleaned metadata. All 756 retained imaging scores and calls agree with the imported snapshot. There is a role caveat: `GSS_Arg125Cys` is `cPC` in its reported B13/14 pair and `allele` in B7/8; label preservation does not establish identical per-batch roles.
+
+After the documented alias, the 1,345 cleaned allele labels partition into **782 reported/in-unified, 64 reported/absent, 191 outside `_one_perc`/in-unified, and 308 outside `_one_perc`/absent**. None of these membership results justifies deleting valid metadata alleles or rewriting historical tables.
+
+Provenance checks passed: the current 2.05/2.06 artifacts match their recorded hashes and producing commit `c9797ac…`; the imported snapshot, historical annotation table, and owning notebook match pinned commit `1615f5a…`.
+
+No files changed; no AWS access, jobs, notebook execution, commits, or pushes. I did not revalidate biological identities, rerun classifiers, or independently repeat the older profile-level coverage audit; universal membership and recomputed-result equivalence remain unproven.

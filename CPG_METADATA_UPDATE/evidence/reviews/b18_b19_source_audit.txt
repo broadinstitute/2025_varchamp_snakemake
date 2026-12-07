@@ -1,0 +1,96 @@
+**Normalize the GBA capitalization; preserve both current USP10 identities pending construct-specific evidence.** I found no affirmative evidence supporting a USP10 swap, collapse, or position change. Nothing was written; no AWS access, jobs, commits or pushes occurred.
+
+The four audited source files are:
+
+- [B18 P1](/home/rshen/work/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P1.txt)
+- [B19 P1](/home/rshen/work/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P1.txt)
+- [B18 P2](/home/rshen/work/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_18/platemap/B18A8A10R1_P2.txt:53)
+- [B19 P2](/home/rshen/work/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/inputs/metadata/platemaps/2025_06_10_Batch_19/platemap/B19A8A10R1_P2.txt:53)
+
+All four are **byte-identical to their initial Git versions**, introduced by `ce5a131` on June 30, 2025. B18 and B19 agree in every column except `plate_map_name`.
+
+**GBA: safe case-only cleanup**
+
+Both P1 files contain the same **67 uppercase labels**, totaling 134 rows. Every label parses unambiguously as a three-letter amino-acid change, including `Ter`, and agrees with its own `aa_change` apart from the `GBA_` prefix.
+
+Normalize only the substitution spelling in `gene_allele`, e.g. `GBA_ALA215ASP → GBA_Ala215Asp`. If `aa_change` remains in the cleaned export, apply the same capitalization there. Preserve positions, residues, `symbol`, roles and well/source coordinates. A `GBA → GBA1` symbol migration is a separate decision.
+
+Exact affected wells, **in each P1 file**:
+
+```text
+A02 A08 A13 A16 A19 A20 A23 A24
+B05
+C06 C08 C13 C14 C15 C20 C24
+D03 D05
+E02 E04 E11 E14 E16
+F03
+G04 G06 G13 G14 G16 G19 G20 G22
+H01 H03 H05
+I11 I12 I13 I17 I19 I20 I21 I22
+J05
+K02 K04 K10 K15 K16 K20
+L01
+M08 M12 M13 M15 M18 M19 M22
+N01
+O02 O06 O09 O15 O16 O22 O23
+P01
+```
+
+This reduces GBA’s distinct variant labels from **150 to 143**, retaining all 160 variant wells per batch. Seven existing mixed-case/uppercase pairs coincide: G11/I11, E13/G13, K19/M19, M02/O02, I04/K04, A06/C06 and P03/B05. Preserve the separate experimental wells; downstream grouping and statistics need recomputation, not merely renamed report rows.
+
+**USP10: unresolved identity, not a capitalization problem**
+
+The same assignments occur in both P2 files:
+
+| Well | Current `gene_allele` | Conflicting `aa_change` | Source → destination |
+|---|---|---|---|
+| G13 | `USP10_Thr513Arg` | `Thr509Arg` | `GDEh_PD23mut_003/E05` → `527_PD_Array_P05/D07` |
+| I13 | `USP10_Thr509Arg` | `Thr513Arg` | `PD-Iris-Var1/E01` → `527_PD_Array_P05/E07` |
+
+Both carry `nt_change_cdna=1526C>G`, `ccsb_mutation_id=CCSBVarC039034` and `orf_id_wt=3403.0`; `sequencing_confidence` is blank. Those shared legacy annotations do **not** establish that the physical constructs are identical or that either finalized label is wrong.
+
+Evidence checked:
+
+- The original and current [QC export notebook](/home/rshen/work/varchamp/onepercent/analyses/2025_varchamp_snakemake/0.allele_data_qc/scripts/1_allele_seq_confirmation.ipynb:24) cover only B7/8/11/12/13/14/15/16. Neither `0.allele_data_qc/inputs/platemaps/` nor `outputs/corrected_platemaps/` contains B18/B19.
+- No USP10 entry occurs in any of these files under [inputs/allele_seq_confirm/](/home/rshen/work/varchamp/onepercent/analyses/2025_varchamp_snakemake/0.allele_data_qc/inputs/allele_seq_confirm):
+  - `2025_06_02_A1_metadata_VarChampSeqConfirmationResult_merge_update.csv`
+  - `imaging_analyses_mislocalization_summary_clinvar_TT_update_final_20251120.csv`
+  - `incorrect_ref_allele_email_thread_AugSepOct.csv`
+  - `VarChAMP_Allele_Collection_1Perc_ClinVar_dbNSFP_pLDDT_RSA_G2P_OMIM_MOI.parquet`
+- The sibling [unified_slim.parquet](/home/rshen/work/varchamp/onepercent/analyses/varchamp_onepercent/data/processed/2.06-mt-int-unified-table/unified_slim.parquet) and [public allele metadata](/home/rshen/work/varchamp/onepercent/analyses/varchamp_onepercent/data/external/allele_metadata/varchamp_allele_metadata_public.parquet) also contain no USP10.
+- Existing imaging reports retain **both** names. That documents propagation, not independent sequence confirmation.
+
+Recommendation: retain G13=`USP10_Thr513Arg`, I13=`USP10_Thr509Arg`, both `node_type=allele`; retain E13=`USP10`, `disease_wt`. Resolving the discrepancy requires sequence/alignment evidence tied to those two source wells and an explicit reference transcript/protein. Preserve the contradictory annotations in provenance; retiring deprecated construct fields from final exports is preferable to inventing agreement.
+
+**Other B18/B19 conflicts**
+
+Across all **958 source rows**, I found no symbol/prefix disagreement, WT-versus-variant role contradiction, conflicting roles for the same identity, or B18/B19 biological-label disagreement. Checked derived metadata and final filtered profiles agree with the source identities and roles.
+
+Other legacy evidence conflicts occur identically in both batches:
+
+| Location | Conflict requiring provenance review, not automatic relabeling |
+|---|---|
+| P1 B23/D23 | `PDE4C_Arg113Gln` / `Arg312Gln` share `CCSBVarC039043` and `338G>A` |
+| P1 H23/J23 | `PDE4C_Thr330Met` / `Thr561Met` share `CCSBVarC039045` and `989C>T` |
+| P1 F24/H24 | `RABGEF1_Glu191Lys` / `Glu231Lys` share `CCSBVarC039033` and `571G>A` |
+| P1 L04 | `POMT1_Trp582Cys`; catalog ID lookup returns `Trp560Cys` |
+| P1 L10, F14, N16, B20 | PSEN1 labels `Arg269His`, `Gly266Ser`, `Leu381Val`, `Ser170Phe`; catalog ID lookup returns positions 265, 262, 377, 166 |
+| P2 K09, O09, A11, G11 | TGIF1 labels `Arg219Cys`, `Pro192Arg`, `Ser291Phe`, `Pro292Leu`; catalog ID lookup returns positions 90, 63, 162, 163 |
+
+Even POMT1’s positive catalog confirmation concerns another source construct; it does not establish the B18/B19 well’s identity. No current B18/B19 finalized label matches the notebook’s sequencing-failure exclusion sets.
+
+The [older semantic audit](/home/rshen/work/varchamp/onepercent/analyses/2025_varchamp_snakemake/0.allele_data_qc/outputs/metadata_provenance/semantic_20261205_review/semantic_validation.json) reports 67 capitalization errors, two USP10 annotation disagreements and five missing-AA warnings per batch. The five warnings concern correctly labeled `ALK_Arg1275Gln` positive controls: P1 I09/I10/J09/J10 and P2 I09. They do not justify role changes.
+
+**Cleanup propagation**
+
+Confirmed affected metadata copies are:
+
+- `3.downstream_analyses/inputs/1.plate_well_qc_metrics/allele_meta_df.parquet`
+- `3.downstream_analyses/inputs/1.plate_well_qc_metrics/2025_06_Batch_18-19/plate-well-level_img_qc_sum.parquet`
+- `3.downstream_analyses/outputs/0.img_metadata_qc/img_well_qc_sum_df.parquet`
+
+These retain `gene_allele` and `aa_change`. Both final profile files under `2.snakemake_pipeline/outputs/batch_profiles/2025_06_10_Batch_{18,19}/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet` retain the corresponding `Metadata_` columns. Reports under `3.downstream_analyses/outputs/2.classification_results/` and `1.cell_count_abundance_change/` propagate the names into `allele_0` or `gene_variant`.
+
+Cleanup should originate in an explicit B18/B19 export path and regenerate dependent results. The existing eight-batch exporter does not reach these files, and matching older reports is not a correctness criterion.
+
+Not checked: physical construct sequences or remote evidence. Remaining risks are unresolved USP10 identity and changed GBA grouping after normalization.
