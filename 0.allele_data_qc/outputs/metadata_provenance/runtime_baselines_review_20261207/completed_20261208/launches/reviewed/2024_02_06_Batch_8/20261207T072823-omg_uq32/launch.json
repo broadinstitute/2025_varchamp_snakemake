@@ -1,0 +1,451 @@
+{
+  "batch": "2024_02_06_Batch_8",
+  "command": [
+    "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/.pixi/envs/default/bin/python",
+    "classification/classify_baselines.py",
+    "--input_path",
+    "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+    "--input_path_orig",
+    "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+    "--output_dir",
+    "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines",
+    "--plate_layout",
+    "single_rep",
+    "--cc_threshold",
+    "20"
+  ],
+  "cwd": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline",
+  "execution_inputs_match_commit": true,
+  "files": [
+    {
+      "bytes": 8698944960,
+      "kind": "data",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier.parquet",
+      "sha256": "bc1800767282263a7d04281b7e84211d5ba7240e0fccf3996b160cfb6b9d7742"
+    },
+    {
+      "bytes": 1956372971,
+      "kind": "data",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/batch_profiles/2024_02_06_Batch_8/profiles_tcdropped_filtered_var_mad_outlier_featselect_filtcells.parquet",
+      "sha256": "7c99c38923dbc3cfe8bbe9cc7d36797b8c0c67204b1a73eb025c3a2079b53dc1"
+    },
+    {
+      "bytes": 2906,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/RUN_CONTROL_GFP_CLASSIFICATION.sh",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/RUN_CONTROL_GFP_CLASSIFICATION.sh",
+      "sha256": "9e2f5838d96ae08f0135d1cf8b4d012fe4a6060c71ada3b2bdc0a4df3276cc6f",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/RUN_CONTROL_GFP_CLASSIFICATION.sh"
+    },
+    {
+      "bytes": 164,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/__init__.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/__init__.py",
+      "sha256": "7cc8b7077f8ff05ead1a516062aaf40a45f6c3e61b4c9665bdd30e000b538851",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/__init__.py"
+    },
+    {
+      "bytes": 8893,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/analysis.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/analysis.py",
+      "sha256": "566f133260d38ad6130e03d57b2bae00e1e0e2f9b7d40fec21d3e8cdf549718f",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/analysis.py"
+    },
+    {
+      "bytes": 20896,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify.py",
+      "sha256": "8d54b9433852a605fce91ad4e8e5cca4db576ae1365717ca8a78e0679fb374ec",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/classify.py"
+    },
+    {
+      "bytes": 61802,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_backup.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_backup.py",
+      "sha256": "f45f98e182094b8d05c29eab495f1aec9c86e0c7b772589e35d1c15714978f0c",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/classify_backup.py"
+    },
+    {
+      "bytes": 8999,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_baselines.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_baselines.py",
+      "sha256": "625be6c67800a7f3c51bc7a9c8089a90c64f4b2d2179dbe611977df6bb88c933",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/classify_baselines.py"
+    },
+    {
+      "bytes": 64017,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_gfp_filter_func.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_gfp_filter_func.py",
+      "sha256": "8f349e32115c62f20095c4e261d814b5acc4ed2495e0f09a83f4c6d22d17fd65",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/classify_gfp_filter_func.py"
+    },
+    {
+      "bytes": 26760,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_gfp_filtered_cmd.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_gfp_filtered_cmd.py",
+      "sha256": "53ce268d3a7265b4ed0fcbff33102c73f097ac53b4630c25f39d33423028bd8a",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/classify_gfp_filtered_cmd.py"
+    },
+    {
+      "bytes": 11359,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_gfp_filtered_control_cmd.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_gfp_filtered_control_cmd.py",
+      "sha256": "b2c442ad13560486dbcaf4dfa3a6f7d1b5e63a48b0eae9f07c9966035bc1d28d",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/classify_gfp_filtered_control_cmd.py"
+    },
+    {
+      "bytes": 11485,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_helper_func.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_helper_func.py",
+      "sha256": "2ad9a7e936f1ad3ee0f48154a9699600b01682e00d966199e171e646b76e378b",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/classify_helper_func.py"
+    },
+    {
+      "bytes": 15440,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_multi_rep_per_plate.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_multi_rep_per_plate.py",
+      "sha256": "c55016085542c5d40c5a334bf97831c5705f6ec8f46c42c5cbdf8813dde22a07",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/classify_multi_rep_per_plate.py"
+    },
+    {
+      "bytes": 14879,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_single_rep_per_plate.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/classify_single_rep_per_plate.py",
+      "sha256": "04ce9c5b6ff20d1dbc0bfb155e5923eced6da8b6701a72552bfc84171e95fc09",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/classify_single_rep_per_plate.py"
+    },
+    {
+      "bytes": 3286,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/rerun_classification.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/classification/rerun_classification.py",
+      "sha256": "a1b32449ebd68e8d1756c4dab5a1085736c6b4160f8ea450c0317fc0db50f547",
+      "snapshot": "snapshots/2.snakemake_pipeline/classification/rerun_classification.py"
+    },
+    {
+      "bytes": 1042,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/configs/2024_02_06_Batch_8.json",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/configs/2024_02_06_Batch_8.json",
+      "sha256": "8ab0a29b38a2d45c055c95d489a38852f82bcf2a9de9145177420028fb47531c",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/configs/2024_02_06_Batch_8.json"
+    },
+    {
+      "bytes": 563,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/barcode_platemap.csv",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/barcode_platemap.csv",
+      "sha256": "1e46f53eea518fba2a389e57461f1294f03c64d5f402795f6fc9a82eff50bfb7",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/barcode_platemap.csv"
+    },
+    {
+      "bytes": 35067,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt",
+      "sha256": "79b62d52a7216bb953a8690b96652d365744ca21d22d2aac8db96957ea82df50",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P1.txt"
+    },
+    {
+      "bytes": 35488,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt",
+      "sha256": "ddec4cad42d0235b841ca86539de601238835b4b53b814f49b4fa50b0e5cca1f",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P2.txt"
+    },
+    {
+      "bytes": 35307,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt",
+      "sha256": "a957a805fd542827b6e2d0637d1a275c3069b2ab11d0f00c000fa3da65802a36",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P3.txt"
+    },
+    {
+      "bytes": 29993,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt",
+      "sha256": "377eaa4e1f3f138c4b78d82a93ced21783db3ed44f1cbc25c0f739c4c0eaa9fc",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/metadata/platemaps/2024_02_06_Batch_8/platemap/B8A1R2_P4.txt"
+    },
+    {
+      "bytes": 924,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch11",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch11",
+      "sha256": "eac069bf26ce8aac77043fb44ff715b4146ddfa28650821acb05af969a19bcf5",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch11"
+    },
+    {
+      "bytes": 924,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch12",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch12",
+      "sha256": "04bc6a27190048272f0ed19b7f56118ee82cf606d86148bbefc1162a1453ef5c",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch12"
+    },
+    {
+      "bytes": 923,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch13",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch13",
+      "sha256": "b02a98b459512df65fa9aa700812e97593cf13d2869fd82d30c661efa1efc35b",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch13"
+    },
+    {
+      "bytes": 924,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch14",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch14",
+      "sha256": "43188e7f14620ad487b7a2e3f24189360c2614069a6c54f8b090932458e27434",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch14"
+    },
+    {
+      "bytes": 924,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch15",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch15",
+      "sha256": "9aab518d7f6ffb5c88d8aba812a03b7e00dabab02963dcc68848153622c94aa8",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch15"
+    },
+    {
+      "bytes": 924,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch16",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch16",
+      "sha256": "c67d996f297902ac7fa1df34953e2c42d4ff4e6d79b9e03865b2ec66f219411e",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch16"
+    },
+    {
+      "bytes": 728,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch17",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch17",
+      "sha256": "54a312478efb96204146b0c97e3144b841e87fb98aa2a3fdb23293c7f4d4554b",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch17"
+    },
+    {
+      "bytes": 731,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch17_mc",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch17_mc",
+      "sha256": "34c14f51ea2b97fbb31387bb64e54d5efa3162d665b219f33ca164f5236531a1",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch17_mc"
+    },
+    {
+      "bytes": 924,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch18",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch18",
+      "sha256": "c12a1129fdec51b83fbefd455003c973bced3aec76ee4f511637799e40e14859",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch18"
+    },
+    {
+      "bytes": 924,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch19",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch19",
+      "sha256": "47a0ffb28ba16fa2c90db08474e8e2e0e29e19788ded4dc83b87790e7399d053",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch19"
+    },
+    {
+      "bytes": 923,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch7",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch7",
+      "sha256": "c1789132987625328cc42afee61a35aee5ee587e39e7aac739ebaf7e088bc9b0",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch7"
+    },
+    {
+      "bytes": 923,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch8",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch8",
+      "sha256": "b09a76ed1ee8cb94d8c7ac92195e418e596008faa0915c613f38b6f937010473",
+      "snapshot": "snapshots/2.snakemake_pipeline/inputs/snakemake_files/Snakefile_batch8"
+    },
+    {
+      "bytes": 9184,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/launch_provenance.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/launch_provenance.py",
+      "sha256": "d209dc8563e97d1de8c58bcf9af768a98f0574792dfcd7c7bbea242fff8fa6db",
+      "snapshot": "snapshots/2.snakemake_pipeline/launch_provenance.py"
+    },
+    {
+      "bytes": 365,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/metadata_columns.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/metadata_columns.py",
+      "sha256": "f507226ecbccdaf035d6719ae081d494a98f92e999b1982bb6607715c30d8108",
+      "snapshot": "snapshots/2.snakemake_pipeline/metadata_columns.py"
+    },
+    {
+      "bytes": 966,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/__init__.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/__init__.py",
+      "sha256": "3aedba4173c57732e38a5408e4e8b6121477b8ab39b18b9dcfa4cdfe3f8babea",
+      "snapshot": "snapshots/2.snakemake_pipeline/preprocess/__init__.py"
+    },
+    {
+      "bytes": 4308,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/annotate.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/annotate.py",
+      "sha256": "ccb254a38192285a06f1634f0c095be75408d4c2681339f70e3f1610c0048a93",
+      "snapshot": "snapshots/2.snakemake_pipeline/preprocess/annotate.py"
+    },
+    {
+      "bytes": 2952,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/clean.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/clean.py",
+      "sha256": "be44267624d3afa1211f68b03b317dfa0aef95349c6f3344d57929e8872f7812",
+      "snapshot": "snapshots/2.snakemake_pipeline/preprocess/clean.py"
+    },
+    {
+      "bytes": 1527,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/feature_select.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/feature_select.py",
+      "sha256": "a4975d6f39093f0e517d7f0956e766953679561179d661ff798cabd67cdf3888",
+      "snapshot": "snapshots/2.snakemake_pipeline/preprocess/feature_select.py"
+    },
+    {
+      "bytes": 3380,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/filter.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/filter.py",
+      "sha256": "702c2fba38832cc543f8d7a36acd2f19aab06eea5ab8ebeb5102c7b9effe96e4",
+      "snapshot": "snapshots/2.snakemake_pipeline/preprocess/filter.py"
+    },
+    {
+      "bytes": 8954,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/normalize.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/normalize.py",
+      "sha256": "9235ffd71809adc1ea1adf9d9e1cee8aef1277e7e5a95810bf7805b9c2747a89",
+      "snapshot": "snapshots/2.snakemake_pipeline/preprocess/normalize.py"
+    },
+    {
+      "bytes": 3780,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/to_parquet.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/preprocess/to_parquet.py",
+      "sha256": "3b96fa4e9a16ff82c58e07b6d5438d1e72a73683073155d454f7584f4c960809",
+      "snapshot": "snapshots/2.snakemake_pipeline/preprocess/to_parquet.py"
+    },
+    {
+      "bytes": 0,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/profiling/__init__.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/profiling/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "snapshot": "snapshots/2.snakemake_pipeline/profiling/__init__.py"
+    },
+    {
+      "bytes": 8651,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/profiling/metrics.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/profiling/metrics.py",
+      "sha256": "069cca0c049af451311ad69e3c38b45f178f4cec249626087b35664e089ec866",
+      "snapshot": "snapshots/2.snakemake_pipeline/profiling/metrics.py"
+    },
+    {
+      "bytes": 1230,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/profiling/profiling.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/profiling/profiling.py",
+      "sha256": "f2d88673d2dcc02e1cb4ef64f6c5e7bbdce555ccc8169e9f8aa802ddb24a181d",
+      "snapshot": "snapshots/2.snakemake_pipeline/profiling/profiling.py"
+    },
+    {
+      "bytes": 1195,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/profiling/quality.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/profiling/quality.py",
+      "sha256": "0f2d2b89602e78f96388837157c130b99a8dcdc56e6ba047358b2648d59e9278",
+      "snapshot": "snapshots/2.snakemake_pipeline/profiling/quality.py"
+    },
+    {
+      "bytes": 3296,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/rules/analysis.smk",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/rules/analysis.smk",
+      "sha256": "90c4d6b8bd614a8ea719acf5993a1102380ebcad5f6a31dc0a4fc2b8d3889379",
+      "snapshot": "snapshots/2.snakemake_pipeline/rules/analysis.smk"
+    },
+    {
+      "bytes": 2177,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/rules/common.smk",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/rules/common.smk",
+      "sha256": "251bf6c0549b489f5276697bb559ee1eff1a15d2deac98aae48796529ed7efd7",
+      "snapshot": "snapshots/2.snakemake_pipeline/rules/common.smk"
+    },
+    {
+      "bytes": 3881,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/rules/preprocess.smk",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/rules/preprocess.smk",
+      "sha256": "848bee14ea50b9d7dc702c98264edc00c18561fb098a9d4df0a4f4a3289d8e49",
+      "snapshot": "snapshots/2.snakemake_pipeline/rules/preprocess.smk"
+    },
+    {
+      "bytes": 7364,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/run_snakemake_pipeline.sh",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/run_snakemake_pipeline.sh",
+      "sha256": "243ee86cbc10f2f3ddda2da37b542c3fd1865a09ba1516d5caacb359b51ee638",
+      "snapshot": "snapshots/2.snakemake_pipeline/run_snakemake_pipeline.sh"
+    },
+    {
+      "bytes": 4691,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/utils.py",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/2.snakemake_pipeline/utils.py",
+      "sha256": "2c57bccc3f061a5c5dd7ce766cff4c1ba3c456072ca72d6204dc39fca474f108",
+      "snapshot": "snapshots/2.snakemake_pipeline/utils.py"
+    },
+    {
+      "bytes": 275483,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/pixi.lock",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/pixi.lock",
+      "sha256": "a754886233c9995a9e83cc88af468fcf093dd8036915225191e02fbe3960846c",
+      "snapshot": "snapshots/pixi.lock"
+    },
+    {
+      "bytes": 1262,
+      "kind": "metadata_or_code",
+      "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/pyproject.toml",
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final/pyproject.toml",
+      "sha256": "70a502e714cd5698ed4ba9cbf12ced7f3b78b6bf04bf90d96d35dea0f4a88193",
+      "snapshot": "snapshots/pyproject.toml"
+    }
+  ],
+  "git_commit": "040fd2290d2f3f8a6a01350f349993dea51f747a",
+  "launch_ready_utc": "2026-12-07T07:28:32.131778+00:00",
+  "legacy_output_lineage_verified": false,
+  "preexisting_outputs": [],
+  "python": "3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]",
+  "recording_started_utc": "2026-12-07T07:28:23.488907+00:00",
+  "schema_version": 2,
+  "scope": "Pre-launch input-byte record and post-execution equality check; not a hermetic execution or proof of legacy output lineage."
+}

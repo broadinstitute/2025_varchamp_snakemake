@@ -1,0 +1,88 @@
+{
+  "batch": "2025_01_27_Batch_13",
+  "plate_layout": "single_rep",
+  "cc_threshold": 20,
+  "metric_rows": {
+    "standard": 18505,
+    "_gfp_adj": 3384,
+    "_control_gfp_adj": 256
+  },
+  "input_policy": "Reuse hash-pinned profiles; no new preprocessing lineage is claimed",
+  "artifacts": {
+    "classifier_info.csv": {
+      "sha256": "e78e9ab96876914adda37e473a2de7aa649a07f3f9862f406af4032bfb55429f",
+      "bytes": 2054875,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/classifier_info.csv"
+    },
+    "classifier_info_control_gfp_adj.csv": {
+      "sha256": "5a170c69e82d4b34a42ea97b43b61ef0658abbc9eb04c449ef524ff002280560",
+      "bytes": 26326,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/classifier_info_control_gfp_adj.csv"
+    },
+    "classifier_info_gfp_adj.csv": {
+      "sha256": "158878283656e68d1ffd45aea35fcc716184af3647c7eef2f9453bc992549ca0",
+      "bytes": 367995,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/classifier_info_gfp_adj.csv"
+    },
+    "classify.log": {
+      "sha256": "57686cd8c21c6ebf3c0537167981cce2f659ae1061f38eb14b7170956a46e248",
+      "bytes": 2287687,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/classify.log"
+    },
+    "feat_importance.csv": {
+      "sha256": "2f9661c00ec59510a15f46c2c8af3619d39a1927ab4838f36719b785c261f658",
+      "bytes": 154813642,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/feat_importance.csv"
+    },
+    "feat_importance_control_gfp_adj.csv": {
+      "sha256": "31f0d47a4d3ce1316802ea76bea4f205592930cd93ce3c7f76e51d4709d518c9",
+      "bytes": 570105,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/feat_importance_control_gfp_adj.csv"
+    },
+    "feat_importance_gfp_adj.csv": {
+      "sha256": "c4f361ca48a5e6879d1a0f98e5cc020626e0e226b87dd4f277c839a7dce95507",
+      "bytes": 7314896,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/feat_importance_gfp_adj.csv"
+    },
+    "filtered_cells_control_gfp_adj.parquet": {
+      "sha256": "d2bb4d275a05b2e183621add84567348ca6cb16c8a1439ea8b1a8d343b55cc5b",
+      "bytes": 44506547,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/filtered_cells_control_gfp_adj.parquet"
+    },
+    "filtered_cells_gfp_adj.parquet": {
+      "sha256": "405c0d2d654c5b9a102ce41c68836285789fb6fe8373f98fe0ecbe7b4fa06e50",
+      "bytes": 567637113,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/filtered_cells_gfp_adj.parquet"
+    },
+    "metrics.csv": {
+      "sha256": "8b5fca9817c6c1cd560e1ba5a31b1b808d9aaaf63b7a7ec9344b29a7aabc5eb9",
+      "bytes": 6623291,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/metrics.csv"
+    },
+    "metrics_control_gfp_adj.csv": {
+      "sha256": "e113aae2477f9a3eda39e82ed0192f820606419b71551f6197f975e048342e3f",
+      "bytes": 88348,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/metrics_control_gfp_adj.csv"
+    },
+    "metrics_gfp_adj.csv": {
+      "sha256": "9c9fcff8838ca53e2f681e5c4816f6af4b553bc634af001c8fe1fc855f8a9add",
+      "bytes": 1183133,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/metrics_gfp_adj.csv"
+    },
+    "predictions.parquet": {
+      "sha256": "f3be193dd64201ecd92ba9076d52cda0b4c8eafc6b2a80152092f35dc979b28b",
+      "bytes": 139637326,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/predictions.parquet"
+    },
+    "predictions_control_gfp_adj.parquet": {
+      "sha256": "c2a62211c7808a1dec8281f9261e9f157f6c298f0f08257514fa9fc0c02771c5",
+      "bytes": 785037,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/predictions_control_gfp_adj.parquet"
+    },
+    "predictions_gfp_adj.parquet": {
+      "sha256": "5433094aeabbccec769338f7ef0666a1352436983fb597ef0a5f07059027415c",
+      "bytes": 9512754,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/classification/2025_01_27_Batch_13/predictions_gfp_adj.parquet"
+    }
+  }
+}

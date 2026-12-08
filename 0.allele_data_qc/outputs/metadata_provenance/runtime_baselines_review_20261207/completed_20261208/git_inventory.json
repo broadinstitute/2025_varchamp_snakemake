@@ -1,0 +1,210 @@
+{
+  "checked_utc": "2026-12-08T19:12:21.743364+00:00",
+  "note": "Inventory before this results commit. Local main diverges, but all its commits are already published on provenance/metadata-refresh. Worktree and branch counts are not counts of unpublished work.",
+  "repositories": [
+    {
+      "branches": [
+        {
+          "branch": "docs/cpg-metadata-handoff-provenance-20261207",
+          "head": "3fe76aa6e450a37faeebc32b17d82539745b4065",
+          "remote_refs_containing_head": [
+            "origin",
+            "origin/main",
+            "origin/metadata/sync-finalized-cpg-platemaps"
+          ],
+          "unpublished_commits": 0
+        },
+        {
+          "branch": "fix/committed-runtime-baselines",
+          "head": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+          "remote_refs_containing_head": [
+            "origin/fix/committed-runtime-baselines"
+          ],
+          "unpublished_commits": 0
+        },
+        {
+          "branch": "main",
+          "head": "c36a375e1907504a041b74e95f434e5b59e9bf2b",
+          "remote_refs_containing_head": [
+            "origin/fix/committed-runtime-baselines",
+            "origin/provenance/metadata-refresh"
+          ],
+          "unpublished_commits": 0
+        },
+        {
+          "branch": "metadata/cpg-maintainer-handoff-20261207",
+          "head": "83fb814a4dd5b340354cd4b5c8fa6e82215c7c8e",
+          "remote_refs_containing_head": [
+            "origin/metadata/cpg-maintainer-handoff-20261207"
+          ],
+          "unpublished_commits": 0
+        },
+        {
+          "branch": "metadata/sync-finalized-cpg-platemaps",
+          "head": "27c64be836b122b144e1da4c8f96ae902f0eaec2",
+          "remote_refs_containing_head": [
+            "origin/metadata/sync-finalized-cpg-platemaps"
+          ],
+          "unpublished_commits": 0
+        }
+      ],
+      "remote_heads": "253755110d92b2a83302f1eb726377a1520e32f6\trefs/heads/feature/batch-20-21\ndd6546cec40d2cb571e0c6bccccd98b07ae423aa\trefs/heads/feature/misloc-score-normalization\naafd05468ca8045f8845a05bbe93d3e92d610ccc\trefs/heads/fix/committed-runtime-baselines\n3fe76aa6e450a37faeebc32b17d82539745b4065\trefs/heads/main\n83fb814a4dd5b340354cd4b5c8fa6e82215c7c8e\trefs/heads/metadata/cpg-maintainer-handoff-20261207\n27c64be836b122b144e1da4c8f96ae902f0eaec2\trefs/heads/metadata/sync-finalized-cpg-platemaps\nc36a375e1907504a041b74e95f434e5b59e9bf2b\trefs/heads/provenance/metadata-refresh",
+      "root": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake",
+      "worktrees": [
+        {
+          "detached": false,
+          "head": "aafd05468ca8045f8845a05bbe93d3e92d610ccc",
+          "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "253755110d92b2a83302f1eb726377a1520e32f6",
+          "path": "/tmp/varchamp-b20-b21-audit",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "1c3d8892afdf43e9fe3628180d34d32fa0986f75",
+          "path": "/tmp/varchamp-baseline-final-review",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "ae70f94d7f00d87debaf3f5ae0944bb085c4b56e",
+          "path": "/tmp/varchamp-baseline-review",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "9634f135ea5c81a4924d519a3f086b4db71772b8",
+          "path": "/tmp/varchamp-classification-wrapper-review",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "80ead260470821f33ef5278aa9e53ef62a6592f4",
+          "path": "/tmp/varchamp-eligibility-review",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": false,
+          "head": "27c64be836b122b144e1da4c8f96ae902f0eaec2",
+          "path": "/tmp/varchamp-finalized-metadata-pr",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "040fd2290d2f3f8a6a01350f349993dea51f747a",
+          "path": "/tmp/varchamp-layout-final-review",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": false,
+          "head": "3fe76aa6e450a37faeebc32b17d82539745b4065",
+          "path": "/tmp/varchamp-main-handoff-record",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "393be1570f2ebec34e63df9ac99b5c303f7effa9",
+          "path": "/tmp/varchamp-runtime-review-393be15",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": false,
+          "head": "83fb814a4dd5b340354cd4b5c8fa6e82215c7c8e",
+          "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_metadata_handoff",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "9634f135ea5c81a4924d519a3f086b4db71772b8",
+          "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "040fd2290d2f3f8a6a01350f349993dea51f747a",
+          "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_final",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "80ead260470821f33ef5278aa9e53ef62a6592f4",
+          "path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/source_with_fold_eligibility",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        }
+      ]
+    },
+    {
+      "branches": [
+        {
+          "branch": "fix/upstream-finalized-metadata",
+          "head": "7391b64de7204d1a174f1f92e5921551e7fa54c2",
+          "remote_refs_containing_head": [
+            "origin/fix/upstream-finalized-metadata"
+          ],
+          "unpublished_commits": 0
+        },
+        {
+          "branch": "lacoste-TBL1XR1-img-viewer",
+          "head": "bec970fdb20dbdbdd37b5a1eefda2c328a1a7ce8",
+          "remote_refs_containing_head": [
+            "origin/lacoste-TBL1XR1-img-viewer"
+          ],
+          "unpublished_commits": 0
+        },
+        {
+          "branch": "main",
+          "head": "7cd02669007bf377637578c5d9028cdf966d29f7",
+          "remote_refs_containing_head": [
+            "origin",
+            "origin/fix/upstream-finalized-metadata",
+            "origin/main"
+          ],
+          "unpublished_commits": 0
+        }
+      ],
+      "remote_heads": "7391b64de7204d1a174f1f92e5921551e7fa54c2\trefs/heads/fix/upstream-finalized-metadata\nbec970fdb20dbdbdd37b5a1eefda2c328a1a7ce8\trefs/heads/lacoste-TBL1XR1-img-viewer\n7cd02669007bf377637578c5d9028cdf966d29f7\trefs/heads/main",
+      "root": "/work/users/rshen/varchamp/onepercent/analyses/varchamp_imaging",
+      "worktrees": [
+        {
+          "detached": false,
+          "head": "7391b64de7204d1a174f1f92e5921551e7fa54c2",
+          "path": "/work/users/rshen/varchamp/onepercent/analyses/varchamp_imaging",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "d98babffcfe79783fdc185c585183f6b85ca3fde",
+          "path": "/tmp/varchamp-downstream-final-review",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        },
+        {
+          "detached": true,
+          "head": "449b1eaa8543a70d6da2d3acae5b11543232eb60",
+          "path": "/tmp/varchamp-downstream-review",
+          "tracked_status": "",
+          "unpublished_commits": 0
+        }
+      ]
+    }
+  ]
+}

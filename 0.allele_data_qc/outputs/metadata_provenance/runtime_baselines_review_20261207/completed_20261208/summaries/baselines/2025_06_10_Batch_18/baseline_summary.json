@@ -1,0 +1,83 @@
+{
+  "batch": "2025_06_10_Batch_18",
+  "plate_layout": "single_rep",
+  "cc_threshold": 20,
+  "input_cells": 1353285,
+  "eligible_cells": 1352912,
+  "rescued_columns": [
+    "Cells_Intensity_MeanIntensity_GFP",
+    "Cells_Intensity_MeanIntensity_AGP",
+    "Cells_Intensity_MeanIntensity_Mito"
+  ],
+  "features": {
+    "CellCount": [
+      "Cells_Count_PerSite"
+    ],
+    "Intensity_GFP": [
+      "Cells_Intensity_MeanIntensity_GFP"
+    ],
+    "Intensity_DNA": [
+      "Cells_Intensity_MeanIntensity_DNA"
+    ],
+    "Intensity_AGP": [
+      "Cells_Intensity_MeanIntensity_AGP"
+    ],
+    "Intensity_Mito": [
+      "Cells_Intensity_MeanIntensity_Mito"
+    ],
+    "Intensity_Morph": [
+      "Cells_Intensity_MeanIntensity_DNA",
+      "Cells_Intensity_MeanIntensity_AGP",
+      "Cells_Intensity_MeanIntensity_Mito"
+    ],
+    "Intensity_ALL": [
+      "Cells_Intensity_MeanIntensity_GFP",
+      "Cells_Intensity_MeanIntensity_DNA",
+      "Cells_Intensity_MeanIntensity_AGP",
+      "Cells_Intensity_MeanIntensity_Mito"
+    ]
+  },
+  "metric_rows": 12229,
+  "unsupported_fold_rows": 21,
+  "eligibility": "Both train and test classes required; existing training imbalance bounds 0.01 to 100 retained; see fold_eligibility.csv",
+  "count_definition": "Post-QC cells per imaging site, broadcast per cell; zero-cell sites absent",
+  "folds": "Existing held-out plates (single_rep) or held-out wells (multi_rep)",
+  "summary": "Unweighted mean of classifier AUROCs within batch/allele pair/control status; no hit calls",
+  "artifacts": {
+    "auroc_baselines.csv": {
+      "sha256": "adf6271b37c967d0a1544d05b5ced7af34b9c8935180a75c53877f7cab033496",
+      "bytes": 63130,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_06_10_Batch_18/auroc_baselines.csv"
+    },
+    "classifier_info_baselines.csv": {
+      "sha256": "44d67baed47e4375dcfc7d1c7ab3df88eaaf94710cb93bf077ea1f3fd854efa7",
+      "bytes": 1561154,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_06_10_Batch_18/classifier_info_baselines.csv"
+    },
+    "classify_baselines.log": {
+      "sha256": "fb6e7d1ba391c893ec6934dbaf6c85a2714b443a8672a6975cca9e53ec2bbc86",
+      "bytes": 3205289,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_06_10_Batch_18/classify_baselines.log"
+    },
+    "feat_importance_baselines.csv": {
+      "sha256": "f8ea4a009f5bf8f116ccdcd38e55a86618e7cd7f0b5167e37de48f337eb0866a",
+      "bytes": 753200,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_06_10_Batch_18/feat_importance_baselines.csv"
+    },
+    "fold_eligibility.csv": {
+      "sha256": "13a2c851bacdda950a7a61e9c51abfd4daa5534811c4f120bd5ee938d6a33e29",
+      "bytes": 1485399,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_06_10_Batch_18/fold_eligibility.csv"
+    },
+    "metrics_baselines.csv": {
+      "sha256": "92282bd5cb407e7293cb4f2dede000831c42be4ae48b6d3b13d0cab08de1e757",
+      "bytes": 4696593,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_06_10_Batch_18/metrics_baselines.csv"
+    },
+    "predictions_baselines.parquet": {
+      "sha256": "47beb7e06eaf2e408e0fc55748a9ec3d5276698e2d4e22d624b99a9f0669a7f7",
+      "bytes": 178364393,
+      "resolved_path": "/work/users/rshen/varchamp/onepercent/analyses/2025_varchamp_snakemake/2.snakemake_pipeline/outputs/reviewed_classification_20261207/run/baselines/2025_06_10_Batch_18/predictions_baselines.parquet"
+    }
+  }
+}
