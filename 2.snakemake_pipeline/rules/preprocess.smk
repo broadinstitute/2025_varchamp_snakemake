@@ -111,8 +111,9 @@ rule feat_select:
 
 
 rule filter_cells:
-    input: 
-        f"{outputs}/batch_profiles/{{batch}}/{{pipeline}}.parquet"
+    input:
+        featselect=f"{outputs}/batch_profiles/{{batch}}/{{pipeline}}.parquet",
+        profiles=f"{outputs}/batch_profiles/{{batch}}/profiles.parquet"
     output:
         f"{outputs}/batch_profiles/{{batch}}/{{pipeline}}_filtcells.parquet"
     params:
@@ -121,4 +122,12 @@ rule filter_cells:
         PC = config['PC'],
         cPC = config['cPC']
     run:
-        preprocess.filter_cells(*input, *output, TC=params.TC, NC=params.NC, PC=params.PC, cPC=params.cPC)
+        preprocess.filter_cells(
+            input.featselect,
+            *output,
+            TC=params.TC,
+            NC=params.NC,
+            PC=params.PC,
+            cPC=params.cPC,
+            profiles_path=input.profiles,
+        )

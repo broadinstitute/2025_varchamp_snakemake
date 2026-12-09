@@ -168,15 +168,17 @@ def select_variant_features_polars(parquet_path, norm_stats_path, variant_feats_
     ).collect()
 
     groups = norm_stats.group_by("Metadata_Plate").agg(pl.col("feature"))
-    variant_features = set.intersection(set(*list(groups.select("feature").rows()[0])))
+    plate_feature_sets = [set(row[0]) for row in groups.select("feature").rows()]
+    variant_features = (
+        sorted(set.intersection(*plate_feature_sets)) if plate_feature_sets else []
+    )
     # Select plates with variant features
     norm_stats = norm_stats.filter(pl.col("feature").is_in(variant_features))
     plate_list = norm_stats.select(pl.col("Metadata_Plate")).rows()
     plate_list = [x[0] for x in plate_list]
     lframe = lframe.filter(pl.col("Metadata_Plate").is_in(plate_list))
-    lframe = lframe.select(pl.col(meta_col + list(variant_features)))
-    lframe = lframe.collect().to_pandas()
-    lframe.to_parquet(variant_feats_path, compression="gzip", index=False)
+    lframe = lframe.select(pl.col(meta_col + variant_features))
+    lframe.collect().write_parquet(variant_feats_path)
 
 
 def select_variant_features(parquet_path, norm_stats_path, variant_feats_path):

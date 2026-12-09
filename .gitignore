@@ -174,14 +174,17 @@ cython_debug/
 ## ignore snakemake pipeline inputs & outputs
 **/inputs/single_cell_profiles/
 **/.snakemake/
+.pixi/
 2.snakemake_pipeline/outputs/
 
 ## no logs
+2.snakemake_pipeline/runinfo/
 snakemake_pipeline/runinfo/
 *.log
 
 ## Byte-compiled / optimized / DLL files
 **/__pycache__/
+2.snakemake_pipeline/*.py[cod]
 snakemake_pipeline/*.py[cod]
 snakemake_pipeline/*$py.class
 

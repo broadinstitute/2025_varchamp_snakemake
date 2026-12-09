@@ -82,5 +82,4 @@ def outlier_removal_polars(input_path: str, output_path: str):
     lframe = pl.scan_parquet(input_path)
     lframe = drop_outlier_feats_polar(lframe, threshold=1e2)
     lframe = clip_features_polar(lframe, threshold=1e2)
-    dframe = lframe.collect().to_pandas()
-    dframe.to_parquet(output_path, compression='gzip', index=False)
+    lframe.collect().write_parquet(output_path)
