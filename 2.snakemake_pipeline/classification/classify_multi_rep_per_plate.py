@@ -10,7 +10,7 @@ from functools import partial
 warnings.filterwarnings("ignore")
 sys.path.append("..")
 from utils import find_feat_cols, find_meta_cols, remove_nan_infs_columns
-from .classify_helper_func import get_classifier_features, classifier
+from .classify_helper_func import get_classifier_features, classifier, baseline_fold_issue, record_baseline_fold
 
 """
     Set up classification workflow with plate_layout of multiple replicates (multi_rep) per plate
@@ -60,7 +60,8 @@ def control_group_runner_fewer_rep(
     group_key_two="Metadata_plate_map_name",
     group_key_three="Metadata_well_position",
     threshold_key="Metadata_well_position",
-    well_count_min=None
+    well_count_min=None,
+    strict=False,
 ):
     """
     Run classifiers on control alleles.
@@ -113,7 +114,12 @@ def control_group_runner_fewer_rep(
             try:
                 def classify_by_well_pair_helper(df_sampled: pd.DataFrame, well_pair: tuple, log_file=err_logger):
                     """Helper func to run classifiers in parallel"""
+                    if df_sampled.Metadata_well_position.nunique() != 4:
+                        return {f"trn_{well_pair[0]}_{well_pair[1]}": [None, None, None, "unsupported_control_well_count"]}
                     df_train, df_test = stratify_by_well_pair_ctrl(df_sampled, well_pair)
+                    issue = baseline_fold_issue(df_train, df_test)
+                    if issue:
+                        return {f"trn_{well_pair[0]}_{well_pair[1]}": [None, None, None, issue]}
                     feat_importances, classifier_info, predictions = classifier(
                         df_train, df_test, log_file
                     )
@@ -124,28 +130,44 @@ def control_group_runner_fewer_rep(
                 result = thread_map(classify_by_well_pair_bound, sampled_pairs)
                 pred_list = []
                 for res in result:
-                    if list(res.values())[-1] is not None:
-                        feat_list.append(list(res.values())[0][0])
+                    fold, values = next(iter(res.items()))
+                    if strict:
+                        if not record_baseline_fold(res, err_logger, feat_type, f"{key}_{key_two}", True):
+                            continue
+                    elif len(values) > 3:
+                        err_logger.write(
+                            f"Skipped unsupported fold {key}_{key_two} on {fold}: {values[3]}\n"
+                        )
+                        continue
+                    if values[1] is not None and values[2] is not None:
+                        feat_list.append(values[0])
                         group_list.append(key)
-                        pair_list.append(list(res.keys())[0])
-                        info_list.append(list(res.values())[0][1])
-                        pred_list.append(list(res.values())[0][2])
+                        pair_list.append(fold)
+                        info_list.append(values[1])
+                        pred_list.append(values[2])
                     else:
                         err_logger.write(f"Skipped classification result for {key}_{key_two}\n")
                         print(f"Skipping classification result for {key}_{key_two}...")
                         feat_list.append([None] * len(feat_cols))
                         group_list.append(key)
-                        pair_list.append(list(res.keys())[0])
+                        pair_list.append(fold)
                         info_list.append([None] * 10)
 
+                if not pred_list:
+                    continue
                 cell_preds = pd.concat(pred_list, axis=0)
                 cell_preds["Metadata_Feature_Type"] = feat_type
                 cell_preds["Metadata_Control"] = True
                 table = pa.Table.from_pandas(cell_preds, preserve_index=False)
                 pq_writer.write_table(table)
             except Exception as e:
+                if strict:
+                    raise
                 print(e)
                 err_logger.write(f"{key}, {key_two} error: {e}, wells per ctrl: {sub_sub_groups}\n")
+
+    if not info_list:
+        return pd.DataFrame(), pd.DataFrame()
 
     # Store feature importance
     df_feat_one = pd.DataFrame({"Group1": group_list, "Group2": pair_list})
@@ -193,6 +215,7 @@ def experimental_runner_plate_rep(
     group_key_one="Metadata_symbol",
     group_key_two="Metadata_gene_allele",
     threshold_key="Metadata_node_type",
+    strict=False,
 ):
     """
     Run Reference v.s. Variant experiments run on the same plate without tech. dups
@@ -254,6 +277,9 @@ def experimental_runner_plate_rep(
                 def classify_by_well_pair_exp_helper(df_sampled: pd.DataFrame, well_pair_list: list, log_file=err_logger):
                     """Helper func to run classifiers in parallel for var-ref alleles"""
                     df_train, df_test = stratify_by_well_pair_exp(df_sampled, well_pair_list)
+                    issue = baseline_fold_issue(df_train, df_test)
+                    if issue:
+                        return {f"test_{well_pair_list[0][0]}_{well_pair_list[0][1]}": [None, None, None, issue]}
                     feat_importances, classifier_info, predictions = classifier(
                         df_train, df_test, log_file
                     )
@@ -266,12 +292,21 @@ def experimental_runner_plate_rep(
                 
                 pred_list = []
                 for res in result:
-                    if list(res.values())[-1] is not None:
-                        feat_list.append(list(res.values())[0][0])
+                    fold, values = next(iter(res.items()))
+                    if strict:
+                        if not record_baseline_fold(res, err_logger, feat_type, f"{key}_{subkey}", False):
+                            continue
+                    elif len(values) > 3:
+                        err_logger.write(
+                            f"Skipped unsupported fold {key}_{subkey} on {fold}: {values[3]}\n"
+                        )
+                        continue
+                    if values[1] is not None and values[2] is not None:
+                        feat_list.append(values[0])
                         group_list.append(key)
                         pair_list.append(f"{key}_{subkey}")
-                        info_list.append(list(res.values())[0][1])
-                        pred_list.append(list(res.values())[0][2])
+                        info_list.append(values[1])
+                        pred_list.append(values[2])
                     else:
                         err_logger.write(f"Skipped classification result for {key}_{subkey}\n")
                         print(f"Skipping classification result for {key}_{subkey}...")
@@ -280,14 +315,21 @@ def experimental_runner_plate_rep(
                         pair_list.append(f"{key}_{subkey}")
                         info_list.append([None] * 10)
 
+                if not pred_list:
+                    continue
                 cell_preds = pd.concat(pred_list, axis=0)
                 cell_preds["Metadata_Feature_Type"] = feat_type
                 cell_preds["Metadata_Control"] = False
                 table = pa.Table.from_pandas(cell_preds, preserve_index=False)
                 pq_writer.write_table(table)
             except Exception as e:
+                if strict:
+                    raise
                 print(e)
                 err_logger.write(f"{key}, {subkey} error: {e}")
+
+    if not info_list:
+        return pd.DataFrame(), pd.DataFrame()
 
     ### Store feature importance
     df_feat_one = pd.DataFrame({"Group1": group_list, "Group2": pair_list})

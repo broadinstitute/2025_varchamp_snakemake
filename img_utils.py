@@ -1,5 +1,6 @@
 import re
 import pickle
+from pathlib import Path
 import numpy as np
 from functools import reduce
 import polars as pl
@@ -8,7 +9,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 ## snakemake pipeline directory
-SNAKEMAKE_PIPELINE_DIR = "/home/shenrunx/igvf/varchamp/2025_varchamp_snakemake"
+SNAKEMAKE_PIPELINE_DIR = str(Path(__file__).resolve().parent)
 
 ## .tiff img directory, downloaded from aws cell-painting gallery
 TIFF_IMGS_DIR = f"{SNAKEMAKE_PIPELINE_DIR}/1.image_preprocess_qc/inputs/cpg_imgs"
@@ -45,8 +46,8 @@ CLASS_SUMMARY_DIR = f"{SNAKEMAKE_PIPELINE_DIR}/3.downstream_analyses/outputs/2.c
 FEAT_SETS = ["GFP", "DNA", "Mito", "AGP", "Morph"]
 
 BATCH_LIST_DICT = {
-    "2024_01_23_Batch_7": "2024_02_Batch_7-8", 
-    "2024_02_06_Batch_8": "2024_02_Batch_7-8",
+    "2024_01_23_Batch_7": "2024_01_Batch_7-8",
+    "2024_02_06_Batch_8": "2024_01_Batch_7-8",
     "2024_12_09_Batch_11": "2024_12_Batch_11-12", 
     "2024_12_09_Batch_12": "2024_12_Batch_11-12",
     "2025_01_27_Batch_13": "2025_01_Batch_13-14", 

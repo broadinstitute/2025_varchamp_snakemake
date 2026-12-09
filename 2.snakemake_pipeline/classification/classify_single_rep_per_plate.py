@@ -9,7 +9,7 @@ from itertools import combinations
 warnings.filterwarnings("ignore")
 sys.path.append("..")
 from utils import find_feat_cols, find_meta_cols, remove_nan_infs_columns
-from .classify_helper_func import get_classifier_features, classifier
+from .classify_helper_func import get_classifier_features, classifier, baseline_fold_issue, record_baseline_fold
 
 """
     Utils functions for setting up trn/test sets for classifier training and testing
@@ -76,6 +76,7 @@ def experimental_runner(
     group_key_one="Metadata_symbol",
     group_key_two="Metadata_gene_allele",
     threshold_key="Metadata_node_type",
+    strict=False,
 ):
     """
     Run Reference v.s. Variant experiments
@@ -116,9 +117,9 @@ def experimental_runner(
             df_group_two["Label"] = 0
             plate_list = get_common_plates(df_group_one, df_group_two)
 
-            ## Get ALL the wells for reference gene and variant alleles and pair up all possible combinations
-            ref_wells = df_group_one["Metadata_well_position"].unique()
-            var_wells = list(df_group_two["Metadata_well_position"].unique())
+            ## Get ALL the wells for reference gene and variant alleles on the common plates and pair up all possible combinations
+            ref_wells = df_group_one[df_group_one["Metadata_Plate"].isin(plate_list)]["Metadata_well_position"].unique()
+            var_wells = list(df_group_two[df_group_two["Metadata_Plate"].isin(plate_list)]["Metadata_well_position"].unique())
             ref_var_pairs = [(ref_well, var_well) for ref_well in ref_wells for var_well in var_wells]
             df_sampled_ = pd.concat([df_group_one, df_group_two], ignore_index=True)
             ## Per each ref-var well pair on the SAME plate, train and test the classifier
@@ -126,7 +127,12 @@ def experimental_runner(
                 df_sampled = df_sampled_[df_sampled_["Metadata_well_position"].isin(ref_var)]
                 ## Define the func. for thread_map the plate on the same df_sampled
                 def classify_by_plate_helper(plate):
+                    if not df_sampled.Metadata_Plate.eq(plate).any():
+                        return {plate: [None, None, None, "missing_test_plate"]}
                     df_train, df_test = stratify_by_plate(df_sampled, plate)
+                    issue = baseline_fold_issue(df_train, df_test)
+                    if issue:
+                        return {plate: [None, None, None, issue]}
                     feat_importances, classifier_info, predictions = classifier(
                         df_train, df_test, log_file
                     )
@@ -135,12 +141,21 @@ def experimental_runner(
                     result = thread_map(classify_by_plate_helper, plate_list)
                     pred_list = []
                     for res in result:
-                        if list(res.values())[-1] is not None:
-                            feat_list.append(list(res.values())[0][0])
+                        plate, values = next(iter(res.items()))
+                        if strict:
+                            if not record_baseline_fold(res, log_file, feat_type, f"{key}_{subkey}_{ref_var[0]}_{ref_var[1]}", False):
+                                continue
+                        elif len(values) > 3:
+                            log_file.write(
+                                f"Skipped unsupported fold {key}_{subkey}_{ref_var[0]}_{ref_var[1]} on {plate}: {values[3]}\n"
+                            )
+                            continue
+                        if values[1] is not None and values[2] is not None:
+                            feat_list.append(values[0])
                             group_list.append(key)
                             pair_list.append(f"{key}_{subkey}")
-                            info_list.append(list(res.values())[0][1])
-                            pred_list.append(list(res.values())[0][2])
+                            info_list.append(values[1])
+                            pred_list.append(values[2])
                         else:
                             log_file.write(f"Skipped classification result for {key}_{subkey}\n")
                             print(f"Skipping classification result for {key}_{subkey}...")
@@ -149,16 +164,23 @@ def experimental_runner(
                             pair_list.append(f"{key}_{subkey}")
                             info_list.append([None] * 10)
 
+                    if not pred_list:
+                        continue
                     cell_preds = pd.concat(pred_list, axis=0)
                     cell_preds["Metadata_Feature_Type"] = feat_type
                     cell_preds["Metadata_Control"] = False
                     table = pa.Table.from_pandas(cell_preds, preserve_index=False)
                     pq_writer.write_table(table)
                 except Exception as e:
+                    if strict:
+                        raise
                     print(e)
                     log_file.write(f"{key}, {subkey} error: {e}\n")
         #     break
         # break
+
+    if not info_list:
+        return pd.DataFrame(), pd.DataFrame()
 
     # Store feature importance
     df_feat_one = pd.DataFrame({"Group1": group_list, "Group2": pair_list})
@@ -185,7 +207,8 @@ def control_group_runner(
     group_key_one="Metadata_gene_allele",
     group_key_two="Metadata_plate_map_name",
     group_key_three="Metadata_well_position",
-    threshold_key="Metadata_well_position"
+    threshold_key="Metadata_well_position",
+    strict=False,
 ):
     """
     Run null control experiments.
@@ -246,7 +269,12 @@ def control_group_runner(
                     plate_list = get_common_plates(df_group_one, df_group_two)
 
                     def classify_by_plate_helper(plate):
+                        if not df_sampled.Metadata_Plate.eq(plate).any():
+                            return {plate: [None, None, None, "missing_test_plate"]}
                         df_train, df_test = stratify_by_plate(df_sampled, plate)
+                        issue = baseline_fold_issue(df_train, df_test)
+                        if issue:
+                            return {plate: [None, None, None, issue]}
                         feat_importances, classifier_info, predictions = classifier(
                             df_train, df_test, log_file
                         )
@@ -256,12 +284,21 @@ def control_group_runner(
 
                     pred_list = []
                     for res in result:
-                        if list(res.values())[-1] is not None:
-                            feat_list.append(list(res.values())[0][0])
+                        plate, values = next(iter(res.items()))
+                        if strict:
+                            if not record_baseline_fold(res, log_file, feat_type, f"{key}_{key_two}_{idx1}_{idx2}", True):
+                                continue
+                        elif len(values) > 3:
+                            log_file.write(
+                                f"Skipped unsupported fold {key}_{key_two}_{idx1}_{idx2} on {plate}: {values[3]}\n"
+                            )
+                            continue
+                        if values[1] is not None and values[2] is not None:
+                            feat_list.append(values[0])
                             group_list.append(key)
                             pair_list.append(f"{idx1}_{idx2}")
-                            info_list.append(list(res.values())[0][1])
-                            pred_list.append(list(res.values())[0][2])
+                            info_list.append(values[1])
+                            pred_list.append(values[2])
                         else:
                             log_file.write(f"Skipped classification result for {key}_{key_two}\n")
                             print(f"Skipping classification result for {key}_{key_two}...")
@@ -270,16 +307,23 @@ def control_group_runner(
                             pair_list.append(f"{idx1}_{idx2}")
                             info_list.append([None] * 10)
 
+                    if not pred_list:
+                        continue
                     cell_preds = pd.concat(pred_list, axis=0)
                     cell_preds["Metadata_Feature_Type"] = feat_type
                     cell_preds["Metadata_Control"] = True
                     table = pa.Table.from_pandas(cell_preds, preserve_index=False)
                     pq_writer.write_table(table)
                 except Exception as e:
+                    if strict:
+                        raise
                     print(e)
                     log_file.write(f"{key}, {key_two} error: {e}, wells per ctrl: {sub_sub_groups}\n")
             #     break
             # break
+
+    if not info_list:
+        return pd.DataFrame(), pd.DataFrame()
 
     # Store feature importance
     df_feat_one = pd.DataFrame({"Group1": group_list, "Group2": pair_list})
